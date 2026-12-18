@@ -6,7 +6,7 @@
 Correspondence to [kathleen.bell@alumni.carleton.ca](mailto:kathleen.bell@alumni.carleton.ca)  
 **Manuscript revised:** 1 November 2026
 
-The hypothesis has been public since [October 2025](https://zenodo.org/records/18140468). The oldest active DOI listed here for the full manuscript is [10.5281/zenodo.18140467](https://doi.org/10.5281/zenodo.18140467). Zenodo registered it on 3 January 2026 as a single link for all versions in that record.
+Kathleen Roberta Bell first conceived the original hypothesis and developed its initial manuscript in 2016. The hypothesis has been public since [October 2025](https://zenodo.org/records/18140468). The oldest active DOI listed here for the full manuscript is [10.5281/zenodo.18140467](https://doi.org/10.5281/zenodo.18140467). Zenodo registered it on 3 January 2026 as a single link for all versions in that record.
 
 ## Read the manuscript
 
