@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the archived preprint using its DOI."
+title: "Childhood apraxia of speech and speech regression: Could compensatory physiology produce the signs of apraxia in children with and without autism?"
+authors:
+  - family-names: Bell
+    given-names: Kathleen Roberta
+    orcid: "https://orcid.org/0000-0003-0452-8139"
+date-released: 2026-12-17
+doi: 10.5281/zenodo.25368092
+url: https://canadiankaty.github.io/sodium-struggle/papers/apraxia/december-2026/
+license: CC-BY-4.0
+type: article

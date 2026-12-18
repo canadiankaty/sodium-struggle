@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the archived preprint using its DOI."
+title: "County ASD clustering in relation to United States geology and drainage: An exploratory cartographic appraisal of aquifers, sediment, relief and river networks"
+authors:
+  - family-names: Bell
+    given-names: Kathleen Roberta
+    orcid: "https://orcid.org/0000-0003-0452-8139"
+date-released: 2026-11-29
+doi: 10.5281/zenodo.24724773
+url: https://canadiankaty.github.io/sodium-struggle/papers/asd-geology/november-2026/
+license: CC-BY-4.0
+type: article

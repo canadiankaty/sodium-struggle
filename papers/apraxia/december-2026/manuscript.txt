@@ -1,0 +1,1870 @@
+Text-only extraction of the published manuscript (17 December 2026) from the corresponding Word edition. The archived PDF and Word files are authoritative for layout, tables and figures. DOI and licence: see index.html in this directory.
+
+<PARSED TEXT FOR PAGE: 1 / 42>
+Childhood apraxia of speech and speech regression
+Could compensatory physiology produce the signs of apraxia in children with and
+without autism?
+
+Kathleen Roberta Bell
+Independent researcher / Hypothesis and proposed studies          /   17 December 2026
+https://doi.org/10.5281/zenodo.25368092
+
+Abstract
+This paper proposes that physiological compensation for sodium and volume loss could disrupt
+both the timing of a child’s speech movements and the ability to learn from one attempt to the
+next. It applies the Sodium Struggle Hypothesis to childhood apraxia of speech (CAS) and
+speech regression in children with and without autism.
+As the body works to maintain circulation, stronger bursts of hypoglossal nerve activity (CN
+XII) during inhalation could shift the tongue just before speech. If vagal motor drive (CN X) to
+the soft palate and larynx decreases or fails to keep pace, tongue movement could fall out of step
+with palatal closure and voicing. A child might then miss the first sound of a word despite an
+intact motor plan.
+Volume loss can also sustain the release of arginine vasopressin (AVP). If the kidneys retain
+enough water to lower plasma tonicity, Bergmann glia and Purkinje cells in the cerebellum may
+need time to restore their ion and osmolyte concentrations. If the tongue’s starting position varies
+during this recovery period, a child might correct a sound on one attempt yet fail to retain the
+correction for the next.
+One proposed study compares the same word after inhalation and after a matched pause within a
+breath in the same child. An effect confined to the first sound would leave persistent word stress
+errors unexplained. A second study asks whether recently acquired words take longer to recover
+than well-established words after a documented disturbance in volume and tonicity. An
+execution difficulty could resemble CAS, coexist with it or interfere with learning speech
+movements. This targeted narrative review presents no new participant data. Neither proposed
+pathway has been established in children.
+Keywords childhood apraxia of speech, differential diagnosis, speech regression, autism, compensatory
+physiology, hypoglossal nerve, vagus nerve, Purkinje cells, Bergmann glia, taurine, hypovolaemic
+hyponatraemia
+Scope This paper develops a research hypothesis. It offers no clinical test or basis for changing treatment,
+fluid intake, salt, diet, supplements or medication.
+Approach Targeted searches covered clinical assessment, speech learning, respiratory control and osmotic
+recovery. Evidence was selected for its bearing on the proposed comparisons. The review was not systematic
+and makes no claim of priority.
+
+
+
+
+                                                       1
+<PARSED TEXT FOR PAGE: 2 / 42>
+KATHLEEN ROBERTA BELL                                         Childhood apraxia of speech and speech regression
+
+
+
+1 What does a diagnosis establish?
+A child says “cookie” clearly, then produces only the ending. On another attempt both syllables
+are audible, but there is a pause between them and they sound equally strong. Did the child have
+difficulty organising the movements? Or could a well-prepared movement have gone off course?
+Childhood apraxia of speech (CAS) is a disorder of planning or programming the movements
+of speech. Children diagnosed with CAS are the group in whom that clinical judgement can be
+examined. CAS does not specify a brain region or a biological cause. If a neuromuscular
+problem fully explains the signs, those signs cannot independently establish CAS. Dysarthria and
+CAS can coexist [1, 2].
+Could an execution difficulty account for every sign that led to a diagnosis of CAS? A child
+might prepare an appropriate movement, then have too little time to correct a change in the
+position of the tongue. That possibility is relevant even if the original clinical assessment was
+careful and the child’s need for support is clear.
+
+
+
+
+Figure 1. Three possible interpretations of the same outward signs. These are illustrative outcomes. Some
+assessments will remain indeterminate. A lasting programming difficulty could have developed during an
+earlier physiological disturbance even when breathing no longer predicts errors.
+
+The question extends an earlier speech hypothesis and the Sodium Struggle Hypothesis [3, 4].
+Children with and without autism can enter the diagnostic study without a history of illness or a
+laboratory abnormality. A separate developmental study asks whether a documented episode
+changed what a child learned during recovery. The comparisons that could rule out each
+explanation are collected in Table 9.
+
+
+
+
+                                                    2
+<PARSED TEXT FOR PAGE: 3 / 42>
+KATHLEEN ROBERTA BELL                                      Childhood apraxia of speech and speech regression
+
+
+
+1.1 When a second assessment gives a different answer
+A genetic finding and a speech diagnosis
+Kaspi and colleagues recruited children on the basis of a clinical diagnosis of CAS. Their cohort
+included 71 children from 70 families. The genetic analysis counted one pair of identical twins
+once. The team found a high-confidence variant in 18 of 70 probands [5].
+The study’s speech assessment differed from the original clinical diagnosis in three of those
+18 children. Seven had CAS alone and eight had CAS alongside other speech disorders. Of the
+remaining three, one had dysarthria, one had a phonological and articulation disorder, and one
+had an inconsistent phonological disorder [5].
+A genetic finding can clarify why a child is vulnerable to a developmental difficulty while
+leaving open which speech function is affected. The study did not determine why the
+assessments differed or whether the clinical records were subsequently revised. The three cases
+give no estimate of diagnostic error in all referrals and no evidence for a particular physiological
+explanation.
+What a referral can miss
+Of 72 children referred with suspected CAS, 47 underwent full assessment. Twenty-eight met
+criteria for CAS alone, four for CAS with another disorder and 15 for other diagnoses [6].
+McCabe and colleagues give the breakdown for those same 15 children. Ten had phonological
+disorders, three had previously unrecognised submucous cleft palates and two had dysarthria
+alone [7].
+In a selected 16p11.2 deletion cohort, 34 of 44 children met research criteria for CAS. Only ten
+of the 34 had previously received that diagnosis. Seven of the 44 had both CAS and
+dysarthria [8]. Finding a difficulty with execution can leave independent evidence for CAS intact.
+How much can observers agree on?
+Clinicians assess oral function and the effects of task and cueing as well as inconsistency,
+transitions and stress. No combination of the three signs has been validated as necessary and
+sufficient [1, 2, 9]. Dynamic assessment helped distinguish profiles in 81 children, although it
+missed some cases [10]. Routine structural imaging may be unremarkable [11].
+Of 67 CAS research samples, 47 used checklist verification. None relied on tests or
+measurements alone as the reference standard, although some checklist studies also used
+quantitative measures [12]. In a separate study of 92 children, experts showed low agreement on
+the diagnosis (κ = 0.187) [13]. The next step is to define precisely what evidence for intact
+planning and programming would look like.
+
+
+
+
+                                                  3
+<PARSED TEXT FOR PAGE: 4 / 42>
+KATHLEEN ROBERTA BELL                                           Childhood apraxia of speech and speech regression
+
+
+
+2 What would count as intact programming?
+Consider a child preparing /k/. If the starting position is known in time, the child should adjust
+how far and how fast the back of the tongue moves. Trouble making that adjustment is
+compatible with impaired programming. If the tongue shifts unexpectedly after preparation, a
+suitable command may miss. How quickly the child can correct that movement becomes a
+different question.
+
+ Function                 Question for the child’s task           What to compare
+ Linguistic planning      Is the intended word and sound          Recognition, word retrieval and
+                          sequence available?                     phonological contrasts.
+ Motor planning           Can the child organise the gestures     Order and transitions as sequence length
+                          in sequence?                            and familiarity change.
+ Motor programming        Can the child specify suitable          Adjustment across predictable starting
+                          timing, range and force for             positions, rates and stress patterns, with
+                          conditions known in advance?            comparable cues.
+ Execution                Can the child carry out the             Movement towards the target, reversal,
+                          movement and correct deviations         oral seal and voicing as breathing
+                          as they occur?                          changes.
+Table 1. An application of van der Merwe’s four-level framework [14]. The comparisons are proposed here.
+Intention provides context before these four levels. The audible response is an observation after them.
+Feedback can affect several levels [15, 16].
+
+Why one successful condition is insufficient
+Nijland and colleagues studied five children with developmental apraxia, five typically speaking
+children and six adults. Holding the jaw in a fixed position improved vowel quality in the apraxia
+group, yet changed how the children anticipated upcoming sounds. The authors interpreted the
+pattern as evidence of programming difficulty [17]. Making one task easier can conceal a deficit.
+The stronger prediction is appropriate adjustment across different predictable starts.
+Under stable conditions, the original signs should recede to within prespecified peer limits. The
+child must also scale movements appropriately when a different starting position is predictable
+and handle new sequences without extra cueing. Test late deviations separately.
+For example, compare a target after two familiar carrier phrases ending in different vowels. The
+child should adjust to each approach about as well as peers do. Then ask whether a late departure
+from the usual tongue position for that phrase predicts failure.
+A movement recording cannot tell us exactly when a neural command was specified. A changed
+position could itself reflect preparation for speech. Unless the timing and the independent
+capacity tests distinguish these possibilities, the result remains unresolved. Failure under stable
+conditions weakens the proposed explanation but cannot by itself identify a programming deficit.
+
+
+
+
+                                                     4
+<PARSED TEXT FOR PAGE: 5 / 42>
+KATHLEEN ROBERTA BELL                                             Childhood apraxia of speech and speech regression
+
+
+
+3 Does the first syllable disappear after a breath?
+The motivating observation is a child who sometimes produces the end of a familiar word while
+struggling with the beginning. In spontaneous speech, compare “cookie” after an inhalation with
+“cookie” after a silent pause of comparable duration within the same breath. Figure 2 illustrates a
+separate cued comparison. Record breathing continuously. Silence cannot establish whether the
+child inhaled.
+Decide what was lost. A first vowel can survive a missing /k/. A child may close and release the
+tongue without starting the vowel. The two /k/ sounds in “cookie” can make an isolated fragment
+hard to assign. Add “pony”, with distinct consonants and vowels. Keep ambiguous fragments
+separate. Where possible, record tongue and jaw movement, airflow, release and voice onset
+together.
+
+ If difficulty follows…      Comparison within the child                What the result would suggest
+ A fresh breath              Same word and phrase position after        Breathing and the opening gesture
+                             a pause with or without an                 may interfere with each other.
+                             inhalation.
+ Any restart                 A pause within a breath versus             Initiation or grouping of sounds
+                             continuous speech.                         could matter even without a new
+                                                                        breath.
+ A weak syllable             Weak–strong and strong–weak                Consider developmental weak-
+                             targets with comparable sounds.            syllable deletion [18].
+ A tongue target             /ka/ and /ga/ compared with /ta/           Look at the location and timing of
+                             and /pa/ using the same vowel.             tongue closure and learned sound
+                                                                        contrasts.
+ An oral pressure            /pa/ and /ta/ compared with /ma/           Check the oral seal and airflow
+ demand                      and /na/, with nasal airflow.              across different sites of closure.
+Table 2. Research comparisons for investigators and speech-language pathologists. Select age-, language- and
+dialect-appropriate targets. Match rate, prior sound, phrase position, familiarity and elicitation. A continuous
+phrase such as “my cookie” changes the approach to /k/ as well as the opportunity to breathe.
+
+A reason to measure the child’s state
+In 2,708 spontaneous vocalisations from 34 children aged 18–27 months, listeners were more
+likely to recognise a word late in a period of heart-rate slowing [19]. The intended words were
+unknown. A heart-rate change cannot identify a pressure reflex. The next step is to record the
+intended target, breathing and movement together and ask whether circulation adds predictive
+information.
+
+
+
+
+                                                        5
+<PARSED TEXT FOR PAGE: 6 / 42>
+KATHLEEN ROBERTA BELL                                           Childhood apraxia of speech and speech regression
+
+
+
+3.1 What happened before the first audible sound?
+
+
+
+
+Figure 2. Two attempts at the same word. These invented traces illustrate a cued task. The child knows the
+target in advance. A single reference cue lets investigators retain a silent attempt. The movements may begin
+before the cue. Neither the timing nor the size of the illustrated differences comes from participant data.
+
+In 11 adults, the first articulatory movement began on average 116 ms before exhalation at the
+start of an utterance and 108 ms before exhalation between sentences [20]. Measuring the tongue
+at the end of inhalation could therefore capture part of the planned consonant itself.
+For spontaneous speech, use the end of the preceding utterance as a reference. Record the pause
+and any movement from that point. Do not infer a missing word without evidence of the target.
+Analyse spontaneous, cued and imitated attempts separately.
+Which movement differences matter?
+Even on accurate words, jaw and lip movements were more variable in 11 children with CAS
+than in two comparison groups of 11 [21]. Five children with CAS had more variable tongue-tip
+paths than six peers [22]. Italian speakers with CAS showed greater vowel variability and reduced
+contrasts [23].
+Diffuse tongue–palate contact occurred in 12 of 17 published cases with articulation or
+phonological disorders [24]. Tongue contours vary with sound and age [25]. In a study of three
+children, one with undifferentiated gestures showed excess movement on some sounds [26]. None
+of these observations measures tissue stiffness.
+If the speaker reliably corrects an unusual trajectory before closure, the trajectory alone cannot
+explain a missing consonant.
+
+
+
+                                                       6
+<PARSED TEXT FOR PAGE: 7 / 42>
+KATHLEEN ROBERTA BELL                                           Childhood apraxia of speech and speech regression
+
+
+
+3.2 Why might a speaker pause between syllables?
+A later first syllable does not necessarily produce a gap. If both syllables shift together, their
+separation stays the same. If the second begins as scheduled, the first may shorten. For an
+audible gap, the next onset must be delayed relative to the end of the first syllable. Allow for the
+usual silent closure of a stop consonant.
+Where in this sequence would a problem with motor control become audible? The DIVA model
+(Directions Into Velocities of Articulators) distinguishes learned commands from feedback
+corrections. GODIVA adds sequencing and initiation. Selection can precede completion. A
+signal anticipating completion need not wait for sensory confirmation that a target has been
+reached [15, 16]. An auditory consequence cannot correct an error before sound starts. Earlier
+information about position may still help.
+Previous simulations have altered the relative contributions of feedforward and feedback
+commands and introduced noise in motor and sensory representations [27, 28]. Here the first
+change would be to the measured starting position, leaving the learned command intact.
+
+                                                                    Prediction to compare with
+ Change in the model      Hold constant
+                                                                    recordings
+ Late displacement        Prior command, sensory accuracy           Errors vary with the direction and
+                          and learning                              timing of the displacement.
+ Inaccurate estimate      Actual position and command rule          An error remains at a reproducible start
+ of position                                                        if the estimate remains wrong.
+ Slower correction        Initial displacement and target           Movement begins similarly but returns
+                                                                    towards the target later.
+ Altered sequencing       Position and correction                   Errors increase with syllable order
+                                                                    demands even at predictable starts.
+ Less learning or less    Initial accuracy and practice dose        Separate gains during practice from
+ retention                                                          loss over the delay.
+Table 3. Proposed simulations. Vary one component at a time, then test combinations. Compare predictions on
+new words and sessions with those obtained after shuffling measured offsets within task. No simulation results
+are reported here.
+Model comparison Fit the model to accurate attempts first. Ask whether adding only observed departures
+from the expected tongue position reproduces the child’s errors on unfamiliar sequences before changing the
+learned commands.
+
+
+
+
+                                                      7
+<PARSED TEXT FOR PAGE: 8 / 42>
+KATHLEEN ROBERTA BELL                                      Childhood apraxia of speech and speech regression
+
+
+
+3.3 Word stress is the hardest prediction
+A missing first sound might be explained by a change in tongue position. A pause between
+syllables might follow a late reversal of the tongue. Why should the wrong syllable sound
+stressed, especially in the middle of a breath? A theory that predicts opening errors alone
+cannot answer that question.
+What is already known
+In 33 children with CAS, most acoustic measures were consistent with equal stress on words
+intended to begin strong. Words intended to begin weak showed clearer contrast [29]. The words
+differed in vowel identity as well as stress. In a separate study, seven children with CAS showed
+less contrast in jaw movement duration across the two syllables of perceptually accurate “puppy”
+than nine typically developing peers, without a significant difference in the acoustic contrasts
+measured [30]. Listeners and movement recordings can give different answers.
+Change the stress while keeping the sounds
+For children able to imitate unfamiliar names, compare KA-ma-na with ka-MA-na. Both
+vowels of interest precede the final syllable. This proposed comparison builds on research using
+three-syllable nonwords with contrasting stress [31]. Test both stress patterns immediately after
+inhalation and later in a breath, in comparable phrase positions across trials. Record vowel
+quality, rate and the model the child heard. Test familiar words separately.
+First vowel. Delayed voicing can shorten the first vowel only if its end shifts less than its onset.
+All else equal, this should reduce the duration advantage of a strong first syllable. With the stress
+reversed, it should make an already short first vowel relatively shorter. Similar flattening in both
+patterns would challenge this explanation.
+Second vowel. A failure to shorten a weak second vowel could also reduce the contrast. Measure
+its duration and the timing of the associated movement separately. Studies of tongue deceleration
+during feeding and duration adaptation in adult speech motivate this question [32, 33]. Neither
+demonstrates this effect in children.
+Decision rule. Obtain blinded stress judgements alongside duration, intensity and pitch. Score
+both vowels individually. A missing vowel cannot be coded as equal stress. Report the
+proportion of complete words so that selective loss of the hardest items remains visible. If stress
+helped establish the diagnosis and remains atypical later in a breath when starting positions are
+predictable and both proposed timing changes are absent, reject this explanation of the whole
+pattern for that child. A repeatable effect on the first sound may still stand.
+
+
+
+
+                                                  8
+<PARSED TEXT FOR PAGE: 9 / 42>
+KATHLEEN ROBERTA BELL                                     Childhood apraxia of speech and speech regression
+
+
+
+4 Autism, speech production and comprehension
+Children who produce too little speech to assess planning can still contribute to studies of spoken
+vocabulary, understanding and change over time.
+Chenausky and colleagues studied 54 autistic participants aged 4–18 years with low or minimal
+spoken output. Thirteen had suspected CAS, 13 produced too little speech to rate, 16 had other
+speech impairment and 12 had speech within normal limits [34]. A study of 46 autistic children
+aged 4–7 with intelligible speech found no statistical support for concomitant CAS in that
+sample [35]. Neither sample provides a prevalence estimate for autistic toddlers.
+Maffei and colleagues reanalysed the same 54 participants studied by Chenausky [36].
+Articulation was more affected than voice or resonance. The suspected CAS group performed
+better on nonspeech oral movements than on speech. The authors found support for possible
+CAS and evidence against widespread dysarthria in this sample. Consistency could not be rated
+in 14 participants and coordination in 12. The study did not measure the transition from
+inspiration to speech.
+A comparison that could challenge a tongue-only explanation
+Another study enrolled 14 minimally verbal autistic children, 25 verbal autistic children and 11
+non-autistic peers aged 4–7. Mean time from lip release to voicing for /p/ was 17 ms in the
+minimally verbal autistic group, 64 ms in the verbal autistic group and 72 ms in non-autistic
+peers. The groups did not differ significantly on /b/ [37]. Because both consonants use the lips for
+closure, a difference here calls for a direct test of oral release, airflow and laryngeal timing
+alongside tongue motion. It cannot identify vagal dysfunction.
+In 25 minimally verbal autistic adults and 26 controls, electrical signals from the face and neck
+were more strongly correlated in the autistic group across four tasks. Mean amplitude was
+significantly higher only in imitation [38]. This supports separating coordination from the amount
+of activation.
+Can the child show what they understand?
+Of 1,311 minimally verbal autistic participants with paired caregiver ratings, 317 had a
+significant receptive advantage. Where motor scores were available, that group had better
+general motor performance [39]. In 34 minimally verbal autistic adults, visual–motor integration
+and nonverbal cognition predicted different vocabulary outcomes [40]. The response method
+yielding the highest score can vary by child [41].
+Preserve the child’s usual augmentative and alternative communication (AAC). Verify an
+independent selection signal on known items. Allow neutral help positioning a device, vary
+target locations and keep the partner unaware of the answer where possible [42]. Record cues
+towards an answer separately. Exclude facilitated communication and the Rapid Prompting
+Method as evidence of independent authorship [43]. Uncertain access or authorship leaves
+comprehension indeterminate.
+
+
+
+
+                                                 9
+<PARSED TEXT FOR PAGE: 10 / 42>
+KATHLEEN ROBERTA BELL                                     Childhood apraxia of speech and speech regression
+
+
+
+5 When a familiar word disappears
+A child with two established words who loses both has lost an entire spoken vocabulary. A five-
+word definition can miss that child while counting another who loses five of fifty. Record the
+number lost, the proportion of the child’s repertoire and the strength of evidence that the words
+were established.
+In the Canadian Pathways cohort, 90 of 408 autistic children with interview data lost the
+communicative use of at least five words previously used daily for at least three months. The
+median reported age of loss was 18 months [44]. Goldberg and colleagues described two children
+at the one- or two-word stage before reported loss who were omitted from some analyses
+because of a five-word threshold [45].
+What changed first?
+Temporary difficulty producing a word. The child may still select the word’s referent while
+repeatedly failing to initiate a sound. If the word returns at its former accuracy as soon as the
+child is well, a temporary interruption of performance is more plausible than loss of the learned
+movement.
+A change that outlasts illness. Incomplete recovery might impede practice while a new
+sequence is still being consolidated. If so, recently established words should take more practice
+to recover than older words matched for complexity and opportunities for use. Record attempts
+during recovery. If practice stopped throughout the proposed disturbance, this learning
+mechanism loses its opportunity to act.
+Loss beyond speech. In a prospective study, parent ratings placed 22 of 32 children later
+diagnosed with autism on a declining trajectory of social engagement [46]. That measure
+concerned social behaviour. Date changes in gesture, understanding, play and spoken output
+separately. Fewer conversational turns could follow repeated production failures. Turn counts
+alone cannot establish low motivation or inadequate caregiver input.
+Clinical assessment of word loss
+Word loss warrants prompt medical and speech-language assessment, including attention to
+hearing, even if the child falls below a research threshold [47, 48]. Sudden unexplained speech
+disruption requires urgent medical assessment [49]. Keep communication supports available. Test
+understanding with responses the child can reliably select and verify who chose the answer [42,
+43]. For atypical regression, clinical assessment of seizures and language comprehension matters
+independently of any proposed osmotic episode [47].
+
+
+
+
+                                                10
+<PARSED TEXT FOR PAGE: 11 / 42>
+KATHLEEN ROBERTA BELL                                           Childhood apraxia of speech and speech regression
+
+
+
+5.1 A record that includes the first few words
+Home videos of eight infants later diagnosed with CAS showed fewer and later canonical
+babbles than videos of four infants later identified with another speech sound disorder and six
+typically developing infants [50]. This concerns acquisition. Regression requires prior evidence
+of a skill the child used consistently.
+In eleven 15-month-olds, rib cage and abdominal movements were less tightly coupled during
+speech than during quiet breathing [51]. Among 92 infants followed from 4 to 24 months, closure
+between the oral and nasal passages during vocalisation became more frequent, reaching at least
+90% of utterances by about 19 months [52]. No specific window follows.
+Prescott and Ellis Weismer applied three definitions to the same 126 autistic children. They
+identified 35 with definite word loss, 58 under broader criteria including probable word loss and
+61 when preverbal communication losses were included [53]. These are overlapping groups. The
+extra cases include uncertain reports. The counts cannot be read as progressively larger numbers
+of confirmed motor losses.
+A prospective record
+ Observation               Evidence to preserve                         Question for follow-up
+ Established word          The exact form, meaning, spontaneous         Did the child still use that word for
+                           uses, settings and dates before change.      the same purpose in another
+                                                                        setting?
+ Unstable production       Successful attempts and failed starts        Did reliability fall while the
+                           relative to opportunities, including         movement remained available?
+                           cueing.
+ Familiar syllable         Repeated consonant–vowel                     Did the same sound persist in play
+                           combinations in babble or imitation,         or another sequence?
+                           kept apart from words.
+ Understanding and         Recognition, gesture, independently          Did the change extend beyond
+ use                       selected messages and shared activity.       speech?
+Table 4. A proposed research record for children with and without autism. Keep the original study definition as
+a separate outcome. Indicate whether evidence comes from recall, a contemporary record or repeated
+observation.
+Earlier first words leave more time to meet a word-loss criterion. Earlier walking in a regression
+group [44] cannot establish an effect of arterial pressure. Postural and vestibular influences
+warrant separate measurement [54]. Ask about understanding, gestures and social use alongside
+sound production [2, 55].
+Record ordinary days as well as illnesses. Have observers date changes without seeing the
+laboratory record. If the interval in which word loss occurred includes the proposed exposure, the
+order remains uncertain.
+
+
+
+
+                                                      11
+<PARSED TEXT FOR PAGE: 12 / 42>
+KATHLEEN ROBERTA BELL                                           Childhood apraxia of speech and speech regression
+
+
+
+6 How compensation could affect speech
+A child losing salt and water may maintain arterial pressure while the body conserves water.
+Changes in respiratory activity could affect the next speech gesture. A later fall in tonicity raises
+a separate question about recovery between attempts.
+
+
+
+
+Figure 3. One episode, two time scales. Solid arrows show anatomy and physiology [56, 57, 58, 59, 60]. The
+speech effects in the shaded rows are proposals. Sections 7 and 8 identify the experimental preparations and
+exposure magnitudes. AVP denotes arginine vasopressin. CN denotes cranial nerve.
+
+
+
+
+                                                     12
+<PARSED TEXT FOR PAGE: 13 / 42>
+KATHLEEN ROBERTA BELL                                    Childhood apraxia of speech and speech regression
+
+
+
+6.1 How volume loss can lower tonicity
+Compensation here means the physiological responses that help maintain circulation or regulate
+cell volume when salt and water balance changes. These responses can protect function
+completely. The hypothesis asks when a response that protects one function changes the
+conditions for another.
+After gastrointestinal salt and water loss, reduced filling decreases stretch at cardiovascular
+receptors. Non-osmotic release of arginine vasopressin (AVP) can persist even as plasma
+becomes dilute. With a strong enough volume stimulus, this response overrides the usual osmotic
+suppression of AVP. The kidneys excrete less water. If enough ingested or infused water is
+retained relative to sodium and potassium, hypotonic hyponatraemia can develop while the
+volume deficit persists [58, 59, 60].
+Volume depletion lowered the osmotic threshold for AVP release in rats [59]. In 18 adults, the
+relation between AVP and osmolality shifted towards lower osmolalities on standing after fluid
+deprivation [60].
+What was measured in children?
+Renal filtration, sodium handling and concentrating capacity mature during infancy [61].
+Neville and colleagues studied 52 children with gastroenteritis. At presentation, 27 had sodium
+below 135 mmol/L. AVP was elevated in children with normal sodium as well as those with
+low sodium. Four hours after starting intravenous 0.45% saline with dextrose, 33 still had high
+AVP and 22 of those 33 had hyponatraemia. Vomiting and stress also stimulate AVP, so these
+observations cannot isolate the contribution of volume loss [62].
+In a randomised trial of 102 children, the 35 initially normonatraemic children receiving 0.45%
+saline had a mean sodium fall of 2.3 mmol/L at four hours. Mean sodium remained stable with
+0.9% saline. Both fluids contained dextrose [63]. In another cohort, 103 acutely ill children had
+higher AVP and renin activity and lower osmolality as a group than 31 elective surgical
+controls [64].
+In the group of 35, mean plasma osmolality fell from 283 to 278 mOsm/kg over four hours, a
+difference of about 1.8% between group means. Seven children had a sodium fall of at least 5
+mmol/L [63]. These observations concern treatment. The earlier trajectory is unknown.
+What counts as a common cause?
+Osmolality counts dissolved particles per kilogram of water. Tonicity concerns the solutes that
+drive sustained water shifts across a membrane [58, 65]. Compensation for volume loss can
+precede dilution. A child can also lose volume without developing hypotonicity or develop
+hypotonicity for a different reason. The shared mechanism requires evidence of the order, water
+balance and causes of each change.
+
+
+
+
+                                                13
+<PARSED TEXT FOR PAGE: 14 / 42>
+KATHLEEN ROBERTA BELL                                     Childhood apraxia of speech and speech regression
+
+
+
+6.2 What a cuff reading can miss
+A child may have the same blood pressure at two visits. At one visit, circulation may be stable
+without an unusual demand. At the other, a fall in the volume of blood pumped per beat may be
+offset by greater resistance in the blood vessels. The cuff records the pressure achieved. It cannot
+distinguish those two situations [56, 66, 67].
+Fu and colleagues reduced central filling in 14 healthy adults by applying mild negative pressure
+around the lower body. Arterial pressure fell briefly and recovered after about 15 heartbeats. At
+the lower suction level, mean right atrial pressure fell from 8.1 to 4.1 mmHg and mean stroke
+volume from 90 to 74 mL. Calculated systemic vascular resistance rose. Steady-state cuff
+pressures did not differ significantly from baseline [67].
+This is a direct example of circulatory compensation during redistribution of blood in adults. It
+demonstrates how a later reading could miss an active response. The experiment did not involve
+a child losing salt or measure a speech movement.
+A normal sodium concentration can coexist with high AVP, as in the gastroenteritis cohort [62].
+It cannot establish total body sodium stores, an earlier hypotonic episode or a cerebellar solute
+deficit. If reliable serial measurements show normal tonicity throughout the relevant period, that
+weighs against a mechanism requiring low tonicity. A circulatory effect could still be tested
+separately.
+Arousal can change speech and circulation together
+Respiratory sinus arrhythmia describes how heart rate varies with breathing. Research in
+autism [68] raises a practical question. How much information does heart rate add once breathing
+is recorded? In 18 adults, respiratory sinus arrhythmia changed with the breathing pattern of
+speech [69]. During preparation for public speaking in women, autonomic predictors of muscle
+activity extended beyond the larynx [70]. A physiological association can reflect a broader
+response to the task.
+In a comparison of 17 autistic and 24 non-autistic young people, pitch and syllable rate varied
+across interactions expected to differ in stress. The speaking demands differed too [71]. Novel
+equipment, sensory discomfort, anxiety or a difficult word might change both breathing and
+performance.
+Separate a pressure effect from a task effect
+Allow familiarisation and compare the same easy targets with and without optional sensors. Rate
+behavioural arousal independently of speech accuracy. Stop for distress. Mark distress and
+movement artefacts before scoring speech, exclude those periods in the primary analysis and
+report the opportunities lost by group. Compare calm trials of similar effort, posture and task
+demand. A heart-rate association that disappears after accounting for respiratory pattern cannot
+identify a vagal motor effect on speech.
+
+
+
+
+                                                 14
+<PARSED TEXT FOR PAGE: 15 / 42>
+KATHLEEN ROBERTA BELL                                     Childhood apraxia of speech and speech regression
+
+
+
+7 How might circulation affect the tongue?
+Signals from the carotid sinus reach the nucleus of the solitary tract via the glossopharyngeal
+nerve (CN IX). The vagus (CN X) carries aortic and cardiopulmonary signals. The hypoglossal
+nerve (CN XII) supplies most tongue muscles, including the genioglossus, which helps keep the
+upper airway open [56, 72].
+Evidence in awake adults
+In five adults, raising mean arterial pressure from 89 to 107 mmHg with phenylephrine reduced
+the inspiratory burst of genioglossus activity [73]. The question for speech concerns the opposite
+direction of pressure change, while a speaker is preparing an utterance. The human experiment
+did not test that sequence.
+In seven men, activity was highest head-up and lowest head-down. Inflating antishock trousers
+removed the difference [74]. Another study found higher average activity supine than upright [75].
+Posture changes both airway geometry and circulation. Standing or walking cannot establish a
+pressure effect.
+Airway pressure and arterial pressure must also be distinguished. Breathing effort and narrowing
+of the airway can alter tongue activity even when the cardiovascular signal is unchanged.
+What direct nerve recordings add
+In a study of eight dogs under anaesthesia, paralysis and mechanical ventilation, reducing venous
+return lowered arterial pressure and increased peak hypoglossal activity over the next three to
+five breaths. Peak recurrent laryngeal and phrenic activity did not change significantly. Carotid
+clamping increased both systemic pressure and hypoglossal activity, illustrating why pressure
+measured elsewhere may misrepresent the local sensory signal [76].
+In 12 ventilated cats, raising pressure in an isolated carotid sinus inhibited the inspiratory
+hypoglossal burst. The response depended on respiratory phase. Background activity between
+bursts remained unchanged [77]. The stronger prediction concerns the timing and amplitude of
+a respiratory burst. Sustained tongue rigidity would require separate mechanical evidence.
+Local effects of vasopressin
+Local AVP increased inspiratory bursts in newborn mouse hypoglossal preparations through a
+V1a-sensitive mechanism [78]. AVP at a different medullary site inhibited respiratory
+hypoglossal activity in anaesthetised rats [79]. Plasma copeptin indexes systemic secretion [80]. It
+cannot resolve these local effects.
+Expression of chloride transporters NKCC1 and KCC2 changes after birth in rat respiratory
+nuclei, including the hypoglossal nucleus [81]. An effect on speech timing remains speculative.
+Systemic dilution requires neither local AVP action nor delayed inhibition.
+
+
+
+
+                                                 15
+<PARSED TEXT FOR PAGE: 16 / 42>
+KATHLEEN ROBERTA BELL                                      Childhood apraxia of speech and speech regression
+
+
+
+7.1 Tongue position, palatal closure and voicing
+In six adults, mean maximum front-to-back movement of one genioglossus point during quiet
+breathing was 1.02 mm (SD 0.54) [82]. There is no basis for scaling this up in children or
+attributing it to pressure. In 20 adults, greater inspiratory resistance led to less forward and more
+downward motion [83]. Require a change exceeding measurement error that predicts closure
+failure within speakers.
+Nine adults began correcting a tongue displacement during a vowel within 100 ms [84]. Some
+genioglossus motor units fire during vowels in expiration [85]. The time available to a child
+cannot be inferred by comparing adult correction latency with the lead before exhalation [20].
+CN XII stimulation in 18 adults with sleep apnoea raised median shear-wave velocity in the
+stimulated-side genioglossus by 81% [86]. Reflex recruitment may differ. Waking tongue
+stiffness was lower in nine adults with apnoea than in seven controls [87]. Sustained bracing
+requires an independent mechanical change restricting movement across sounds [88]. Greater
+stiffness could stabilise an accurate movement.
+Separate vagal outputs
+Vagal sensory, cardiac and branchial motor functions can change independently [56, 89]. In mice,
+one molecularly identified population of nucleus ambiguus neurons innervated cardiac ganglia
+without supplying the upper airway or oesophagus [57]. Heart rate variability cannot reveal the
+motor command to the vocal folds or palate.
+In cats, increased pressure shifted the timing of a muscle that opens the vocal folds relative to the
+diaphragm, depending on sleep state [90]. In a cough preparation, reduced venous return affected
+inspiratory activity of that muscle without a corresponding significant change in measured
+thyroarytenoid responses [91]. Neither result predicts the sign of a speech effect.
+The palatoglossus links the tongue to the soft palate. Branches from both IX and X reach it [92].
+Greater opening behind the palate with bilateral versus unilateral tongue protrusion during
+implanted stimulation demonstrates coupling in an airway task [93]. Speech requires a different
+seal.
+In three children with CAS and three peers, measures of closure timing and estimated opening
+differed during a nasal-to-oral transition [94]. Eight boys with suspected CAS differed from eight
+peers in voice stability [95]. Neither study measured pressure reflexes. A change in voicing for /p/
+and /k/ with accurate tongue closure would weaken a tongue-only explanation.
+Sensory blockade in adults could impair airway protection during swallowing while voluntary
+closure remained robust [96]. Document swallowing separately without reproducing unsafe
+episodes.
+
+
+
+
+                                                  16
+<PARSED TEXT FOR PAGE: 17 / 42>
+KATHLEEN ROBERTA BELL                                           Childhood apraxia of speech and speech regression
+
+
+
+8 How much dilution is enough to matter?
+Purkinje cells provide inhibitory output from the cerebellar cortex. Their dendrites lie among the
+processes of Bergmann glia, specialised astrocytes that regulate the local extracellular
+environment. Because glial ion uptake can change how nearby neurons fire, the distribution of
+solutes between the two cell types matters even when the total tissue change is small [97, 98, 99].
+A response at small changes in the surrounding medium
+As the medium around cultured cerebellar granule neurons was diluted by 1.8 mOsm per minute,
+labelled taurine release increased at a fall of about 2%. The cells maintained volume during
+gradual dilution [100]. In a separate astrocyte culture study, lowering osmolarity by 5% and 10%
+increased labelled taurine efflux by about 30% and 70%, respectively [101]. These are relative
+changes in efflux. The fraction of the cell’s supply lost cannot be inferred.
+Release of a solute may help maintain cell volume. The 2% decrease in culture was much faster
+than the 1.8% fall in children (Section 6.1). Neither measured the fluid surrounding an intact
+Purkinje cell.
+Two neighbouring cell populations at a much larger exposure
+Nagelhus, Lehmann and Ottersen lowered rat plasma osmolality by 15–20%. At four hours they
+found markedly different estimates depending on which compartment they examined [97].
+
+ Measurement                         Change at 4 h           Interpretation
+ Purkinje cell taurine               50–60% lower            The authors inferred substantial loss from the
+ immunolabelling                                             neuronal compartment.
+ Adjacent glial taurine              70–80% higher           The opposite direction supports redistribution
+ immunolabelling                                             towards glia.
+ Whole cerebellar taurine,           12% lower               A tissue average concealed much larger,
+ biochemical assay                                           opposing cellular changes.
+Table 5. Each percentage uses its own reference. The values cannot be added to estimate the amount
+transferred. The experimental exposure was large relative to ordinary physiological variation [97].
+With continuing water loading the tissue reduction reached 32% at eight hours. Restoration of
+plasma osmolality reversed the cellular labelling pattern within the observation period, while the
+bulk tissue shortfall persisted. Several other amino acids also fell. The cellular and tissue
+measurements diverged during recovery. This experiment did not demonstrate a persistent
+shortage inside Purkinje cells [97].
+A follow-up rat study documented glial swelling and increased glial glutamine labelling under a
+similar challenge [98]. Swelling can narrow extracellular space and change the concentrations
+produced by a given ion flux [102]. In separate mouse experiments, stimulating Bergmann glial
+calcium signalling increased potassium uptake and altered Purkinje membrane states and
+firing [99].
+
+
+
+
+                                                     17
+<PARSED TEXT FOR PAGE: 18 / 42>
+KATHLEEN ROBERTA BELL                                           Childhood apraxia of speech and speech regression
+
+
+
+8.1 Recovery after the osmotic challenge
+In rats, brain water rose during acute hyponatraemia but did not differ significantly from controls
+after four days of sustained hyponatraemia [103]. In separate experiments after correction, brain
+electrolytes recovered faster than many organic solutes [104]. These observations distinguish
+water balance from solute restoration. A remaining difference in solute content could be
+harmless.
+A cell can lose solutes, shed water and regain its volume while its composition remains
+altered [97, 104]. In this paper taurine recovery debt means that a specified cell population still
+contains less taurine than age- and cell-matched controls after extracellular conditions and cell
+volume recover. Measuring content and volume separately distinguishes solute loss from
+dilution.
+
+                                                                   Four days of              24 h after rapid
+ Measurement                                      Control
+                                                                 hyponatraemia                     correction
+ Plasma sodium (mmol/L)                                140                    107                            139
+ Plasma osmolality (mOsm/kg)                           297                    232                            293
+ Cerebellar taurine                                    4.4                    0.9                            1.7
+ Cerebellar glutamate                                 11.6                    7.7                          12.0
+Table 6. Lien’s group means in rats, Tables I and III–V [105]. Cerebellar values are mmol/kg tissue water.
+Separate groups experienced extreme conditions. These results provide no clinical guidance on correction.
+The glutamate mean returned near its control value while taurine remained well below its own.
+The measurements combine cell types. In humans, brain spectroscopy in 12 patients with chronic
+hyponatraemia and 10 controls found grey-matter myo-inositol at 49% of the control value. That
+study sampled occipital and parietal regions and cannot resolve Purkinje cell taurine [106].
+What happens if demand returns?
+Law examined slices of superficial cerebral cortex from rats recovering from four days of
+hyponatraemia. On renewed exposure to low sodium at 24 hours of recovery, swelling was
+exaggerated and the response of preloaded taurine was only partly restored. By 48 hours
+responses resembled controls [107]. This is evidence for a temporarily altered response to a
+second challenge in another brain region.
+A second osmotic challenge differs from speaking again. The closer test of the speech hypothesis
+would be whether the response to ordinary neural activity changes after extracellular conditions
+recover. A child’s return to practice is a separate event that needs its own observation.
+
+
+
+
+                                                      18
+<PARSED TEXT FOR PAGE: 19 / 42>
+KATHLEEN ROBERTA BELL                                    Childhood apraxia of speech and speech regression
+
+
+
+8.2 Can recovery alter function without a visible lesion?
+In cultured rat astrocytes, LRRC8A-containing volume-regulated anion channels
+(LRRC8A/VRAC) contribute to osmolyte release [108]. In cerebellar slices, taurine uptake by
+Bergmann glia depended on sodium and chloride [109]. The taurine transporter TauT, encoded by
+SLC6A6, is a candidate for replenishment [110]. Dependence on ion gradients leaves open
+whether a modest fall in serum sodium limits local uptake.
+ATP powers the sodium–potassium pump, which sustains gradients for transport and contributes
+to potassium clearance in hippocampal slices [111]. Test whether energy availability alters glial
+recovery at matched tonicity. Fever alone cannot establish ATP limitation.
+A graded test. Include stable controls and vary magnitude, rate and duration over the range
+documented in children and in more extreme experiments. Measure local exposure, cell volume,
+taurine content, extracellular potassium and Purkinje firing through recovery and renewed
+demand. Unimpaired function despite residual loss weakens the hypothesis. Impaired function
+with normal taurine points elsewhere. Extracellular taurine can inhibit Purkinje firing [112].
+Intracellular loss alone cannot predict the direction. No current clinical speech measure can
+identify this cellular sequence.
+What a normal scan can and cannot say
+Osmotic demyelination syndrome (ODS) involves damage to myelin after an osmotic
+disturbance. Central pontine myelinolysis describes involvement of the pons. In a review of 106
+reported paediatric ODS cases from 1960 to 2018, eight were infants. Children aged one to five
+years formed the largest age group. The review combined pontine and extrapontine disease [113].
+The missing denominator is the number of children at each age who experienced comparable
+osmotic disturbances. Counts of published cases cannot show that infants are protected or that
+speech difficulties take the place of demyelination. Human tissue studies show rapid myelination
+in the pons during infancy [114]. Pontine lesions have been reported even at 40 days of age [115].
+A routine structural scan cannot recover the earlier timing of cellular events. A normal scan
+supplies no evidence of impaired recovery. The rat injury model in Table 6 cannot establish a
+mechanism without injury.
+Seja and colleagues studied mice in which the potassium–chloride cotransporter KCC2 was
+disrupted in either cerebellar granule cells or Purkinje cells. With granule-cell disruption,
+baseline eye movements and one form of short-term learning were preserved, yet the animals had
+difficulty consolidating a learned change in the timing of the vestibulo-ocular reflex. Purkinje-
+cell disruption affected baseline performance and learning as well [116].
+This genetic experiment separates performance from consolidation. Whether an osmotic change
+can produce such a dissociation in speech remains open.
+
+
+
+
+                                                19
+<PARSED TEXT FOR PAGE: 20 / 42>
+KATHLEEN ROBERTA BELL                                    Childhood apraxia of speech and speech regression
+
+
+
+9 Movement, correction and learning
+Brief pauses in Purkinje firing were associated with overshoot during protrusion and slower
+return during retraction as marmosets aimed the tongue at food [32]. Mouse recordings link
+Purkinje activity to tongue direction and adjustments to a moving drinking target [117]. Measure
+deceleration, endpoint variability and reversal time separately in speech.
+Early Purkinje activity can shape dendrites and connections with cerebellar nuclei in mice [118].
+Neither feeding nor early circuit development establishes a mechanism for human lexical stress.
+Which interval changed?
+Adults with cerebellar degeneration adapted less to a consistent change in auditory feedback
+across attempts yet made larger immediate corrections during an utterance [119].
+Karlin and Parrell prolonged the vowel participants heard in “best”. Controls shortened their
+produced vowel by 16.2 ms on average. The cerebellar group failed to shorten it and showed a
+mean increase of 8.12 ms (34 per group). Ten speakers with duration-discrimination thresholds
+above 60 ms accounted for most of that increase (+24.0 ms). The other 24 showed no significant
+change. Both groups lengthened the following /s/ in reaction to the delay [33].
+Difficulty perceiving the duration change is a competing explanation. Measure perception
+independently before assigning a learning deficit. A prolonged vowel, a long silence and loss of
+emphasis are different outcomes. In children with CAS, segmentation and the decline in pitch
+across a phrase can dissociate [120]. Neither measure alone identifies a lexical stress error.
+A child could likewise adjust the current sound yet fail to retain a useful correction. Auditory
+masking changed voice onset time and vowel space in nine children with CAS as a group. The
+same effect was undetected in ten children with speech delay and eleven typically developing
+children [121]. This tests reliance on feedback without localising a deficit.
+Grigos and Case examined first-syllable movements in eight children with CAS and eight peers,
+with follow-up three days after practice. In the CAS group, improvements in consonant and
+vowel accuracy and changes in movement control were limited to practised words [122]. This
+makes transfer to new words an informative outcome.
+Are these findings specific to apraxia?
+After childhood posterior fossa tumour surgery, nine of thirteen participants had predominantly
+mild dysarthria [123]. Cerebellar involvement can therefore be relevant to differential diagnosis
+even when a study finds a difficulty confined to execution.
+Difficulties can also coexist. In a rare genetic disorder involving FOXP1, all 16 people assessed
+for dysarthria showed features of it. Of 14 who provided connected speech, 12 produced sounds
+inconsistently, 13 had difficulty with transitions and 13 made prosodic errors [124]. An execution
+difficulty can coexist with all three signs.
+
+
+
+
+                                                20
+<PARSED TEXT FOR PAGE: 21 / 42>
+KATHLEEN ROBERTA BELL                                          Childhood apraxia of speech and speech regression
+
+
+
+10 From one attempt to the next
+Suppose a child produces the first syllable of “pony” accurately after several tries. The child may
+have corrected a single movement, learned how to say that word, or acquired an adjustment that
+can be used in other words. Each achievement calls for a different comparison.
+What the Sodium Struggle Hypothesis contributes
+The pressure and water-retaining responses to volume loss can begin while a blood pressure
+reading and serum sodium concentration still fall within their usual ranges. Dilution may follow
+later. Restoration of tissue solutes may take longer still [59, 62, 63, 67, 104]. A single observation
+cannot reconstruct this sequence.
+The specific developmental prediction is that a changing starting position will interfere most
+with learning when local recovery is incomplete. A child who has to correct the tongue’s
+approach to a consonant may produce the right sound on a particular attempt yet fail to retain the
+adjustment. The interaction requires a period when variation in starting position, impaired
+recovery and actual opportunities to practise coincide.
+If the child stops practising during illness and resumes after complete recovery, this proposed
+interaction loses its opportunity to act. An isolated effect on the first sound would still be worth
+studying. It would leave the developmental explanation unconfirmed.
+A prediction that could survive recovery
+If the disturbance affects acquisition of speech programmes, a persistent programming
+impairment could meet the definition of CAS. At a later visit, the child may still have trouble
+sequencing gestures under predictable conditions even though an inhalation no longer predicts a
+failed attempt.
+This distinction is particularly important in the interpretation of regression. Disrupted acquisition
+by itself cannot explain the disappearance of a well-established word. A narrower possibility
+concerns words still being consolidated. After comparable opportunities to use them, newly
+acquired words should take longer to recover than well-established words matched for movement
+complexity. An immediate return to previous accuracy would instead favour a temporary
+interruption of performance.
+What would link the observations?
+A developmental account requires an independently dated exposure followed by a change in
+practice and later retention. The physiological studies must also show that the measured exposure
+can impair local recovery. Either line of evidence on its own leaves an important part of the
+explanation open.
+Scope Salivary ion transport and suppression of vocalisation to preserve venous return were considered and
+set aside for lack of direct evidence linking either to this pattern.
+
+
+
+
+                                                    21
+<PARSED TEXT FOR PAGE: 22 / 42>
+KATHLEEN ROBERTA BELL                                    Childhood apraxia of speech and speech regression
+
+
+
+11 Speech changes during illness and recovery
+A 42-year-old man with Addison’s disease presented with supine pressure of 90/50 mmHg,
+serum sodium of 111 mmol/L and osmolality of 230 mOsm/kg. He had ataxia and scanning
+dysarthria, with no apparent cranial nerve signs. The authors documented speech at presentation
+and after recovery on video. Both dysarthria and ataxia resolved by day 14 during
+treatment [125]. Several physiological variables changed together. The examination could not
+isolate a pressure reflex, a cerebellar osmolyte effect or an endocrine consequence.
+A six-year-old with Addison’s disease presented with sodium of 96 mmol/L. By day three it had
+risen to 128 mmol/L. Slurred speech and ataxia appeared on day four and resolved over the
+following week [126]. A chart review limited to the lowest sodium reading would misclassify the
+timing. Severe illness, the preceding exposure and the course of correction must all remain in the
+analysis. Neither report described developmental CAS.
+In an adult dialysis study, four of six treated participants showed a reversible rise in the
+minimum pressure needed to initiate phonation during fluid removal [127]. They began with
+excess volume and moved towards grossly normal volume. This provides a reason to distinguish
+phonatory effort from difficulty placing the tongue. It gives no estimate of the effect of low
+pressure on a child’s first syllable.
+When understanding of speech also changes
+A child who no longer understands familiar spoken words requires a different investigation from
+a child who selects the referent but cannot produce the word. Check hearing [48]. Landau–
+Kleffner syndrome is one uncommon consideration in acquired language loss [128]. Record the
+clinical history, seizure concerns and results of medically indicated investigations. Late or
+atypical language loss can warrant an overnight electroencephalogram. Autism or speech sound
+errors alone do not warrant routine electroencephalography (EEG) [47].
+In 149 children referred for overnight EEG after regression, epileptiform abnormalities were
+more common with isolated language regression than with regression in the context of autism
+(60% versus 31%) [129]. In another series of 64 young autistic children without a seizure history,
+epileptiform findings did not differ significantly by regression history [130]. Selection and
+comparison groups matter. An abnormality alone cannot assign the cause of a child’s word loss.
+Alternative pathways through an illness
+Record fever, inflammation where already measured, sleep disruption, oxygenation, pain,
+hearing and reduced opportunity to speak. Compare equally ill children whose tonicity remained
+normal. Evidence that decline began before fluid losses, or that it followed a broader
+neurological change with no measurable volume or tonicity disturbance, would weaken the
+specific sequence proposed here.
+
+
+
+
+                                                22
+<PARSED TEXT FOR PAGE: 23 / 42>
+KATHLEEN ROBERTA BELL                                     Childhood apraxia of speech and speech regression
+
+
+
+12 How to test the diagnostic explanation
+Recruit consecutive children with a documented diagnosis of CAS across several services,
+irrespective of illness or laboratory history. Analyse children with and without autism separately.
+Record suspected CAS separately from cases with too little speech to classify. Compare children
+with dysarthria, other speech sound disorders, speech motor delay and typical speech.
+Does this add anything to speech motor delay?
+Speech motor delay (SMD) describes imprecise or unstable production that falls short of criteria
+for CAS or dysarthria [131]. In a study of 31 children with CAS, 23 with SMD and 39 typically
+developing peers, the CAS group had lower nonword repetition accuracy and auditory
+discrimination scores than the SMD group [132]. Differences in listening and language demands
+can therefore complicate a sequencing test.
+SMD describes a profile. The proposed physiological effect predicts which attempt will fail
+within the same child, above what the profile and task already predict. If the effect is just as
+common and large in SMD, it may be a shared influence on execution. A new diagnostic
+category would require additional evidence.
+Three requirements for the stronger claim
+1 Reconstruct the original pattern. Before examining physiology, independent speech-
+language pathologists identify the signs on which the original decision rested. Rate the adequacy
+of recordings and the possibility of mixed disorders. A later improvement cannot establish an
+earlier diagnostic error.
+2 Predict a later visit. Use earlier trials to predict successes and errors on new words and
+visits. Compare a model using clinical and task information with one that adds pre-movement
+breathing, tongue position and, where valid, circulation. Require a prespecified improvement for
+each original feature, beyond what shuffled records predict. Test movement during the word
+separately so the model cannot use the error to predict itself.
+3 Demonstrate preserved capacity. Test ordering, scaling and stress in independent tasks
+across several predictable starts. Require performance within prespecified peer limits with
+adequate precision. If a core sign persists under stable conditions, the proposed account is
+incomplete. Lack of a statistically significant difference cannot establish equivalence.
+A child meeting all three conditions is a candidate for diagnostic review. A child who shows a
+breath effect alongside persistent planning or programming difficulties may need both
+contributions described. The consequences for classification depend on which features remain
+unexplained.
+
+
+
+
+                                                 23
+<PARSED TEXT FOR PAGE: 24 / 42>
+KATHLEEN ROBERTA BELL                                     Childhood apraxia of speech and speech regression
+
+
+
+12.1 Recording the attempt before speech is audible
+Begin with adults and older children. Synchronise pressure, respiratory bands, airflow, tongue
+ultrasound, head and jaw tracking, and audio. Validate fit and movement tolerance. In 15
+intensive care patients aged 0–4 years, three finger cuff measurements had device or application
+errors [133].
+Start in toddlers with respiratory bands and audio. Add ultrasound when tolerated. Without
+reliable circulation data only the respiratory transition can be tested. Never induce hypotension
+or breath holding.
+Prespecify the opportunity to speak
+Show the word in advance. Vary the interval to a single cue. Define the observation window
+before scoring. Separate silent attempts, unclear intention and declined turns. Code omission
+only if the surviving portion is identifiable. Reanalyse ambiguous fragments under both
+assignments.
+Before the gesture. Track tongue position relative to the jaw from the preceding utterance.
+Speech movements may precede exhalation [20]. Correct for sensor delay. Anchor silent attempts
+to the cue.
+Primary outcome. For cued strong–weak attempts with an identifiable second syllable, score
+absence of the first vowel in the observation window. Mask assessors to physiology. Report
+consonant errors, latency and silent attempts separately.
+Primary comparison. Does the excess risk of a missing first vowel after inhalation versus a
+matched pause within a breath increase as pre-gesture arterial pressure falls relative to baseline?
+Model this interaction with speaker and word effects. Match prior gesture, stress and time to the
+cue. Never match on the resulting delay to voice. Record lung volume, effort, breath depth and
+posture.
+At comparable pressure. If validated flow or stroke volume measurements are available,
+compare the same target during lower and usual filling. Require a corroborating circulatory
+response. Otherwise leave compensation unclassified.
+Secondary measures. Record movement, closure, nasal escape and release-to-voice interval.
+Submental surface electromyography cannot isolate CN XII [134]. Ultrasound shows contour and
+movement [25, 88]. Bracing requires a mechanical measure.
+What can be compared safely?
+Develop accessible tasks and stopping rules with autistic people, people with CAS, AAC users,
+families and clinicians. Obtain ethics approval, consent and assent as appropriate. Record
+hearing, oral structure, languages, airway obstruction, medication, comprehension and fatigue.
+Replicate the primary comparison in new speakers and words.
+
+
+
+
+                                                 24
+<PARSED TEXT FOR PAGE: 25 / 42>
+KATHLEEN ROBERTA BELL                                    Childhood apraxia of speech and speech regression
+
+
+
+12.2 Testing capacity independently of reviewer opinion
+Decide what evidence would be sufficient
+Predictable starts. Use familiar carrier phrases ending in different vowels before the same
+target. Repeat each approach in predictable blocks and verify the pre-gesture contours relative to
+the jaw. Compare adaptation across approaches with that of matched peers. A change of carrier
+also changes coarticulation, so test that effect in both groups. Define a departure from the
+expected contour using independent trials, before scoring success. Control cueing and vary
+sequence length separately.
+Reproducibility. Train on one visit and predict a later visit with unpractised items. For every
+original sign, prespecify a minimum improvement over a model including rate, cue, word
+properties, prior performance and task. Require replication of the predicted direction. For a
+binary sign, compare mean squared probability error. For group estimates resample by child. For
+individual decisions use repeated blocks across visits. Compare with time-shuffled records that
+preserve task blocks. Test whether circulation adds information beyond breathing. Estimate the
+total association before adding possible intermediate movements.
+Equivalence. For each sign and independent capacity task, fix the largest acceptable difference
+from matched peers using clinical judgement and independent repeatability data before
+unblinding. Require the entire 90% confidence interval within those margins for each predictable
+condition. Too few repetitions, an unstable measure or inadequate matching leaves the child
+unclassified.
+Separate the result from the effect of seeing it
+Use a common protocol for repeated words, transitions, stress and examination for dysarthria [2,
+9, 12]. Calibrate speech-language pathologists on a separate sample. Obtain three independent
+assessments blinded to physiology and report agreement before adjudication. Repeat a subset
+across sessions. Allow mixed and indeterminate classifications.
+Randomly assign independent panels to the same recordings with or without the factual
+physiological record. Mix comparison cases into both sets and conceal the original diagnosis.
+Apply the rule in Section 12 separately from panel impressions. Report both panels’ CAS ratings
+separately and the paired difference by child. Reviewers might be influenced simply by seeing an
+abnormal trace.
+For children with and without autism separately, report the proportion of all children originally
+diagnosed who meet all three requirements in Section 12, with confidence intervals. Report
+coexisting difficulties, continuing support for CAS, other explanations and unresolved cases
+separately. Show the range if all or none of the unassessable children met the standard. Compare
+the two groups directly with uncertainty intervals. A change in opinion alone does not establish
+misclassification.
+
+
+
+
+                                                25
+<PARSED TEXT FOR PAGE: 26 / 42>
+KATHLEEN ROBERTA BELL                                            Childhood apraxia of speech and speech regression
+
+
+
+13 Learning, retention and diagnostic reliability
+Within a session. Record repeated attempts at familiar and unfamiliar sequences. Measure
+changes within the current sound separately from improvements on the next attempt. Estimate
+learning on a distinct task before testing whether starting-position variability predicts
+disproportionately large transition errors in children who adapt less well (Table 7).
+Across sessions. Compare end-of-practice accuracy with an uncued assessment three days later,
+including unpractised words [122]. Prespecify change in the proportion of correct trained
+transitions as the retention outcome. Analyse transfer separately. Keep failed starts in the
+denominator, distinguish missing recordings from omissions and record current respiratory
+conditions. Repeat the comparison when the initial execution difficulty has resolved.
+
+ Observed pattern           Learning and retention preserved          Learning and retention reduced
+ Stable starting            Consistent attempts after allowing for Poor retention or transfer even when
+ position                   normal variability.                    starting conditions repeat.
+ Variable starting          Early errors that diminish when the       Largest transition errors and poorer
+ position                   same position recurs.                     use of prior corrections when starting
+                                                                      position varies.
+Table 7. Assess learning in separate trials. A behavioural interaction can arise without osmotic disturbance.
+Attribution to compensatory physiology requires independent evidence of the physiological sequence and its
+timing relative to practice.
+
+How reliable is each endpoint?
+Murray and colleagues recruited 23 expert clinicians to assess samples from 92 children. Three
+experts rated each sample. Agreement on CAS was low for both the categorical diagnosis (κ =
+0.187, 95% CI 0.089–0.286) and the continuous rating of CAS likelihood (intraclass correlation
+0.183, 95% CI 0.037–0.347) [13]. A consensus label could hide this disagreement.
+In a study of 56 participants aged 9–16 years, item-level agreement for lexical stress was modest
+(κ = 0.425). Reliability of overall stress accuracy was lower than for consonant accuracy
+(intraclass correlations 0.574 and 0.941) [135]. These estimates cannot be assigned to toddlers.
+Report incomplete words separately because requiring both vowels may exclude the most
+difficult attempts.
+Feasibility rule. Before linking exposure and outcome, pilot repeatability of retention scores and
+diagnostic ratings. Specify the smallest important effect and required precision. Simulate how
+plausible classification errors and missing data would affect power and the estimated contrast.
+Kappa alone gives neither sensitivity nor specificity. If diagnostic uncertainty could obscure that
+effect, treat CAS risk estimates as exploratory. A reproducible retention difference is a learning
+outcome in its own right.
+
+
+
+
+                                                      26
+<PARSED TEXT FOR PAGE: 27 / 42>
+KATHLEEN ROBERTA BELL                                          Childhood apraxia of speech and speech regression
+
+
+
+13.1 Defining exposure before reviewing speech
+Review episodes from documented syllable practice to the third birthday, a proposed interval.
+Separate neonatal and earlier events. Repeat using age alone. For regression, require established
+word use before exposure and documented loss afterwards.
+Two independent reviewers blinded to later outcomes
+In each low-tonicity group require sodium below 125 mmol/L with documented low effective
+osmolality. Reference groups require normal sodium and tonicity. Classify by the first valid pre-
+treatment sample. Report the nadir separately. Review measured osmolality, glucose, other
+osmoles and assay method against age-specific laboratory limits [58, 65]. This analytic restriction
+gives priority to larger disturbances. One guideline uses this value for clinical escalation [136].
+No sodium threshold for speech impairment has been established.
+Separate below 120 from 120–124 mmol/L when numbers permit. Prespecify 125–129 and 130–
+134 as secondary strata, each with confirmation of low tonicity. Keep treatment-emergent
+changes separate. Analyse the full continuous distribution, rate of change, duration, symptoms
+and time to recovery. Avoid extrapolating a severe-exposure result to a small change or
+assigning mild episodes to the reference group.
+Require documented negative balance or compatible losses with corroborating weight change or
+serial perfusion findings. Assess pressure, urine indices, kidney function and timing of
+treatment [58, 137]. Require positive evidence of preserved volume. Keep uncertain cases
+separate.
+
+ Episode classification        Predicted early feature                 What the comparison tests
+ Hypovolaemic hypotonic        Breath-linked timing variation may      The strongest joint prediction
+ hyponatraemia                 precede or persist into dilution.       requires altered practice during
+                                                                       recovery.
+ Euvolaemic hypotonic          Osmotic recovery could be affected      Does low tonicity alone predict a
+ hyponatraemia                 without volume loss.                    similar learning effect?
+ Hypovolaemia with             A breath-linked error may occur         Does speech recover as the
+ normal tonicity               without osmotic stress.                 immediate challenge resolves?
+ Preserved volume and          Illness can still affect speech         Estimate the background change
+ normal tonicity               through fatigue, pain or reduced        during comparable illness.
+                               practice.
+Table 8. Classify the exposure and the evidence for compensation separately. Neither pressure nor AVP alone
+identifies a group. Analyse hypertonic and fluid-overloaded states separately.
+Date the losses, intake, perfusion findings, sodium and osmolality changes, treatment and return
+to practice. Separate documented volume-first episodes from those first observed with both
+abnormalities, reverse sequences and unrelated illnesses. A later normal blood result cannot date
+cellular recovery.
+
+
+
+
+                                                     27
+<PARSED TEXT FOR PAGE: 28 / 42>
+KATHLEEN ROBERTA BELL                                     Childhood apraxia of speech and speech regression
+
+
+
+13.2 What can a longitudinal study establish?
+The records study begins with children who experienced a documented illness, regardless of later
+speech diagnosis. The diagnostic study in Section 12 begins with children who already have a
+diagnosis. They answer different questions and require different denominators.
+The longitudinal comparison
+Follow-up testing at a common age is needed to measure retention. If ratings are reliable,
+estimate standardised absolute risks of adjudicated CAS. Compare the risk difference associated
+with volume depletion in hypotonic hyponatraemia with the same difference at normal tonicity.
+Report the difference between those differences with a confidence interval. A positive value
+supports an excess joint association on this scale. It cannot demonstrate AVP mediation.
+Compare illnesses of similar cause and baseline severity. Account for prematurity, frequency of
+testing, opportunities to practise, hearing and prior development. Date hypoxia, seizures,
+haemorrhage and treatment before deciding whether they precede the exposure or could mediate
+an effect. Repeat with alternative volume classifications and assumptions about missing or
+disputed outcomes.
+Why illness and outcome definitions matter
+Of 147 infants born before 29 weeks, 114 had neurodevelopmental outcome data. Larger
+fluctuations in glucose-corrected sodium over ten days were associated with death or
+neurodevelopmental impairment at 18 months after adjustment for gestational age [138]. The
+association lost statistical significance after further adjustment for illness severity and anti-
+inflammatory drug exposure [139]. Fluctuation includes changes in either direction and cannot
+identify the proposed hypovolaemic subgroup.
+Prolonged low cerebral oxygenation identified preterm infants with poorer outcomes at 18
+months [140]. At three years, another cohort of 149 very preterm and 151 term-born infants
+showed poorer language scores in the preterm group but similar speech and voice outcomes [141].
+Development before exposure
+Imaging of 71 children with CAS and 30 peers identified postcentral, thalamic and frontal tract
+differences [142]. In a magnetoencephalography study, seven boys with CAS differed from 19
+typically developing peers in speech-related motor rhythms near left precentral regions [143].
+These findings support examining more than one part of the speech network.
+In mice, neuronal activity can promote myelination [144]. Axons and oligodendroglia influence
+each other during development [145]. A scan obtained after years of speech practice cannot date a
+tract difference. Follow network findings prospectively. Test whether measurements made before
+an illness predict performance across stable starts, and whether physiological information adds
+predictive value within the same child.
+
+
+
+
+                                                 28
+<PARSED TEXT FOR PAGE: 29 / 42>
+KATHLEEN ROBERTA BELL                                     Childhood apraxia of speech and speech regression
+
+
+
+14 What can a genetic finding explain?
+The three children in the Kaspi cohort whose research assessments differed from their clinical
+diagnoses illustrate why a genetic explanation of a developmental condition need not identify the
+speech function involved [5]. For the 52 probands without a high-confidence finding, the genetic
+question remains open. An unresolved genetic result supplies no positive evidence of a
+circulatory or osmotic cause [5, 146].
+One gene can affect several tissues
+Bruce and Peter described three children with different de novo variants involving BCL11A. All
+three had apraxic speech and difficulties with fine and gross motor coordination [147]. The gene
+illustrates pleiotropy, the capacity of one gene to affect several traits.
+In a separate classification of 102 autism-associated genes, BCL11A qualified in the secretory
+and metabolic response group [148]. The basis was an effect in pancreatic tissue. When Peiris and
+colleagues reduced BCL11A expression in reaggregated human pancreatic islet cells, insulin
+secretion increased [149]. This finding explains the classification. It gives no reason to attribute
+the children’s speech difficulties to insulin.
+A different experiment addressed cerebellar function. Selective disruption of Bcl11a in mouse
+Purkinje cells slowed spontaneous firing, made it less regular and impaired motor learning.
+Dendrites and cell survival were also affected [150]. The experiment did not test low tonicity or
+speech. It cannot tell us whether a child with a particular variant would be unusually sensitive to
+an osmotic challenge.
+Three questions for children with and without autism
+Baseline coordination. Does the child show a persistent difference in speech timing across
+several predictable starting positions when well? This could explain a group difference even if
+both groups respond identically to illness.
+Exposure frequency. Within a defined genetic group, do children with renal or feeding
+difficulties have more verified episodes of low volume or tonicity? Compare testing frequency as
+well as results. More frequent testing alone can increase detection.
+Response to a comparable exposure. Given similar prior performance, illness severity, volume
+loss and tonicity, does a particular variant predict a larger change in timing or a longer delay in
+recovery? Evidence for one of these three effects cannot establish either of the others.
+
+
+
+
+                                                 29
+<PARSED TEXT FOR PAGE: 30 / 42>
+KATHLEEN ROBERTA BELL                                     Childhood apraxia of speech and speech regression
+
+
+
+14.1 How to distinguish susceptibility from exposure
+Why a shared genetic interval is insufficient
+In the 16p11.2 cohort (Section 1.1), 30 children completed a motor assessment. Examiners
+reported reduced tongue strength in 16 and reduced soft palate contraction in 14 [8]. These counts
+concern the tested subgroup. They do not show which signs occurred together or measure CN
+XII or CN X activity during speech. In separate human and mouse studies, Yang and colleagues
+implicated TBX6, a gene in this interval, in congenital anomalies of the kidney and urinary
+tract [151]. Neither study shows that a kidney anomaly altered sodium balance in a child with
+CAS. The cohorts cannot be paired at the individual level.
+The distinction affects study design. Suppose reduced tongue strength is already evident when a
+child is well. A comparison with unaffected peers during illness cannot establish that the child’s
+response to illness was unusual. A measurement before illness and a comparable measurement
+during recovery are needed to estimate the change.
+Two complementary comparisons
+Within a genetic subgroup, compare children who have and have not experienced a verified
+episode. Then compare children from different genetic groups after similar episodes. The first
+comparison addresses exposure within a shared background. The second asks whether that
+background modifies the response. Both need information about the child’s earlier speech, access
+to care and opportunities to practise.
+Existing clinical genetic results should be classified according to the type and extent of testing.
+Distinguish an explanatory pathogenic or likely pathogenic result from an uncertain result, a
+completed test without an explanation and no testing. These groups may differ in the reasons for
+referral [146]. A child who was never tested cannot serve as a genetic negative control.
+What would count as evidence?
+Prespecify the genetic comparison, physiological measurement and speech endpoint before
+looking at the change in performance. A larger drop in uncued retention at similar exposure
+would warrant replication in another cohort. A baseline difference with similar recovery would
+favour a continuing difference in motor capacity over altered recovery. Where a variant is rare,
+reporting individual trajectories and their uncertainty may be more informative than pooling
+dissimilar variants.
+The 102-gene classification organises evidence by the phenotype and tissue that were actually
+measured [148]. A gene shared by two lists cannot establish a common physiological disturbance.
+The relevant observation is how a particular child’s performance changes under documented
+conditions.
+
+
+
+
+                                                 30
+<PARSED TEXT FOR PAGE: 31 / 42>
+KATHLEEN ROBERTA BELL                                            Childhood apraxia of speech and speech regression
+
+
+
+15 What would change the conclusion?
+The most informative result could be a partial one. A child who reliably recovers an opening
+consonant after a change of starting position might still need help producing word stress
+elsewhere. The first finding matters even if the entire pattern remains unexplained.
+
+ Claim                   Evidence required                          Finding that counts against it
+ The whole pattern       The original signs recede across           Stress remains atypical away from
+                         predictable starts. The child adjusts to   breath onset despite normal movement
+                         changes and can sequence unfamiliar        and voicing intervals. This defeats the
+                         targets.                                   full account if stress informed the
+                                                                    diagnosis.
+ A breath-linked         The difference recurs on later trials of Any pause has the same effect.
+ effect                  the same target after comparable         Shuffling the breath records predicts
+                         pauses.                                  equally well.
+ Circulatory             Circulation predicts a change beyond       The breathing association remains but
+ compensation            breathing, airway effort, arousal and      reliable measures of compensation add
+                         task demands.                              no information.
+ A specific tongue       Tongue movement, oral seal and             The predicted movement is preserved. A
+ or vagal                voice timing are measured separately       heart-rate association alone cannot
+ mechanism               in the same attempt.                       rescue the claim.
+ Incomplete cellular     A relevant exposure leaves a               At the exposures seen in children,
+ recovery                measurable local deficit and impaired      solutes recover normally. Only much
+                         response to renewed demand.                larger changes impair function.
+ A lasting effect on     The exposure precedes altered              Retention is preserved or practice never
+ learning                practice and poor retention after          overlaps the disturbance.
+                         execution recovers.
+ Loss of established     Prior stable use, subsequent               The words return promptly at prior
+ words                   opportunities and a selective change       accuracy or understanding declines just
+                         in production.                             as much.
+Table 9. Each test requires adequate variation, reliable measurements and enough precision. Otherwise the
+finding is unresolved. A result can weaken one claim while leaving another open.
+
+From partial explanation to clinical interpretation
+A recoverable difference in the first consonant may matter to a child even when it explains only
+one sign. The clinical question then becomes which difficulties remain when that influence is
+reduced.
+
+
+
+
+                                                      31
+<PARSED TEXT FOR PAGE: 32 / 42>
+KATHLEEN ROBERTA BELL                                           Childhood apraxia of speech and speech regression
+
+
+
+15.1 Implications for assessment and research
+Consider a child who says “nee” while pointing to a toy pony. The intention may be clear to
+everyone in the room. The recording may still leave open whether the child attempted the first
+syllable silently, omitted it, or used a familiar abbreviated form. A later production of “pony”
+following a model tells us something about the child’s response to support. It cannot tell us
+which of those possibilities occurred on the first occasion.
+
+  Clinical observations for speech-language pathologists
+  Is this sample representative? A caregiver may know that a word usually sounds quite
+  different. If illness, fatigue or discomfort affected the session, it may help to obtain another
+  sample when the child feels well while continuing indicated care.
+  What changed between attempts? A model, a cue, a change of rate and a breath can occur
+  together. Recording them separately preserves the difference between a useful observation and
+  an explanation. When the first vowel is missing, the intended stress contrast cannot be judged
+  from that attempt.
+  What does the child retain? A word that becomes clearer with help may still be difficult in
+  conversation. Later uncued use of the same word and transfer to another word tell us different
+  things about learning. The child’s usual communication supports should remain available.
+  These observations supplement clinical assessment [2, 42]. They cannot identify a circulatory or
+  electrolyte disturbance, justify provoking symptoms or provide a reason to delay evaluation of word loss.
+
+Limits of the evidence
+A pressure response in an experimental preparation, an adult’s tongue movement during
+breathing and a child’s attempt at a word are different observations. No study reviewed here
+measured the proposed sequence from volume loss through altered cellular recovery to later
+speech learning in children. The anatomical and physiological evidence motivates the
+comparisons. It cannot establish the frequency of an alternative diagnosis or a general
+explanation of autism.
+Conclusion
+Could some children diagnosed with apraxia retain the capacity to plan and programme speech?
+The strongest evidence would combine an explanation of every sign that supported the diagnosis
+with successful adjustment across different predictable starts. If only the opening sound changes,
+that is the limit of the finding. If the child has lasting difficulty programming movements, a
+physiological contribution to its development remains compatible with CAS.
+
+
+
+
+                                                     32
+<PARSED TEXT FOR PAGE: 33 / 42>
+KATHLEEN ROBERTA BELL                                       Childhood apraxia of speech and speech regression
+
+
+
+References
+1.   American Speech-Language-Hearing Association. Childhood apraxia of speech. Position statement.
+     2007. Accessed 17 December 2026. ASHA PS2007-00277
+2.   American Speech-Language-Hearing Association. Childhood apraxia of speech. Practice Portal.
+     Accessed 17 December 2026. ASHA
+3.   Bell KR. How Early-Life Sodium-Volume Instability Could Contribute to Childhood Apraxia of
+     Speech: An osmotic-volume and speech-output timing hypothesis. ResearchGate preprint. 2026.
+     doi:10.13140/RG.2.2.34152.23042
+4.   Bell KR. The Sodium Struggle Hypothesis: Autism as a Manifestation of Compensatory Physiology
+     in Coupled Osmotic–Volume Defence. Zenodo. Version 7. 2026. doi:10.5281/zenodo.23875053
+5.   Kaspi A, Hildebrand MS, Jackson VE, et al. Genetic aetiologies for childhood speech disorder:
+     novel pathways co-expressed during brain development. Mol Psychiatry. 2023;28:1647–1663.
+     doi:10.1038/s41380-022-01764-8
+6.   Murray E, McCabe P, Heard R, et al. Differential diagnosis of children with suspected childhood
+     apraxia of speech. J Speech Lang Hear Res. 2015;58:43–60. doi:10.1044/2014_JSLHR-S-12-0358
+7.   McCabe P, Korkalainen J, Thomas D. Diagnostic uncertainty in childhood motor speech disorders:
+     A review of recent tools and approaches. Curr Dev Disord Rep. 2024;11:105–112.
+     doi:10.1007/s40474-024-00295-x
+8.   Mei C, Fedorenko E, Amor DJ, et al. Deep phenotyping of speech and language skills in individuals
+     with 16p11.2 deletion. Eur J Hum Genet. 2018;26:676–686. doi:10.1038/s41431-018-0102-x
+9.   Iuzzini-Seigel J, Allison KM, Stoeckel R. A Tool for Differential Diagnosis of Childhood Apraxia
+     of Speech and Dysarthria in Children: A Tutorial. Lang Speech Hear Serv Sch. 2022;53:926–946.
+     doi:10.1044/2022_LSHSS-21-00164
+10. Strand EA, McCauley RJ, Weigand SD, et al. A motor speech assessment for children with severe
+    speech disorders: reliability and validity evidence. J Speech Lang Hear Res. 2013;56:505–520.
+    doi:10.1044/1092-4388(2012/12-0094)
+11. Morgan AT, Webster R. Aetiology of childhood apraxia of speech: A clinical practice update for
+    paediatricians. J Paediatr Child Health. 2018;54:1090–1095. doi:10.1111/jpc.14150
+12. Haley KL, Jacks A, Mailend ML. Diagnosing apraxia of speech in children and adults when there is
+    no gold standard: A scoping review about the diagnostic process. Am J Speech Lang Pathol.
+    2026;35:840–859. doi:10.1044/2025_AJSLP-25-00178
+13. Murray E, Velleman S, Preston JL, et al. The Reliability of Expert Diagnosis of Childhood Apraxia
+    of Speech. J Speech Lang Hear Res. 2024;67:3309–3326. doi:10.1044/2023_JSLHR-22-00677
+14. van der Merwe A. New perspectives on speech motor planning and programming in the context of
+    the four-level model and its implications for understanding the pathophysiology underlying apraxia
+    of speech and other motor speech disorders. Aphasiology. 2021;35:397–423.
+    doi:10.1080/02687038.2020.1765306
+15. Tourville JA, Guenther FH. The DIVA model: A neural theory of speech acquisition and production.
+    Lang Cogn Process. 2011;26:952–981. doi:10.1080/01690960903498424
+16. Bohland JW, Bullock D, Guenther FH. Neural representations and mechanisms for the performance
+    of simple speech sequences. J Cogn Neurosci. 2010;22:1504–29. doi:10.1162/jocn.2009.21306
+
+
+
+                                                  33
+<PARSED TEXT FOR PAGE: 34 / 42>
+KATHLEEN ROBERTA BELL                                        Childhood apraxia of speech and speech regression
+
+
+17. Nijland L, Maassen B, van der Meulen S. Evidence of motor programming deficits in children
+    diagnosed with DAS. J Speech Lang Hear Res. 2003;46:437–450. doi:10.1044/1092-
+    4388(2003/036)
+18. American Speech-Language-Hearing Association. Selected phonological patterns. Practice Portal.
+    Accessed 17 December 2026. ASHA
+19. Borjon JI, Sahoo MK, Rhodes KD, et al. Recognizability and timing of infant vocalizations relate to
+    fluctuations in heart rate. Proc Natl Acad Sci U S A. 2024;121:e2419650121.
+    doi:10.1073/pnas.2419650121
+20. Rasskazova O, Mooshammer C, Fuchs S. Temporal coordination of articulatory and respiratory
+    events during utterance-initial and inter-speech pauses. Proc 13th International Seminar on Speech
+    Production. 2024, pp. 161–164. doi:10.21437/issp.2024-41
+21. Grigos MI, Moss A, Lu Y. Oral Articulatory Control in Childhood Apraxia of Speech. J Speech
+    Lang Hear Res. 2015;58:1103–18. doi:10.1044/2015_JSLHR-S-13-0221
+22. Terband H, Maassen B, van Lieshout P, et al. Stability and composition of functional synergies for
+    speech movements in children with developmental speech disorders. J Commun Disord.
+    2011;44:59–74. doi:10.1016/j.jcomdis.2010.07.003
+23. Lenoci G, Celata C, Ricci I, et al. Vowel variability and contrast in Childhood Apraxia of Speech:
+    acoustics and articulation. Clin Linguist Phon. 2021;35:1011–1035.
+    doi:10.1080/02699206.2020.1853811
+24. Gibbon FE. Undifferentiated lingual gestures in children with articulation/phonological disorders. J
+    Speech Lang Hear Res. 1999;42:382–397. doi:10.1044/jslhr.4202.382
+25. Dokovova M, Sugden E, Cartney G, et al. Tongue Shape Complexity in Children With and Without
+    Speech Sound Disorders. J Speech Lang Hear Res. 2023;66:2164–2183.
+    doi:10.1044/2023_JSLHR-22-00472
+26. Goozée J, Murdoch B, Ozanne A, et al. Lingual kinematics and coordination in speech-disordered
+    children exhibiting differentiated versus undifferentiated lingual gestures. Int J Lang Commun
+    Disord. 2007;42:703–24. doi:10.1080/13682820601104960
+27. Terband H, Maassen B, Guenther FH, et al. Computational neural modeling of speech motor control
+    in childhood apraxia of speech (CAS). J Speech Lang Hear Res. 2009;52:1595–1609.
+    doi:10.1044/1092-4388(2009/07-0283)
+28. Terband H, Maassen B, Guenther FH, et al. Auditory-motor interactions in pediatric motor speech
+    disorders: Neurocomputational modeling of disordered development. J Commun Disord.
+    2014;47:17–33. doi:10.1016/j.jcomdis.2014.01.001
+29. Littlejohn M, Maas E. Acoustic measures of word-level prosody in childhood apraxia of speech: An
+    initial validation study. Am J Speech Lang Pathol. 2025;34(4S):2485–2508.
+    doi:10.1044/2025_AJSLP-24-00260
+30. Kopera HC, Grigos MI. Lexical stress in childhood apraxia of speech: Acoustic and kinematic
+    findings. Int J Speech Lang Pathol. 2020;22:12–23. doi:10.1080/17549507.2019.1568571
+31. Ballard KJ, Robin DA, McCabe P, et al. A treatment for dysprosody in childhood apraxia of speech.
+    J Speech Lang Hear Res. 2010;53:1227–1245. doi:10.1044/1092-4388(2010/09-0130)
+32. Hage P, Fakharian MA, Shoup AM, et al. Purkinje cells of the cerebellum control deceleration of
+    tongue movements. PLoS Biol. 2025;23:e3003110. doi:10.1371/journal.pbio.3003110
+
+
+
+                                                   34
+<PARSED TEXT FOR PAGE: 35 / 42>
+KATHLEEN ROBERTA BELL                                        Childhood apraxia of speech and speech regression
+
+
+33. Karlin R, Parrell B. Speakers with Cerebellar Ataxia Do Not Adapt Speech Segment Durations in
+    Response to Durationally Altered Auditory Feedback. J Neurosci. 2026;46:e2289252026.
+    doi:10.1523/JNEUROSCI.2289-25.2026
+34. Chenausky K, Brignell A, Morgan A, et al. Motor speech impairment predicts expressive language
+    in minimally verbal, but not low verbal, individuals with autism spectrum disorder. Autism Dev
+    Lang Impair. 2019;4:2396941519856333. doi:10.1177/2396941519856333
+35. Shriberg LD, Paul R, Black LM, et al. The hypothesis of apraxia of speech in children with autism
+    spectrum disorder. J Autism Dev Disord. 2011;41:405–26. doi:10.1007/s10803-010-1117-5
+36. Maffei MF, Chenausky KV, Haenssler A, et al. Exploring motor speech disorders in low and
+    minimally verbal autistic individuals: An auditory-perceptual analysis. Am J Speech Lang Pathol.
+    2024;33:1485–1503. doi:10.1044/2024_AJSLP-23-00237
+37. Maffei MF, Chenausky KV, Tager-Flusberg H, et al. An acoustic analysis of speech motor
+    performance in autistic children. J Speech Lang Hear Res. 2025;68:2802–2824.
+    doi:10.1044/2025_JSLHR-24-00561
+38. Protyasha NF, Pei S, Williamson JR, et al. Exploring motor speech patterns in adults with minimally
+    verbal autism spectrum disorder through surface electromyography. Front Hum Neurosci.
+    2026;20:1757743. doi:10.3389/fnhum.2026.1757743
+39. Chen Y, Siles B, Tager-Flusberg H. Receptive language and receptive-expressive discrepancy in
+    minimally verbal autistic children and adolescents. Autism Res. 2024;17:381–394.
+    doi:10.1002/aur.3079
+40. Pecukonis M, Hickey Townsend P, Sarnie L, et al. Fine motor skills predict expressive, but not
+    receptive, language abilities in minimally verbal autistic adults. Front Lang Sci. 2025;4:1619744.
+    doi:10.3389/flang.2025.1619744
+41. Plesa Skwerer D, Jordan SE, Brukilacchio BH, et al. Comparing methods for assessing receptive
+    language skills in minimally verbal children and adolescents with autism spectrum disorders.
+    Autism. 2016;20:591–604. doi:10.1177/1362361315600146
+42. American Speech-Language-Hearing Association. Augmentative and alternative communication
+    (AAC). Practice Portal. Accessed 17 December 2026. ASHA
+43. Speech-Language & Audiology Canada. Use of facilitated communication and rapid prompting
+    method. Official statement. 16 January 2018. SAC
+44. Pickles A, Wright N, Bedford R, et al. Predictors of language regression and its association with
+    subsequent communication development in children with autism. J Child Psychol Psychiatry.
+    2022;63:1243–1251. doi:10.1111/jcpp.13565
+45. Goldberg WA, Osann K, Filipek PA, et al. Language and other regression: Assessment and timing. J
+    Autism Dev Disord. 2003;33:607–616. doi:10.1023/B:JADD.0000005998.47370.EF
+46. Ozonoff S, Gangi D, Hanzel EP, et al. Onset patterns in autism: Variation across informants,
+    methods, and timing. Autism Res. 2018;11:788–797. doi:10.1002/aur.1943
+47. Hyman SL, Levy SE, Myers SM, et al. Identification, evaluation, and management of children with
+    autism spectrum disorder. Pediatrics. 2020;145:e20193447. doi:10.1542/peds.2019-3447
+48. Bower C, Reilly BK, Richerson J, et al. Hearing assessment in infants, children, and adolescents:
+    Recommendations beyond neonatal screening. Pediatrics. 2023;152:e2023063288.
+    doi:10.1542/peds.2023-063288
+
+
+
+                                                   35
+<PARSED TEXT FOR PAGE: 36 / 42>
+KATHLEEN ROBERTA BELL                                          Childhood apraxia of speech and speech regression
+
+
+49. National Institute for Health and Care Excellence. Suspected neurological conditions. Recognition
+    and referral. NICE guideline NG127. 2019. Recommendation 1.29.1. Accessed 17 December 2026.
+    NICE
+50. Overby M, Belardi K, Schreiber J. A retrospective video analysis of canonical babbling and
+    volubility in infants later diagnosed with childhood apraxia of speech. Clin Linguist Phon.
+    2020;34:634–51. doi:10.1080/02699206.2019.1683231
+51. Moore CA, Caulfield TJ, Green JR. Relative kinematics of the rib cage and abdomen during speech
+    and nonspeech behaviors of 15-month-old children. J Speech Lang Hear Res. 2001;44:80–94.
+    doi:10.1044/1092-4388(2001/008)
+52. Bunton K, Hoit JD. Development of Velopharyngeal Closure for Vocalization During the First 2
+    Years of Life. J Speech Lang Hear Res. 2018;61:549–560. doi:10.1044/2017_JSLHR-S-17-0208
+53. Prescott KE, Ellis Weismer S. Children with ASD and communication regression: Examining pre-
+    loss skills and later language outcomes through the preschool years. J Autism Dev Disord.
+    2022;52:1956–1970. doi:10.1007/s10803-021-05098-2
+54. Cohen G, Vella S, Jeffery H, et al. Positional circulatory control in the sleeping infant and toddler:
+    role of the inner ear and arterial pulse pressure. J Physiol. 2012;590:3483–93.
+    doi:10.1113/jphysiol.2012.229641
+55. Furley K, Mehra C, Goin-Kochel RP, et al. Developmental regression in children: Current and future
+    directions. Cortex. 2023;169:5–17. doi:10.1016/j.cortex.2023.09.001
+56. Norcliffe-Kaufmann L. The Vagus and Glossopharyngeal Nerves in Two Autonomic Disorders. J
+    Clin Neurophysiol. 2019;36:443–451. doi:10.1097/WNP.0000000000000604
+57. Jalil M, MacMillan MK, Coverdell TC, et al. Molecular Disambiguation of Heart Rate Control by
+    the Nucleus Ambiguus. J Neurosci. 2026;46:e0398262026. doi:10.1523/JNEUROSCI.0398-26.2026
+58. Spasovski G, Vanholder R, Allolio B, et al. Clinical practice guideline on diagnosis and treatment of
+    hyponatraemia. Intensive Care Med. 2014;40:320–31. doi:10.1007/s00134-014-3210-2
+59. Dunn FL, Brennan TJ, Nelson AE, et al. The role of blood osmolality and volume in regulating
+    vasopressin secretion in the rat. J Clin Invest. 1973;52:3212–3219. doi:10.1172/JCI107521
+60. Robertson GL, Athar S. The interaction of blood osmolality and blood volume in regulating plasma
+    vasopressin in man. J Clin Endocrinol Metab. 1976;42:613–620. doi:10.1210/jcem-42-4-613
+61. Bizzarri C, Pedicelli S, Cappa M, et al. Water balance and ‘salt wasting’ in the first year of life: The
+    role of aldosterone-signaling defects. Horm Res Paediatr. 2016;86:143–153.
+    doi:10.1159/000449057
+62. Neville KA, Verge CF, O'Meara MW, et al. High antidiuretic hormone levels and hyponatremia in
+    children with gastroenteritis. Pediatrics. 2005;116:1401–7. doi:10.1542/peds.2004-2376
+63. Neville KA, Verge CF, Rosenberg AR, et al. Isotonic is better than hypotonic saline for intravenous
+    rehydration of children with gastroenteritis: a prospective randomised study. Arch Dis Child.
+    2006;91:226–232. doi:10.1136/adc.2005.084103
+64. Gerigk M, Gnehm HE, Rascher W. Arginine vasopressin and renin in acutely ill children:
+    implication for fluid therapy. Acta Paediatr. 1996;85:550–3. doi:10.1111/j.1651-
+    2227.1996.tb14084.x
+65. Gankam Kengne F, Decaux G. Hyponatremia and the Brain. Kidney Int Rep. 2018;3:24–35.
+    doi:10.1016/j.ekir.2017.08.015
+
+
+                                                     36
+<PARSED TEXT FOR PAGE: 37 / 42>
+KATHLEEN ROBERTA BELL                                         Childhood apraxia of speech and speech regression
+
+
+66. Meyburg J, Bernhard M, Hoffmann GF, et al. Principles of pediatric emergency care. Dtsch Arztebl
+    Int. 2009;106:739–47. doi:10.3238/arztebl.2009.0739
+67. Fu Q, Shibata S, Hastings JL, et al. Evidence for unloading arterial baroreceptors during low levels
+    of lower body negative pressure in humans. Am J Physiol Heart Circ Physiol. 2009;296:H480–
+    H488. doi:10.1152/ajpheart.00184.2008
+68. Porges SW, Macellaio M, Stanfill SD, et al. Respiratory sinus arrhythmia and auditory processing in
+    autism: Modifiable deficits of an integrated social engagement system? Int J Psychophysiol.
+    2013;88:261–270. doi:10.1016/j.ijpsycho.2012.11.009
+69. Reilly KJ, Moore CA. Respiratory sinus arrhythmia during speech production. J Speech Lang Hear
+    Res. 2003;46:164–177. doi:10.1044/1092-4388(2003/013)
+70. Helou LB, Jennings JR, Rosen CA, et al. Intrinsic laryngeal muscle response to a public speech
+    preparation stressor: Personality and autonomic predictors. J Speech Lang Hear Res. 2020;63:2940–
+    2951. doi:10.1044/2020_JSLHR-19-00402
+71. Bone D, Mertens J, Zane E, et al. Acoustic-prosodic and physiological response to stressful
+    interactions in children with autism spectrum disorder. Proc Interspeech. 2017, pp. 147–151.
+    doi:10.21437/Interspeech.2017-179
+72. Kim SY, Naqvi IA. Neuroanatomy, cranial nerve 12 (hypoglossal). StatPearls. Treasure Island (FL),
+    StatPearls Publishing. Updated 7 November 2022. Accessed 17 December 2026. NCBI Bookshelf
+73. Garpestad E, Basner RC, Ringler J, et al. Phenylephrine-induced hypertension acutely decreases
+    genioglossus EMG activity in awake humans. J Appl Physiol. 1992;72:110–5.
+    doi:10.1152/jappl.1992.72.1.110
+74. Wasicko MJ, Knuth SL, Leiter JC. Response of genioglossus EMG activity to passive tilt in men. J
+    Appl Physiol. 1993;74:73–81. doi:10.1152/jappl.1993.74.1.73
+75. Vranish JR, Bailey EF. A comprehensive assessment of genioglossus electromyographic activity in
+    healthy adults. J Neurophysiol. 2015;113:2692–9. doi:10.1152/jn.00975.2014
+76. Salamone JA, Strohl KP, Weiner DM, et al. Cranial and phrenic nerve responses to changes in
+    systemic blood pressure. J Appl Physiol Respir Environ Exerc Physiol. 1983;55:61–8.
+    doi:10.1152/jappl.1983.55.1.61
+77. Wasicko MJ, Giering RW, Knuth SL, et al. Hypoglossal and phrenic nerve responses to carotid
+    baroreceptor stimulation. J Appl Physiol. 1993;75:1395–403. doi:10.1152/jappl.1993.75.3.1395
+78. Bolte KN, Wealing JC, Revill AL. Arginine vasopressin potentiates inspiratory bursting in
+    hypoglossal motoneurons of neonatal mice. Respir Physiol Neurobiol. 2023;314:104087.
+    doi:10.1016/j.resp.2023.104087
+79. Chuang CW, Cheng MT, Yang SJ, et al. Activation of ventrolateral medulla neurons by arginine
+    vasopressin via V1A receptors produces inhibition on respiratory-related hypoglossal nerve
+    discharge in the rat. Chin J Physiol. 2005;48:144–154. PMID 16304841
+80. Choy KW, Wijeratne N, Chiang C, et al. Copeptin as a surrogate marker for arginine vasopressin:
+    analytical insights, current utility, and emerging applications. Crit Rev Clin Lab Sci. 2025;62:24–44.
+    doi:10.1080/10408363.2024.2383899
+81. Liu Q, Wong-Riley MTT. Postnatal development of Na(+)-K(+)-2Cl(-) co-transporter 1 and K(+)-
+    Cl(-) co-transporter 2 immunoreactivity in multiple brain stem respiratory nuclei of the rat.
+    Neuroscience. 2012;210:1–20. doi:10.1016/j.neuroscience.2012.03.018
+
+
+
+                                                    37
+<PARSED TEXT FOR PAGE: 38 / 42>
+KATHLEEN ROBERTA BELL                                        Childhood apraxia of speech and speech regression
+
+
+82. Cheng S, Butler JE, Gandevia SC, et al. Movement of the tongue during normal breathing in awake
+    healthy humans. J Physiol. 2008;586:4283–94. doi:10.1113/jphysiol.2008.156430
+83. Kwan BCH, McBain RA, Luu BL, et al. Influence of respiratory mechanics and drive on
+    genioglossus movement under ultrasound imaging. PLoS One. 2018;13:e0195884.
+    doi:10.1371/journal.pone.0195884
+84. Ito T, Szabados A, Caillet JL, et al. Quick compensatory mechanisms for tongue posture
+    stabilization during speech production. J Neurophysiol. 2020;123:2491–2503.
+    doi:10.1152/jn.00756.2019
+85. LaCross A, Watson PJ, Bailey EF. Association between Laryngeal Airway Aperture and the
+    Discharge Rates of Genioglossus Motor Units. Front Physiol. 2017;8:27.
+    doi:10.3389/fphys.2017.00027
+86. Arens P, Fischer T, Dommerich S, et al. Ultrasound Shear Wave Elastography of the Tongue during
+    Selective Hypoglossal Nerve Stimulation in Patients with Obstructive Sleep Apnea Syndrome.
+    Ultrasound Med Biol. 2021;47:2869–2879. doi:10.1016/j.ultrasmedbio.2021.06.009
+87. Brown EC, Cheng S, McKenzie DK, et al. Tongue stiffness is lower in patients with obstructive
+    sleep apnea during wakefulness compared with matched control subjects. Sleep. 2015;38:537–44.
+    doi:10.5665/sleep.4566
+88. Cheng HY, Murdoch BE, Goozée JV, et al. Physiologic development of tongue-jaw coordination
+    from childhood to adulthood. J Speech Lang Hear Res. 2007;50:352–60. doi:10.1044/1092-
+    4388(2007/025)
+89. Kenny BJ, Bordoni B. Neuroanatomy, cranial nerve 10 (vagus nerve). StatPearls. Treasure Island
+    (FL), StatPearls Publishing. Updated 7 November 2022. Accessed 17 December 2026. NCBI
+    Bookshelf
+90. Marks JD, Harper RM. Differential inhibition of the diaphragm and posterior cricoarytenoid muscles
+    induced by transient hypertension across sleep states in intact cats. Exp Neurol. 1987;95:730–42.
+    doi:10.1016/0014-4886(87)90312-8
+91. Poliacek I, Morris KF, Lindsey BG, et al. Blood pressure changes alter tracheobronchial cough:
+    computational model of the respiratory-cough network and in vivo experiments in anesthetized cats.
+    J Appl Physiol. 2011;111:861–73. doi:10.1152/japplphysiol.00458.2011
+92. Mu L, Chen J, Li J, et al. Innervation of human soft palate muscles. Anat Rec. 2021;304:1054–70.
+    doi:10.1002/ar.24531
+93. Heiser C, Edenharter G, Bas M, et al. Palatoglossus coupling in selective upper airway stimulation.
+    Laryngoscope. 2017;127:E378–E383. doi:10.1002/lary.26487
+94. Sealey LR, Giddens CL. Aerodynamic indices of velopharyngeal function in childhood apraxia of
+    speech. Clin Linguist Phon. 2010;24:417–30. doi:10.3109/02699200903447947
+95. Arslan B, Ünsal S. Evaluation of Acoustic and Aerodynamic Voice Characteristics of Children With
+    Childhood Apraxia of Speech. J Voice. 2025. Online ahead of print.
+    doi:10.1016/j.jvoice.2025.06.006
+96. Jafari S, Prince RA, Kim DY, et al. Sensory regulation of swallowing and airway protection: a role
+    for the internal superior laryngeal nerve in humans. J Physiol. 2003;550:287–304.
+    doi:10.1113/jphysiol.2003.039966
+
+
+
+
+                                                   38
+<PARSED TEXT FOR PAGE: 39 / 42>
+KATHLEEN ROBERTA BELL                                         Childhood apraxia of speech and speech regression
+
+
+97. Nagelhus EA, Lehmann A, Ottersen OP. Neuronal-glial exchange of taurine during hypo-osmotic
+    stress: a combined immunocytochemical and biochemical analysis in rat cerebellar cortex.
+    Neuroscience. 1993;54:615–31. doi:10.1016/0306-4522(93)90233-6
+98. Nagelhus EA, Lehmann A, Ottersen OP. Neuronal and glial handling of glutamate and glutamine
+    during hypoosmotic stress: a biochemical and quantitative immunocytochemical analysis using the
+    rat cerebellum as a model. Neuroscience. 1996;72:743–55. doi:10.1016/0306-4522(96)00003-6
+99. Wang F, Xu Q, Wang W, et al. Bergmann glia modulate cerebellar Purkinje cell bistability via
+    Ca2+-dependent K+ uptake. Proc Natl Acad Sci U S A. 2012;109:7911–6.
+    doi:10.1073/pnas.1120380109
+100. Tuz K, Ordaz B, Vaca L, et al. Isovolumetric regulation mechanisms in cultured cerebellar granule
+     neurons. J Neurochem. 2001;79:143–151. doi:10.1046/j.1471-4159.2001.00546.x
+101. Pasantes-Morales H, Moran J, Schousboe A. Volume-sensitive release of taurine from cultured
+     astrocytes: Properties and mechanism. Glia. 1990;3:427–432. doi:10.1002/glia.440030514
+102. Walch E, Fiacco TA. Honey, I shrunk the extracellular space: Measurements and mechanisms of
+     astrocyte swelling. Glia. 2022;70:2013–2031. doi:10.1002/glia.24224
+103. Aleksandrowicz M, Wencel P, Kciuk M, et al. Effect of experimental hypoosmolar hyponatremia on
+     the blood brain barrier and brain edema formation. Sci Rep. 2025;15:23361. doi:10.1038/s41598-
+     025-06320-2
+104. Verbalis JG, Gullans SR. Rapid correction of hyponatremia produces differential effects on brain
+     osmolyte and electrolyte reaccumulation in rats. Brain Res. 1993;606:19–27. doi:10.1016/0006-
+     8993(93)91564-9
+105. Lien YH. Role of organic osmolytes in myelinolysis. A topographic study in rats after rapid
+     correction of hyponatremia. J Clin Invest. 1995;95:1579–86. doi:10.1172/JCI117831
+106. Videen JS, Michaelis T, Pinto P, et al. Human cerebral osmolytes during chronic hyponatremia. A
+     proton magnetic resonance spectroscopy study. J Clin Invest. 1995;95:788–93.
+     doi:10.1172/JCI117728
+107. Law RO. The role of taurine in the regulation of brain cell volume in chronically hyponatraemic rats.
+     Neurochem Int. 1998;33:467–472. doi:10.1016/S0197-0186(98)00051-5
+108. Schober AL, Wilson CS, Mongin AA. Molecular composition and heterogeneity of the LRRC8-
+     containing swelling-activated osmolyte channels in primary rat astrocytes. J Physiol.
+     2017;595:6939–6951. doi:10.1113/JP275053
+109. Barakat L, Wang D, Bordey A. Carrier-mediated uptake and release of taurine from Bergmann glia
+     in rat cerebellar slices. J Physiol. 2002;541:753–67. doi:10.1113/jphysiol.2001.015834
+110. Baliou S, Kyriakopoulos AM, Goulielmaki M, et al. Significance of taurine transporter (TauT) in
+     homeostasis and its layers of regulation (Review). Mol Med Rep. 2020;22:2163–2173.
+     doi:10.3892/mmr.2020.11321
+111. Larsen BR, Assentoft M, Cotrina ML, et al. Contributions of the Na⁺/K⁺-ATPase, NKCC1, and
+     Kir4.1 to hippocampal K⁺ clearance and volume responses. Glia. 2014;62:608–622.
+     doi:10.1002/glia.22629
+112. Frederickson RC, Neuss M, Morzorati SL, et al. A comparison of the inhibitory effects of taurine
+     and GABA on identified Purkinje cells and other neurons in the cerebellar cortex of the rat. Brain
+     Res. 1978;145:117–26. doi:10.1016/0006-8993(78)90800-4
+
+
+
+                                                    39
+<PARSED TEXT FOR PAGE: 40 / 42>
+KATHLEEN ROBERTA BELL                                          Childhood apraxia of speech and speech regression
+
+
+113. Bansal LR, Zinkus T. Osmotic demyelination syndrome in children. Pediatr Neurol. 2019;97:12–17.
+     doi:10.1016/j.pediatrneurol.2019.03.018
+114. Tate MC, Lindquist RA, Nguyen T, et al. Postnatal growth of the human pons: A morphometric and
+     immunohistochemical analysis. J Comp Neurol. 2015;523:449–462. doi:10.1002/cne.23690
+115. Karakaş HM, Erdem G, Yakinci C. Osmotic demyelination syndrome in a 40-day-old infant. Diagn
+     Interv Radiol. 2007;13:121–124. PMID 17846984
+116. Seja P, Schonewille M, Spitzmaul G, et al. Raising cytosolic Cl− in cerebellar granule cells affects
+     their excitability and vestibulo-ocular learning. EMBO J. 2012;31:1217–1230.
+     doi:10.1038/emboj.2011.488
+117. Bina L, Ciapponi C, Yu SY, et al. Cerebellar control of targeted tongue movements. J Physiol.
+     2025;603:1141–69. doi:10.1113/JP287732
+118. Osório C, White JJ, Torrents-Solé P, et al. Purkinje cell intrinsic activity shapes cerebellar
+     development and function. Nat Commun. 2026;17:3688. doi:10.1038/s41467-026-70355-w
+119. Parrell B, Agnew Z, Nagarajan S, et al. Impaired Feedforward Control and Enhanced Feedback
+     Control of Speech in Patients with Cerebellar Degeneration. J Neurosci. 2017;37:9249–9258.
+     doi:10.1523/JNEUROSCI.3363-16.2017
+120. Thorson JC, Babcock RT, Fisher JM, et al. Declination and segmentation in children with childhood
+     apraxia of speech. Languages. 2025;10:296. doi:10.3390/languages10120296
+121. Iuzzini-Seigel J, Hogan TP, Guarino AJ, et al. Reliance on auditory feedback in children with
+     childhood apraxia of speech. J Commun Disord. 2015;54:32–42. doi:10.1016/j.jcomdis.2015.01.002
+122. Grigos MI, Case J. Changes in movement transitions across a practice period in childhood apraxia of
+     speech. Clin Linguist Phon. 2018;32:661–687. doi:10.1080/02699206.2017.1419378
+123. Morgan AT, Liégeois F, Liederkerke C, et al. Role of cerebellum in fine speech control in
+     childhood: persistent dysarthria after surgical treatment for posterior fossa tumour. Brain Lang.
+     2011;117:69–76. doi:10.1016/j.bandl.2011.01.002
+124. Braden RO, Amor DJ, Fisher SE, et al. Severe speech impairment is a distinguishing feature of
+     FOXP1-related disorder. Dev Med Child Neurol. 2021;63:1417–1426. doi:10.1111/dmcn.14955
+125. Arul JN, Rajkumar M, Suja L. Hyponatraemia presenting as reversible cerebellar ataxia in Addison's
+     disease. BMJ Case Rep. 2019;12:e227933. doi:10.1136/bcr-2018-227933
+126. Smith JP, Burren C, Cherinet Y. Extreme hyponatraemia with intact neurological outcome in a
+     young child with Addison's disease. BMJ Case Rep. 2011;2011:bcr0720114561.
+     doi:10.1136/bcr.07.2011.4561
+127. Fisher KV, Ligon J, Sobecks JL, et al. Phonatory effects of body fluid removal. J Speech Lang Hear
+     Res. 2001;44:354–67. doi:10.1044/1092-4388(2001/029)
+128. Orphanet. Landau–Kleffner syndrome. ORPHA:98818. Accessed 17 December 2026. Orphanet
+129. McVicar KA, Ballaban-Gil K, Rapin I, et al. Epileptiform EEG abnormalities in children with
+     language regression. Neurology. 2005;65:129–131. doi:10.1212/01.wnl.0000167193.53817.0f
+130. Baird G, Robinson RO, Boyd S, et al. Sleep electroencephalograms in young children with autism
+     with and without regression. Dev Med Child Neurol. 2006;48:604–608.
+     doi:10.1017/S0012162206001265
+
+
+
+
+                                                     40
+<PARSED TEXT FOR PAGE: 41 / 42>
+KATHLEEN ROBERTA BELL                                          Childhood apraxia of speech and speech regression
+
+
+131. Shriberg LD, Campbell TF, Mabie HL, et al. Initial studies of the phenotype and persistence of
+     speech motor delay (SMD). Clin Linguist Phon. 2019;33:737–756.
+     doi:10.1080/02699206.2019.1595733
+132. Mogren Å, Rane M, Sigvant J, et al. Differences in non-word repetition, oral-motor performance and
+     auditory discrimination in children with childhood apraxia of speech (CAS) and speech motor delay
+     (SMD). Logoped Phoniatr Vocol. 2026, pp. 1–14. Online ahead of print.
+     doi:10.1080/14015439.2026.2671824
+133. Andriessen P, Schraa O, van den Bosch-Ruis W, et al. Feasibility of noninvasive continuous finger
+     arterial blood pressure measurements in very young children, aged 0–4 years. Pediatr Res.
+     2008;63:691–696. doi:10.1203/PDR.0b013e31816c8fe3
+134. Hahn Arkenberg RE, Brown B, Mitchell S, et al. Shared and Separate Neuromuscular
+     Underpinnings of Swallowing and Motor Speech Development in the School-Age Years. J Speech
+     Lang Hear Res. 2023;66:3260–3275. doi:10.1044/2023_JSLHR-23-00059
+135. Schultheiss M, Herbst B, Preston JL. Reliability of lexical stress transcription in childhood apraxia
+     of speech. Am J Speech Lang Pathol. 2026;35:556–570. doi:10.1044/2025_AJSLP-25-00170
+136. Royal Children’s Hospital Melbourne. Clinical practice guidelines. Hyponatraemia. Accessed 17
+     December 2026. RCH
+137. Steiner MJ, DeWalt DA, Byerley JS. Is this child dehydrated? JAMA. 2004;291:2746–2754.
+     doi:10.1001/jama.291.22.2746
+138. Gervais AS, Luu TM, Viennet A, et al. Neurodevelopmental consequences of early plasma sodium
+     changes in very preterm infants. Pediatr Res. 2022;92:1350–1356. doi:10.1038/s41390-022-02164-y
+139. Beyen S, Allegaert K, Salaets T, et al. Sodium Values During the First 10 Postnatal Days in
+     Extremely-Low-Birth-Weight Infants and Long-Term Neurocognitive Outcomes: A Systematic
+     Review. Children (Basel). 2026;13:287. doi:10.3390/children13020287
+140. Alderliesten T, Lemmers PMA, van Haastert IC, et al. Hypotension in preterm neonates: low blood
+     pressure alone does not affect neurodevelopmental outcome. J Pediatr. 2014;164:986–91.
+     doi:10.1016/j.jpeds.2013.12.042
+141. Sanchez K, Boyce JO, Mei C, et al. Communication in children born very preterm: a prospective
+     cohort study. Dev Med Child Neurol. 2020;62:506–512. doi:10.1111/dmcn.14360
+142. Bosco P, Podda I, Cipriano E, et al. Alterations of the neural substrate in childhood apraxia of
+     speech: new evidence from neuroimaging. Brain Commun. 2025;7:fcaf302.
+     doi:10.1093/braincomms/fcaf302
+143. Anastasopoulou I, Cheyne DO, van Lieshout P, et al. A novel candidate neuromarker of central
+     motor dysfunction in childhood apraxia of speech. J Neurosci. 2025;45:e1471242025.
+     doi:10.1523/JNEUROSCI.1471-24.2025
+144. Gibson EM, Purger D, Mount CW, et al. Neuronal activity promotes oligodendrogenesis and
+     adaptive myelination in the mammalian brain. Science. 2014;344:1252304.
+     doi:10.1126/science.1252304
+145. Pease-Raissi SE, Chan JR. Building a (w)rapport between neurons and oligodendroglia: Reciprocal
+     interactions underlying adaptive myelination. Neuron. 2021;109:1258–1273.
+     doi:10.1016/j.neuron.2021.02.003
+
+
+
+
+                                                     41
+<PARSED TEXT FOR PAGE: 42 / 42>
+KATHLEEN ROBERTA BELL                                        Childhood apraxia of speech and speech regression
+
+
+146. Morgan AT, Amor DJ, St John MD, et al. Genetic architecture of childhood speech disorder: A
+     review. Mol Psychiatry. 2024;29:1281–1292. doi:10.1038/s41380-024-02409-8
+147. Bruce L, Peter B. Three children with different de novo BCL11A variants and diverse
+     developmental phenotypes, but shared global motor discoordination and apraxic speech: Evidence
+     for a functional gene network influencing the developing cerebellum and motor and auditory
+     cortices. Am J Med Genet A. 2022;188:3401–3415. doi:10.1002/ajmg.a.62904
+148. Bell KR. Compensatory physiology and osmotic–volume defence in autism genetics. Vulnerability
+     and recovery across Satterstrom’s 102 genes. Revised preprint. Zenodo. 17 December 2026.
+     doi:10.5281/zenodo.25367191. Earlier version on ResearchGate, August 2026.
+     doi:10.13140/RG.2.2.28407.79522
+149. Peiris H, Park S, Louis S, et al. Discovering human diabetes-risk gene function with genetics and
+     physiological assays. Nat Commun. 2018;9:3855. doi:10.1038/s41467-018-06249-3
+150. Zhang J, Li YX, Huang Q, et al. Bcl11a deficiency in cerebellar Purkinje cells causes ataxia and
+     autistic-like behavior by altering Vav3. Mol Psychiatry. 2026;31:802–818. doi:10.1038/s41380-025-
+     03175-x
+151. Yang N, Wu N, Dong S, et al. Human and mouse studies establish TBX6 in Mendelian CAKUT and
+     as a potential driver of kidney defects associated with the 16p11.2 microdeletion syndrome. Kidney
+     Int. 2020;98:1020–1030. doi:10.1016/j.kint.2020.04.045
+
+
+
+
+                                                   42

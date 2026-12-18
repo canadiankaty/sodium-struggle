@@ -1,0 +1,993 @@
+Text-only companion to the 99-page version 20 (AR8), 29 November 2026. The archived PDF is the authoritative edition for maps, layout and captions. DOI links and licence: see index.html in this directory.
+
+County ASD clustering in relation to United States geology and drainage
+
+An exploratory cartographic appraisal of aquifers, sediment, relief and river networks
+
+Kathleen Roberta Bell
+
+Independent researcher, Waterloo, Ontario, Canada. ORCID 0000-0003-0452-8139. Correspondence may be addressed to kathleen.bell@alumni.carleton.ca.
+
+Abstract
+
+This exploratory study compared 14 visually nominated shapes on a county autism spectrum disorder (ASD) cluster map with US geology, aquifers, relief and drainage. The map used modelled county estimates of parent-reported ASD diagnosis among children aged 5–17 in the 2016–2018 National Survey of Children’s Health. None of the 43 records in the initial 13-target appraisal met the strictest criterion for whole-outline correspondence. Some local bends and edges resembled one another. At 36°N, the eastern edge of a low-clustering swath in Texas and the Plains lay about 20 km east of the Interior Highlands–Coastal Plain contact. The contact does not cross the 34°N or 32°N transects in the test frame. Across eight eastern states, county borders where cluster colours changed and those where colours stayed the same had nearly identical mean distances to eight-digit drainage boundaries (7.24 and 7.32 km). Sediment thickness overlapped across county classes. In coastal North Carolina, five counties with non-significant clustering shared 14 borders with ten hot-spot neighbours. At every border the coastal focus county had the lower prevalence estimate. The medians for all six focal counties and the ten neighbours were 2.37% and 2.88%, and the published marginal intervals overlapped in every pair. Inland comparisons were mixed. With 30 nearest external neighbours, five coastal focus counties and six formerly hot-spot neighbours had non-significant clustering. The maps identify local questions for independent investigation. They do not measure household exposure, establish correspondence beyond chance or demonstrate a geological effect on ASD.
+
+Keywords: autism spectrum disorder; county estimates; aquifers; watersheds; river direction; relief; sediment architecture; spatial clustering; exploratory cartography
+
+Introduction
+
+County-level estimates of ASD diagnosis vary geographically, and local clustering can make broad regional shapes visible (Bradshaw et al., 2024). When these shapes are compared with physical maps, an observer may notice a particular curve, indentation or protrusion. Such an observation warrants a geographically explicit examination. Its value depends on identifying the exact feature, preserving its location and recording where the resemblance ends.
+
+In eight central North Carolina counties, adjustment for maternal education, age and other birth-record characteristics reduced geographic variation in surveillance-identified ASD prevalence (Hoffman et al., 2012). In Denmark, Liew, Meng, et al. (2023) assigned estimated lithium concentrations in drinking water to maternal addresses during pregnancy. Each 9.4 μg/L increase, the interquartile range, was associated with higher odds of ASD in offspring (adjusted odds ratio 1.23, 95% confidence interval 1.17–1.29). Two letters and the authors’ reply discussed confounding and the limits of reconstructing individual exposure from waterworks measurements (Barbanti Zancheta et al., 2023; Strawbridge & Young, 2023; Liew, Raaschou-Nielsen, & Ritz, 2023).
+
+This study arose from visual nominations on paired county and geological images. The most prominent observations were a northern forehead-like curve on two specific maps, recurring northern and eastern contours of the “Texan blue shield” across several themes, small internal or isolated patches, a southeastern curl and an Illinois teardrop with a red band to its west. These observations differ in their spatial extent and source specificity. A whole-region summary can miss a close local segment, while a compelling silhouette can occur in different locations.
+
+The purpose is to document those observations using original numerical county maps, matched geographic views and measurements tailored to the nominated features. Geological meaning, visual resemblance and measured geographic correspondence are reported separately. Possible water-mediated explanations are considered briefly after the cartographic findings, alongside ascertainment, demographic, administrative and mapping alternatives. The study does not infer an environmental effect from the colour or outline of a map.
+
+The expanded comparison asks whether river organisation and elevation help explain the nominated shapes, and whether the same apparent white opening represents a consistent underlying outcome. It keeps the author’s specific local observations visible while examining complete declared contacts, neighbouring physical settings and exceptions. Different regions may have different explanations; this study does not assume one geological or water-mediated cause.
+
+Sediment raises two different questions. How thick is the whole sedimentary section, and how far below the surface is a particular water-bearing layer? Seismic stations provide local estimates of total thickness. Regional aquifer models show the depth of individual units and the thickness of confining layers where data permit.
+
+Methods
+
+Study design and comparison set
+
+This is a retrospective exploratory cartographic study of visually nominated resemblances between county ASD patterns and mapped physical regions. The comparison set comprises 14 target groups represented in 17 paired source attachments, with additional legends and annotations retained as supporting material. Nominations were selected because their shapes appeared interesting; they are not a random sample of the United States or a set selected independently of the outcome map. The author’s informal shape names identify the observations under review. They do not identify geological entities. The dog-head nomination concerns an aquifer image and one particular geological image; the recurring northern and eastern shield contours constitute a separate observation. The reported frequency of noticing the shield edge is qualitative, not an overlap percentage.
+
+Later bounded regional work is synthesised in a 44-row evidence register covering 38 regional inventory identifiers. Those identifiers include related and nested objects rather than 38 independent hypotheses. Earlier comparisons and their original interpretations are retained, with corrections and unresolved source identities carried forward. The original 43-record appraisal and its later additions are not pooled into a success rate.
+
+County estimates and map quantities
+
+The source is Nishat and McLain’s version 1 workbook, County-Level Prevalence of Autism Spectrum Disorder, associated with Bradshaw et al. (Nishat & McLain, 2025; Bradshaw et al., 2024). It contains model-based estimates of parent-reported, ever health-provider-diagnosed ASD for children aged 5–17, using the 2016–2018 National Survey of Children’s Health. The estimates are not direct county case-count rates or current-year prevalence. All 3,143 source records and their reported marginal 95% confidence intervals were retained. Kalawao County, Hawaii (FIPS 15005), has a zero placeholder accompanied by a no-under-18-population note; it was excluded from analysis and rendered as unavailable rather than zero prevalence. Thus, 3,142 counties entered the exploratory cluster calculation. Bradshaw et al. (2024) described 70,913 surveyed children in the public-use sample and used restricted data with county identifiers for the estimation model. Its outcome includes parent-reported histories of provider diagnosis; school referral or service access may affect ascertainment but is not a separate school-identification outcome in this workbook. The supplied marginal intervals were obtained from 5,000 parametric-bootstrap realisations, not Bayesian posterior samples (Bradshaw et al., 2024; Nishat & McLain, 2025).
+
+Two map quantities were kept separate. The estimated-prevalence map displays 100 times the unmodified county estimate in fixed bins of <1%, 1–<2%, 2–<3%, 3–<4%, 4–<6% and ≥6%. The cluster map displays the sign and adjusted significance tier of a local Getis–Ord Gi* statistic (Getis & Ord, 1992; Ord & Getis, 1995). Blue and red indicate relatively low- and high-value neighbourhood clusters. Their shades describe q categories, not prevalence magnitude or exposure intensity; white denotes non-significance under this procedure.
+
+For a first reading of the national maps, Figure 1C answers “what percentage was estimated in this county?” Figure 1D answers “is the neighbourhood around this county unusually high or low under the frozen clustering procedure?” A county can therefore have a high point estimate and still be white on the cluster map. The difference is illustrated by Champaign County, Illinois, whose 9.47% estimate is white in the cluster map, and by New Mexico, where all county estimates occupy the same 2–<3% display bin but several cluster classes occur.
+
+Spatial clustering and neighbourhood sensitivity
+
+County geometry uses the 2010 U.S. Census cartographic boundary layer at 1:500,000 (U.S. Census Bureau, 2010). Source FIPS 46102, Oglala Lakota, was joined to the historical Shannon geometry 46113. Separate Bedford City and Bedford County records and the eight historical Connecticut counties were preserved. The source shapefile is NAD83 (EPSG:4269); the saved GeoJSON is a documented WGS84 (EPSG:4326) export. Analysis uses county area centroids after projection to the original spherical EPSG:2163 formulation, with radius 6,370,997 m; the modern ellipsoidal replacement is not substituted.
+
+The fixed radius of 173.364 km is the national mean distance to the 30th external neighbour. Binary weights include the focal county and can cross state boundaries. Where the radius contains no other county, the nearest external county is added. This applies to twelve counties in Alaska, Hawaii County and Maui County. Gi* compares a local weighted sum with the unweighted mean and population standard deviation of the 3,142 county estimates (Ord & Getis, 1995). The unweighted mean is 2.5596%. The source study’s child-population-weighted national estimate is 3.29%. Two-sided normal p values were adjusted across all 3,142 counties using the monotone Benjamini–Hochberg procedure (Benjamini & Hochberg, 1995). The adjusted q tiers are q ≤ .01, .01 < q ≤ .05 and .05 < q ≤ .10. Values above .10 are non-significant. These are descriptive categories because their inferential calibration for spatially dependent model-based estimates is uncertain. Bradshaw et al. (2024) modelled county prevalence by sharing information across neighbouring counties and using predictors that included Census division and the share of school funding raised locally within each state. Gi* then groups these estimates by proximity. Both steps can contribute to spatial continuity on the map.
+
+This fully documented baseline was developed during exploratory reconstruction of a published figure and was subsequently frozen. A separate numerical implementation reproduced every neighbour list, rescue flag and displayed class. No parameter search, recolouring or tuning to geological resemblance was undertaken for the present comparisons. The original authors’ exact geometry, neighbourhood construction and ArcGIS spatial-FDR implementation remain unconfirmed; these maps are original cartography of the public numerical data, not a verified reproduction of their Figure 2. The retained code and numerical tables specify the exact calculation.
+
+A post hoc sensitivity check addressed the smaller number of land-based county centroids within a fixed radius near a coastline. For each eligible county, it used the focal county plus its 30 nearest external neighbours (31 equal weights) on the archived projected centroids. It used the same county estimates and two-sided normal calculation, with Benjamini–Hochberg adjustment applied anew to all 3,142 counties. The displayed maps use the original fixed-radius calculation. The comparator and sensitivity results are reported for the existing Carolina focus groups.
+
+No fitted physical transport distance follows from the approximately 173 km neighbourhood. County-estimation interval widths were not inputs to Gi*. A wide interval therefore did not itself make a county white. The marginal intervals cannot recover joint cross-county uncertainty; independent draws from them would not provide valid joint propagation. No analysis quantifies how propagated uncertainty would move these particular cluster edges. The cluster adjustment also does not calibrate the later search across geological shapes.
+
+Physical map sources and their meanings
+
+Physical sources include the State Geologic Map Compilation (SGMC; Horton et al., 2017), the 2009 GIS adaptation of the Geologic Map of North America (Garrity & Soller, 2009), and the surface, Quaternary and pre-Quaternary themes of the Cooperative National Geologic Map, version 2.0 (Colgan et al., 2025; Barrette et al., 2025; Platt et al., 2025). A maximum-age class describes the oldest assigned age of a mapped unit and can conceal a broad age range. Rock and sediment units can contain several materials. Surface, young-deposit and older-bedrock themes reflect different map constructions and cover relations; they are not slices at a fixed depth.
+
+Fenneman and Johnson’s (1946) physiographic divisions describe regional landforms at 1:7,000,000. Principal-aquifer polygons (U.S. Geological Survey [USGS], 2003) and the separately nominated water-quality infographic (USGS, 2021) describe different aquifer representations. The infographic’s footprint colours identify systems; its water-quality pie summaries are a separate quantity. The earlier Illinois comparison uses Kolata’s (2005) bedrock map at 1:500,000, representing upper bedrock beneath younger cover. The additional Illinois map shows Maquoketa Shale thickness above the St. Peter Sandstone, from the GCCC/BEG CO₂ Brine Database (Hovorka et al., 2012), based on Collinson et al. (1988). Seal thickness is distinct from sandstone burial depth and from the combined hydraulic resistance of all intervening layers. None of these themes measures household water chemistry or exposure. Natural Earth lake polygons provide geographic orientation only (Natural Earth, n.d.). Source versions, full legends, original image limitations and figure-specific generalisation are retained in the Supplementary Atlas and Evidence Register.
+
+The Earth@Home age-map nominations use a maximum-age display prepared by Jonathan R. Hendricks from USGS data. Its mint-green Cretaceous class is distinct from blue Palaeozoic groups; colours are not transferable between map sources (Hendricks, n.d.).
+
+The source views accompanying the dog-head comparison are cropped from USGS public-domain maps: hydrography by Alexander Jonesi using NHDPlusHR National Release 2, and elevation by Jason Stoker using 3DEP data (Jonesi, 2025; Stoker, 2025). They retain the author’s selected context and are distinct from the registered analytical panels. The original hydrography varies line thickness with estimated mean annual discharge, not measured channel width; highlighted routes and arrows must be interpreted according to each panel’s legend.
+
+Rights and source meanings remain specific to each map. The Illinois EDX record lists CC BY without a version; it is not silently recast as public domain or CC BY 4.0. The registered source image and newly drawn contextual maps are distinguished in the credits, and the retained source-coordinate registration remains approximate.
+
+The maps of ASD in this manuscript are original cartography based on the numerical dataset, with state labels, legends and layouts drawn for this project. Bradshaw et al.’s published figure is subject to the publisher’s rights arrangement, under which Springer Nature or its licensor holds exclusive article rights. The retained Nishat and McLain version 1 workbook is distributed under CC BY 4.0. In response to Bell’s request for the county dataset and Gi* classification details, McLain supplied the public workbook link on 10 November 2025 and referred mapping questions to Eberth (retained author correspondence). The dataset had already been published; the reply supplied no Gi* settings. The documented reconstruction permits transparent maps of those data; it is not claimed to reproduce the original authors’ unconfirmed clustering settings exactly.
+
+The later Laurentide comparison distinguishes a maximum former glacial limit from dated ice margins. Belitz et al. (2019; first published online in 2018) repeated the same southernmost Laurentide boundary across three hydrogeologic classifications, drawing on Arnold et al. (2008). The line is a proxy for glaciated cover and does not represent one synchronous Last Glacial Maximum position. Because the original line vector could not be recovered, the published figure was approximately registered using independent state-border controls. No county-colour edge or author annotation was used to fit that registration; the result supports a regional comparison rather than precise local contact distances.
+
+A separate exploratory screen inspected all 18 hosted ice-margin snapshots from 18 to 10 thousand radiocarbon years before present (ka ¹⁴C BP) in the Dalton et al. (2020) chronology. These generalised continental-scale, time-averaged reconstructions include local readvances; they do not identify exact local ice fronts or drainage routes. Native external polygon rings were displayed in the unchanged county frame; interior ice-free holes were distinguished. Approximate calibrated equivalents follow the publication's Table 1. The hosting webpage's newer citation and two discrepant hosted age labels are documented in the source audit. The selected illustrations were chosen after examining the full sequence, not by a pre-specified or statistical fit criterion. All 18 stages remain available in Supporting Figures S8–S10. No curve was shifted, stretched or assembled from different dates to improve resemblance.
+
+The USGS Watershed Boundary Dataset maps successively finer surface-drainage units at HUC2, HUC4, HUC6, HUC8 and HUC10. Some units represent incremental or multiple-outlet drainage. Principal-aquifer polygons identify the uppermost principal aquifer. Other supplies can draw on local or buried aquifers and fractured rock (USGS, n.d.-a, 2003). River courses and terrain were mapped from the National Hydrography Dataset (USGS, n.d.-e) and the 3D Elevation Program (USGS, n.d.-d). The Southwest climate comparison used the 1991–2020 PRISM precipitation normals (PRISM Group, Oregon State University, 2022). The Black Belt Prairie comparison used the Mississippi and Alabama physiographic maps (Mississippi Department of Environmental Quality, 2013; Geological Survey of Alabama, n.d.). Basin interpretations used the Northwest Florida Water Management District (n.d.) basin plans and the U.S. Environmental Protection Agency (n.d.) description of Mississippi–Atchafalaya drainage.
+
+Geographic alignment and visual appraisal
+
+Original screenshots guide the display extents because the author deliberately selected their zoom and borders. Their annotations do not define analytical county contacts, buffers or measured physical boundaries. ASD and environmental panels share the same projection, limits, scale and orientation within each comparison; different regions use different appropriate extents. The Carolina view retains coloured context on both sides of the elbow. Broad regional views and clearly located details are separate display products, not changes to the frozen analytical domains.
+
+Each comparison uses the unchanged seven-class county reconstruction and the same geographic frame for the physical maps. Where drainage zones are mapped, contrasting pastel fills distinguish neighbouring units behind the river courses; companion watershed views provide additional space for names and keys. Rivers, state borders and watershed limits use distinct line styles. Open-headed blue arrows have a visible shaft and indicate downstream direction at the documented reach, not a measured speed or channel width. Nonessential city labels are omitted from busy river panels. Aquifer, sediment and terrain panels identify their own variables and coverage. The national overview retains its four-panel comparison, while regional layouts place the most informative comparisons together. Canadian areas without county outcome data and genuine physical-data gaps remain explicit.
+
+The national aquifer comparison uses approximate raster registration and identical contiguous-US frames. Supporting Figure S15 reproduces the source infographic, including its aquifer names, water-quality pie legend and Alaska and Hawaii insets. Figure 12B shows the mapped forehead curves in their geographic positions. Supporting Figure S14 shows the author’s original marks and how their crest positions were compared. County boundaries and mapped physical features retain their geographic positions throughout.
+
+Figures 3A and 3B name the shapes the author noticed on the county map. The “Texan blue shield” is the large cold-cluster swath across Texas and the Plains. The “Illinois curve” includes an inner teardrop and western band. The “Nevada horn and Arizona diagonal” names the curved western swath, and the “California blue valley” locates the northern and central California comparison. These labels identify features of the county colours. State borders locate each crop.
+
+State abbreviations on the maps: AL Alabama; AK Alaska; AZ Arizona; AR Arkansas; CA California; CO Colorado; CT Connecticut; DE Delaware; FL Florida; GA Georgia; HI Hawaii; ID Idaho; IL Illinois; IN Indiana; IA Iowa; KS Kansas; KY Kentucky; LA Louisiana; ME Maine; MD Maryland; MA Massachusetts; MI Michigan; MN Minnesota; MS Mississippi; MO Missouri; MT Montana; NE Nebraska; NV Nevada; NH New Hampshire; NJ New Jersey; NM New Mexico; NY New York; NC North Carolina; ND North Dakota; OH Ohio; OK Oklahoma; OR Oregon; PA Pennsylvania; RI Rhode Island; SC South Carolina; SD South Dakota; TN Tennessee; TX Texas; UT Utah; VT Vermont; VA Virginia; WA Washington; WV West Virginia; WI Wisconsin; WY Wyoming; DC District of Columbia. Canadian labels use ON for Ontario and QC for Québec.
+
+The established whole-contour appraisal records overall form, bends, direction, endpoints, continuity, offset and divergence. Its descriptive classes are closer correspondence, partial correspondence, similar but offset, mismatch and unresolved; supporting-context records receive no correspondence class. Related layers, repeated marks and local variants are not independent replications. The original 43-record, 13-target appraisal remains a dated result; the subsequent local-shape analyses and Illinois target are additive. Review was AI-assisted, with prior results known, rather than blinded independent human replication.
+
+Targeted measurements and inferential limits
+
+Local measurements follow the nominated observations: fixed transects and defined crest or turn markers for source annotations, a separately specified actual physiographic contact versus the frozen county-class boundary, and county-area overlap with the mapped Mattoon Formation in Illinois. Missing contacts remain missing. Marker revisions and exploratory selection are disclosed. Source-ink distances are not substituted for physical-boundary distances, and county-area overlap is not population-weighted or an exposure measure. Rounded distances express reporting conventions rather than known positional accuracy.
+
+The supplied county intervals were retained but not propagated through Gi*. They cannot be treated as independent joint draws or confidence limits on cluster edges. No spatial null test, beyond-chance shape probability, causal effect estimate or transported-exposure model was calculated. Future tests would require spatial dependence and feature-selection controls. Direct source overlap and physically displaced exposure would be compared only after independent evidence specifies source chemistry, hydraulic connectivity and travel times, pumping, historical delivery and treatment, and relevant residence histories. Arbitrary translation, stretching or blurring to improve a match is excluded.
+
+For a separate coastal comparison, the U.S. Census Bureau’s 2016 coastline roster defined Atlantic and Gulf coastline counties independently of cluster colour (U.S. Census Bureau, Population Division, 2018). Each was paired with every county outside the full coastline roster with which it shared a mapped boundary of positive length. The comparison used the published county point estimates. Counties could occur in more than one pair.
+
+To test the eastern edge of the Texan blue shield (target P07 in Table 1), polygons in all cold classes were combined within the predefined study area. The largest geographic component was selected and verified to contain Oklahoma County. Its easternmost exterior crossing at each fixed latitude was compared with the named Interior Highlands (Ozark Plateaus plus Ouachita)–Coastal Plain contact. The contact was identified from adjacent province intervals without moving geometry. Source-ink tests instead used independently placed original marks and fixed crests, turns or transect crossings. An anatomical guard excluding southern crossings from the northern-cap test and the separate crest definition were exploratory refinements, not preregistered rules. The complete initial and amended results are retained.
+
+The Illinois location check intersected all 102 county polygons with all 21 official Mattoon records in EPSG:2163. Resulting area fractions refer to mapped county geometry, including its represented water areas, rather than land-only area, population or water recipients. Formation boundaries were overlaid on both the estimated-prevalence and cluster panels. No inside-versus-outside health effect was estimated. The later seal-thickness nomination is displayed separately in Supporting Figure S13. The published gridded source image was geographically registered using map coordinates and geographic controls, independently of ASD colours. Its original classes and outline were retained. Registration is approximate; no new contour-distance, overlap, spatial-null or exposure test was performed. Choosing this additional layer after visual inspection is exploratory and does not supersede the earlier bedrock result.
+
+The Carolina sediment comparison included 30 counties. Six coastal and eight inland counties were white on the baseline cluster map. The other 16 were all coloured counties sharing a boundary segment with one or more of those 14. The coastal comparison used the six coastal counties and their ten distinct coloured neighbours. Figure 1F locates the seismic stations nationally. Figures 1E, 4E, 7D and 10C give regional comparisons, including the eastern margin of the Texan blue shield and the Carolina counties. Modelled depths and unit thicknesses were calculated from the PP1773 surfaces within the published hydrogeologic-unit extents (Campbell & Coes, 2010; U.S. Geological Survey, 2014). County medians and interquartile ranges were weighted by the area of intersection. Coverage was reported against the whole county polygon, including water. Composite thicknesses used only the area where every component was mapped. The model estimates depth to the top of the Castle Hayne unit. Water-table depths, well-screen depths, hydraulic resistance and household access require other data. Borehole depths to basement and seismic-station estimates describe conditions at the sampled points. The seismic archive provides delay times and two thickness estimates, one empirical and one based on tomography, which were summarised separately (Marignier, 2024).
+
+The planned continuous Coastal Plain thickness check used the definition of sediment above the syn- and post-rift unconformity, which is not automatically interchangeable with physical basement depth or a seismic estimate (Boyd, 2023). Its numerical grid and the raw chemistry appendices to McSwain et al. (2014) remained inaccessible after the bounded retrieval follow-up. Consequently, county-area total-thickness comparisons, a continuous Texas edge test and sample-level calcium/magnesium contrasts were not completed. Published groundwater chemistry was reviewed without reconstructing missing measurements. The supplementary sediment assessment preserves the recovered sources, county tables, station values, coverage masks and access limitations.
+
+Complete contacts and evidence reuse
+
+The comparisons distinguish visual resemblance, physical-layer incidence, measured boundary proximity, selected directed routes and named supplier records. These are different evidence types. A county intersecting an aquifer is not a boundary-fit result, and an arrow on one verified river reach is not an inventory of all water entering that county. Likewise, an absence from an uppermost principal-aquifer polygon does not imply an absence of groundwater: fractured rock, local deposits and buried aquifers may remain unresolved at that scale. Hydrologic units describe surface-drainage organisation and may include incremental or multiple-outlet units, rather than mutually isolated catchments (USGS, 2003; USGS, n.d.-a).
+
+Related comparisons reuse data. All 155 Mississippi–Alabama horn contacts reuse the broader eastern contact inventory; the 18 precise coastal North Carolina and Charleston contacts had already been measured in that inventory. All 70 Minnesota/Driftless contacts occur with identical geometry in the later northern regional case. Repeated figures, nested regions, alternative sampling spacings and related geological layers are not independent confirmations. The historical 43 source-specific appraisals comprise partial, offset, mismatch, unresolved and context-only records, not a success-rate sample.
+
+The analysis remains descriptive and exploratory. False-discovery-rate adjustment of county hotspot classes does not calibrate the subsequent search across geological shapes. A future claim of unusually close alignment would need a fixed estimand, a defensible spatial reference or null design, explicit treatment of exploratory selection, administrative boundary placement, spatial dependence and the physical candidate families considered. Existing source-specific distance results should not be converted into such a claim retrospectively.
+
+Complete declared contact inventories distinguish different shade changes from same-shade administrative borders. Comparisons at different HUC levels use separate acquired partition networks; smaller raw distances to the denser network do not in themselves demonstrate improved correspondence. Source-coverage and numerical-integration bounds are conditional audits, not statistical confidence intervals. Reverse distances are sensitive to unequal line lengths and sampling density and remain descriptive. The evidence register distinguishes nine discrepancies between earlier county-boundary records and the underlying boundary network from four cases where the numerical check could not verify the entire length of a sampled interval. These checks apply to the regions examined.
+
+MAP GUIDE
+Figure codes follow the project’s original numbering. The maps are listed in the order they appear in Results. Select a figure name or page number to open the map.
+Figure 1C County estimates of ASD prevalence | page 11
+Figure 1D High and low neighbourhood clustering | page 12
+Figure 2 Within-state variation and county map quantities | page 14
+Figure 3A A visual key to the named county patterns (1 of 2) | page 17
+Figure 3B A visual key to the named county patterns (2 of 2) | page 18
+Figure 1F Sediment thickness across the contiguous United States | page 19
+Figure 1A The United States: county clusters and water landscapes | page 20
+Figure 1B County patterns and historical aquifers | page 21
+Figure 4A The Texas and Plains Shield beside surface geology | page 23
+Figure 4B The Shield margin: counties, aquifers, rivers and relief | page 24
+Figure 4C The eastern Shield edge and the Ozark–Coastal Plain transition | page 26
+Figure 4E Sediment estimates across the eastern Shield margin | page 28
+Figure 5 Llano Uplift geological ages and the local county patch | page 30
+Figure 6B Appalachian margin and southeastern rivers | page 32
+Figure 6F The southern Alabama pocket and its Gulf outlets | page 33
+Figure 6C The western ram horn and the Cretaceous belt | page 35
+Figure 6A Eastern county patterns beside mapped geological ages | page 37
+Figure 1E Sediment estimates across the Appalachians and ram head | page 38
+Figure 6D The ram head beside mapped physiographic provinces | page 40
+Figure 6G The Black Belt Prairie and the western ram horn | page 41
+Figure 6E Rivers on the sides of the western ram horn | page 43
+Figure 4D Appalachian drainage direction and the Mississippi–Atchafalaya basin | page 45
+Figure 7A The Carolina elbow beside Cretaceous-age outcrops | page 47
+Figure 7C The Carolina white opening contains two different prevalence patterns | page 48
+Figure 7B Carolina rivers and coastal openings | page 50
+Figure 7E Carolina river courses and drainage subregions | page 51
+Figure 7D Sediment and subsurface layers in the Carolinas | page 53
+Figure 8B Adirondack rivers drain in several directions | page 55
+Figure 8A Adirondack ages beside the county indentation | page 56
+Figure 9B Illinois rivers and drainage areas | page 59
+Figure 9C Chicago routes and the drainage divide | page 61
+Figure 10C The Colorado dragon and the San Luis Basin | page 63
+Figure 10A Southern Nevada and Arizona mountain-foot context | page 65
+Figure 10D Lake Mead drainage across the Nevada–Arizona red swath | page 66
+Figure 10B California rivers, valley and mountain flanks | page 68
+Figure 10E Sacramento and San Joaquin drainage across county clusters | page 69
+Figure 11B The inland Minnesota curve west of Lake Superior | page 71
+Figure 11A Minnesota drainage and former glaciation | page 73
+Figure 11C Mississippi Headwaters and the indentation in the blue swath | page 74
+Figure 12B The dog-head opening beside the glacial aquifer system | page 76
+Figure 12E The northern cold belt and its Cretaceous-age context | page 77
+Figure 12A Northern Great Plains and Upper Midwest | page 79
+Figure 12C The dog-head outline and the Nebraska surface-geology bends | page 80
+Figure 12I Major drainage regions across the dog-head outline | page 82
+Figure 12F Rivers, relief and the dog-head shape | page 84
+Figure 12G Dog-head route and relief details | page 85
+Figure 12H Laurentide glacier limits and the dog head | page 87
+
+Results
+
+National patterns and within state variation
+
+The national estimated-prevalence and exploratory cluster maps show different quantities (Figures 1C, 1D and 2). California, Wisconsin, Nevada and New Mexico are the only contiguous states containing cold, non-significant and hot counties under this baseline, and were selected descriptively after viewing the map (Figure 2). Their county point-estimate ranges are 1.08–9.30%, 1.51–5.79%, 2.13–3.49% and 2.00–2.84%, respectively. These are ranges of county estimates, not state prevalence estimates or confidence intervals. All 180 focal-state rows and their supplied intervals are retained.
+
+Read the county prevalence bins in Figure 1C, then compare the neighbourhood cluster classes in Figure 1D. Both maps use the same county outlines.
+
+Figure 1C County estimates of ASD prevalence
+Each county’s colour shows its model-based ASD prevalence estimate, while the following map shows clustering across neighbouring counties.
+
+Each county is coloured by its unmodified model-based ASD prevalence estimate, using fixed percentage bins. These colours do not indicate statistical significance. Compare this map with the following cluster map: the latter also depends on neighbouring county estimates. The source represents children aged 5–17 in the 2016–2018 NSCH; the accompanying data retain the original marginal 95% intervals. The maps are original project cartography from the public numerical workbook, with added state labels and 2010 Census boundaries, not reproductions of the publisher’s figure.
+
+Figure 1D High and low neighbourhood clustering
+White counties have statistically nonsignificant neighbourhood clustering and can still have high ASD prevalence estimates.
+
+Blue and red show statistically low and high neighbourhood clustering under the frozen self-inclusive Gi* calculation and Benjamini–Hochberg adjusted q-value tiers. White means nonsignificant clustering; it does not mean average prevalence, zero ASD or protection. Compare the preceding prevalence map: a county’s own estimate and its neighbourhood statistic answer different questions. The fixed neighbourhood radius is 173.364 km. This independent exploratory reconstruction does not claim to recover the original authors’ unconfirmed settings. McLain supplied the public workbook link in response to Bell’s request on 10 November 2025 and identified Eberth as the mapping lead; no Gi* parameters were supplied in that reply.
+
+In New Mexico, every county falls in the 2–<3% prevalence bin, yet both hot and cold clusters occur. The lowest estimate (Los Alamos) and the highest (San Miguel) are both non-significant on the cluster map. In none of the four illustrated sequences from a cold county through white to a hot county do the point estimates increase at each step. Nationally, the largest connected cold cluster spans 705 counties in 13 states. The largest hot cluster spans 668 counties in 20 states and Washington, DC. The neighbourhood calculation crosses state lines. Differences in diagnostic opportunities can also occur within a state (see Discussion, “Limitations and alternative explanations”).
+
+Figure 2 follows the national maps into four states. Compare the variation within each state, especially New Mexico.
+
+Figure 2 Within-state variation and county map quantities
+New Mexico’s county estimates all occupy the 2% to under 3% range, while their neighbourhoods include low, high and non-significant clustering.
+
+In New Mexico, all county estimates fall between 2% and under 3%. Their neighbourhoods include cold, non-significant and hot classes. Differences in local access to diagnosis, population, estimation and cross-state neighbourhoods can contribute to this variation within a single state. Compare California, Wisconsin, Nevada and New Mexico here and in the supporting figures. See “National patterns and within state variation” in Results and “Limitations and alternative explanations” in Discussion.
+
+Scope of the comparisons
+
+The retained series comprises 14 nominated targets derived from 17 paired source attachments, with additional unpaired supporting material. A common retrospective appraisal of the first 13 targets contained 43 source-specific records: 13 partial correspondences, 12 similar but offset comparisons, four mismatches, six unresolved records and eight context-only records. None met the more restrictive closer-correspondence definition. These are descriptive dispositions of selected comparisons, not independent observations or an estimated success rate. The subsequent local-boundary review and Illinois target add to that appraisal; they do not retrospectively change its counts. A whole-outline departure does not rule out proximity or a distinctive shared bend along a shorter segment. Table 1 preserves every target, including unresolved and context-only comparisons.
+
+Table 1 Morphology evidence across all nominated targets
+
+Target | Map theme | Retained observation and limit
+P01 Northern dog head | Glacial aquifer footprint; historical geology; separate age belt | Shared forehead bend sequence, with eastward displacement of county-map marks. Original geological contact identity unresolved; separately identified Laurentide maximum and retreat margins add partial, offset comparisons. (Figures 12B, 12C, 12E; Supporting Figure S14; Figure 12H)
+P02 Lake Erie short stroke | Historical geological stroke; modern geological context | Similar short eastward form; different inclination, endpoints and county corridor. (Supplementary Atlas, pp. 12, 13, 14)
+P03 Carolina elbow | Mapped-unit age; separate Piedmont physiography | Partial coastal elbow; arms and return depart. Piedmont lacks the coastal return. Historical-map hooks unresolved. (Figure 7A; Supplementary Atlas, p. 16)
+P04 Colorado dragon | Basin deposits; northern Rio Grande aquifer | Basin deposits and the northern Rio Grande aquifer overlap the San Luis/Alamosa area. The county swath has broader eastern arms. The historical yellow patch and proposed Lake Alamosa shoreline remain unresolved (Figure 10C and Supplementary Atlas, pp. 17–18).
+P05 Minnesota curve and Driftless segment | Historical geology; physiography; optional glacial context | Inland curves displaced; nominated Driftless lower diagonal crossed by county boundary. Later bounded drainage and aquifer comparisons are additive; the original glacial contact is unresolved. (Figure 11B; Supplementary Atlas, pp. 20, 21, 22)
+P06 Western Texas hook | Historical geology; High Plains aquifer; physiography | Original hook displaced; aquifer and physiographic alternatives share parts of western flank, without full southern return. (Supplementary Atlas, pp. 23, 24, 28)
+P07 Texan blue shield (northern and eastern contours) | Surface and pre-Quaternary geology; GMNA age; aquifers; physiography | The Arkansas descent and northeastern Texas turn recur. The cap, notch and lower branches differ. The named geological contact lies near the county edge at 36°N and does not cross the 34°N or 32°N transects in the test frame (Figures 4A–4C and Supplementary Atlas, pp. 29, 34–35).
+P08 Adirondack corner | Historical geology; modern geology and physiography | Modern southern/eastern corner partly corresponds; western/full outline departs. Original small image remains unplaced. (Figure 8A; Supplementary Atlas, pp. 36, 38)
+P09 Southeastern ram head and western ram horn | Cretaceous belt; aquifer footprint; separate Florida physiography | The descent and return are recognisable but displaced. The upper limb can be near the county edge while the southern turn departs. The Florida break differs and the historical division arcs remain unresolved. Figure 6G shows the separate prairie comparison (Figures 6A and 6C and Supplementary Atlas, pp. 39, 41, 43–44).
+P10 Local Llano core and county patch | Mapped-unit age; principal aquifer classes | White, non-significant Llano patch overlaps part of the orange Proterozoic core; the irregular core and surrounding dark mapped units also overlap neighbouring cold counties. Partial local correspondence. (Figure 5; Supplementary Atlas, pp. 46, 47)
+P11 Nevada horn and Arizona diagonal | Mapped-unit age; physiography; aquifer footprint | The Yavapai–Gila middle partly corresponds. The head, inward bend and tail differ, and the aquifer tail extends into New Mexico (Figures 10A and 10D and Supplementary Atlas, pp. 50–52).
+P12 California blue valley (northern and central California) | Mapped-unit age; physiography | The original whole contour remains unresolved. Portions of mountain flanks, valleys, aquifers and drainage divides can be compared locally (Figures 10B and 10E and Supplementary Atlas, pp. 53–54).
+P13 Southern California short hook | Historical physiographic stroke; modern context | Unresolved original stroke placement. Modern bend remains a separate contextual candidate. (Supplementary Atlas, p. 55)
+P14 Illinois curve (inner teardrop and western band) | Maquoketa seal thickness; earlier Pennsylvanian bedrock comparison retained separately | A band of shale thickness resembles part of the county pattern on visual inspection (Supporting Figure S13). The earlier Mattoon perimeter crosses hot and non-significant counties. Figures 9B and 9C show the separate drainage comparisons.
+
+Source-specific alternatives remain separate within each target. Historical disposition totals apply to the first 13 targets and 43 records; Illinois is an additive review. These selected, related records are not independent observations or a success rate.
+
+Figures 3A and 3B locate the named shapes used in the regional comparisons. Each crop preserves the county boundaries and colours of the national map.
+
+Figure 3A A visual key to the named county patterns (1 of 2)
+Use the state names to locate each named shape in the actual county map, keeping the county boundaries and colours in view.
+
+County colours and boundaries locate the shapes within their states. Texan blue shield; Colorado dragon; Slouchy duck and its legs; Illinois curve; Ram head; Western ram horn; Carolina elbow and opening; Adirondack indentation. Names are visual shorthand, not reconstructed silhouettes or exposure zones. The views use different scales. The Colorado dragon is separately visible; exact limits of the slouchy-duck legs remain unresolved. These keys introduce no new county classifications or analytical units.
+
+Figure 3B A visual key to the named county patterns (2 of 2)
+Read each named shape within its state setting, allowing for the different scales used by these locator views.
+
+County colours and boundaries locate the shapes within their states. Northern dog head; Minnesota triangle and inland curve; Nevada horn and Arizona diagonal; California blue valley; Llano white patch; Lake Erie short stroke; Western Texas hook; Southern California short hook. Names are visual shorthand, not reconstructed silhouettes or exposure zones. The views use different scales. The Colorado dragon is separately visible; exact limits of the slouchy-duck legs remain unresolved. These keys introduce no new county classifications or analytical units.
+
+Whole-map aquifer context
+
+The national aquifer overview allows three major nominations to be seen together: the glacial-system forehead in the northern Plains, the Texan blue shield, and the western ram-horn curve near Mississippi and Alabama. The shield encompasses several systems and intervening areas. Figure 1B pairs the unchanged county-cluster map with the saved approximate national aquifer registration. The complete source infographic, with its labels, insets and separate water-quality pie key, is retained in Supporting Figure S15. Both comparisons preserve the actual county boundaries and geographical positions. The bend sequences retain geographic offsets and incomplete perimeter agreement. Aquifer identity and the separate untreated-water pie summaries do not establish source-to-tap exposure. In panel D of Figure 1A, the yellow–ochre Texas coastal uplands aquifer system and pink Coastal lowlands aquifer system lie along the southeastern side of the shield. Their local edge sequence is the intended comparison: parts run beside the county-colour margin, but the two systems neither bound the whole shield nor identify a common water supply for its counties.
+
+Figure 1F shows sediment thickness at seismic stations across the contiguous United States. When an earthquake wave reaches the boundary between underlying rock and sediment, some of its energy changes from a compressional wave to a slower shear wave. At a station above, the converted wave arrives after the direct compressional wave. For comparable wave speeds, thicker sediment gives a longer delay. Marignier, Eakin and Miller (2025) used estimated wave speeds to convert that delay to thickness. Each dot represents a station in their public dataset (Marignier, 2024). Figures 1A and 1B put the county pattern beside drainage, relief and aquifers.
+
+Figure 1F Sediment thickness across the contiguous United States
+Each coloured dot is a seismic station. The scale shows estimated sediment thickness in kilometres using the tomography-based conversion. Intervening gaps are unsampled. Sources include Marignier (2024), data archive version 2, CC BY 4.0, and Marignier, Eakin and Miller (2025).
+
+Figure 1A The United States: county clusters and water landscapes
+Several bends in the county map resemble nearby drainage, relief or aquifer features, while the full outlines and local positions differ.
+
+Four national maps at the same scale compare county clusters, rivers and HUC2 surface-drainage regions, elevation and principal aquifers. All 18 contiguous-US HUC2 codes are decoded on the plate and each retained drainage polygon has a distinct pastel fill. River and state labels locate six county shapes: the northern shield near 10/11; shield angle near 08/11; ram head in 03 below 06; slouchy duck’s back along the west side of 09; Nevada pattern near 15/16/18; and Colorado dragon near 13/14/11. These are broad comparisons, not claims of exact shared boundaries or measured intersections. At the southeast shield edge, the ochre Texas coastal uplands aquifer system (19) and pink Coastal lowlands aquifer system (5) form a local partial parallel to the county pattern, not a common boundary around the whole shield. The seven arrows show which way river water flows at selected locations. The original river layer and all county/physical boundaries are unchanged.
+
+Figure 1B County patterns and historical aquifers
+The shield, northern dog-head bend and western ram horn share curves with mapped aquifers, although their outlines are offset and match only in part.
+
+The similarities are partial and geographically offset; the patterns do not share one common boundary. The original numerical county map and historical USGS aquifer infographic share one national frame and scale. The dog-head forehead in the northern Plains, Texan blue shield and western ram horn show broad resemblances, while their full outlines and local positions differ. Hand-drawn nomination outlines have been removed. Aquifer colours can repeat and identify systems, not water quality; Supporting Figure S15 preserves the full original infographic and its legends. Registration is approximate (saved landmark diagnostics about 13 km RMS and 20 km maximum), so local contact coincidence should not be read from this view. The registered historical image was retained rather than replaced with a different aquifer dataset.
+
+The Texas and Plains shield
+
+The author repeatedly noticed the shield’s northern and eastern contours on maps of geology, aquifers and physiography. No percentage overlap was calculated. Across the nominated representations, an upper/eastern shoulder descends through Arkansas and turns towards northeastern Texas. This ordered sequence is a more specific resemblance than a generic enclosed shape. Its extent is not stable across the maps: the GMNA enclosure reaches farther north, physiographic regions continue beyond the county-map Kansas cap, and the aquifer envelope has a different eastern notch. Both lower geological branches remain visible. The eastern branch provides a closer lower-Texas-turn lead, while the western branch follows a more interior route; neither supplies one continuous common perimeter (Figure 4A; Supplementary Atlas, pp. 34, 35).
+
+Figure 4A shows the broad geological outline. In Figure 4B, compare the eastern edge of the blue county swath with aquifers, rivers and relief. The shared map frame makes it possible to see where each feature follows the county edge and where it departs.
+
+Figure 4A The Texas and Plains Shield beside surface geology
+The Arkansas descent and northeastern Texas turn appear in both county and geological patterns, while the northern cap, notch and lower branches differ.
+
+The eastern Shield has a broad Arkansas descent and northeastern Texas turn. Compare those bends directly with the surface-geology mosaic in B; the northern cap, notch and lower branches do not form one shared perimeter. Historical dashed and dotted nomination curves have been removed: they traced hand-drawn proposed shapes, not measured geological contacts. Their original placement is retained in the historical source atlas. Qe and QTs are geological-unit classes, distinct from the yellow High Plains aquifer in Figure 12A. In Figure 12C, the author places the local Nebraska county turn southwest of the yellow sediment bend. See Results, “The Texas and Plains shield” and “The northern dog head and the adjacent white indentation.”
+
+Figure 4B The Shield margin: counties, aquifers, rivers and relief
+The eastern Shield shares broad bends with several principal aquifers, while their boundaries and overall extents differ.
+
+The frozen county map (A) and principal-aquifer map (D) are now adjacent and directly comparable at the same scale; the river (B) and terrain (C) maps retain the identical frame below. Aquifer labels identify Coastal lowlands(5), Texas coastal uplands(19), Mississippi embayment(16), Ozark Plateaus(15) and Edwards–Trinity(12). These are uppermost mapped 2003 outcrop/subcrop systems, not water-quality or household-source categories. The eastern Shield and mapped aquifers share broad bends but do not follow one common boundary. Each retained HUC2 polygon has a distinct pastel fill, consistent with Figure 1A. Dense state/river labels and city annotations are removed from B; panel A retains location context. Four previously verified local flow arrows use a plain shaft and open V head without white halos, changing neither tips nor directions. The full Shield extent remains in Figure4A and the shape key; this existing eastern-margin detail is not a new fitted crop.
+
+A local check using actual geometry, rather than source ink, found the eastern exterior of the frozen cold field at 36°N approximately 20 km east of the named Interior Highlands–Coastal Plain contact. This supports a local Arkansas-corridor proximity observation. At 34°N and 32°N that named contact is absent, and those checks were retained as missing. The result neither certifies the full eastern contour nor estimates an overlap percentage. The separate aquifer-ink transects place the county-map mark approximately 150 km east at 36°N and 34°N and 200 km east at 32°N. These distances concern different objects and are not competing estimates of one boundary. Northern-cap ink crossings differ by approximately 50 km south at 100°W and 100 km south at 96°W; the open gap at 98°W yields no paired crossing (Figure 4C; Supplementary Atlas, p. 95).
+
+Figure 4C isolates the measured 36°N comparison. The stepped county exterior and mapped physiographic contact are shown as different lines.
+
+Figure 4C The eastern Shield edge and the Ozark–Coastal Plain transition
+At 36°N, the cold-cluster edge lies about 20 km east of the Interior Highlands–Coastal Plain contact, which is absent from the farther-south transects.
+
+Purple identifies the Ozark Plateaus and Ouachita regions. Pale yellow identifies the Coastal Plain. The blue stepped line follows the outer county boundaries of the connected cold cluster. At 36°N its eastern edge lies about 20 km east of the Interior Highlands–Coastal Plain contact. That contact does not cross the 34°N or 32°N transects within the mapped area. The distance applies to the northern transect.
+
+The original western Texas short hook remains a separate nomination. Its geological stroke lies farther north and east, within the cold field. The High Plains aquifer and physiographic alternatives share part of the north–south western flank, but do not continue around the entire southern county hook (Supplementary Atlas, pp. 23, 24, 28).
+
+The broad blue field retains several locally informative contacts, but its northern, eastern, southern and western sectors do not give one consistent watershed result. At the western exterior, the HUC8 target-minus-reference mean difference was −2.163 km, attenuating to −0.246 km at HUC10. The northern exterior changed from a near tie of −0.043 km to +0.449 km. Eastern/southeastern exterior means were farther from the acquired partition network at both scales, by approximately +0.273 and +0.279 km. Southern/southwestern blue–white contacts, including internal white gaps, changed from approximately −1.034 km to +0.109 km. Negative values indicate closer target contacts. Internal blue-tier transitions have their own results and cannot inherit an exterior-edge interpretation.
+
+A finer drainage network provides more nearby lines to every comparison group. Smaller raw HUC10 distances therefore do not establish better agreement than HUC8. The southern enclosed white-gap means illustrate this: targets and references were 6.235 and 8.198 km at HUC8, but 4.179 and 3.422 km at HUC10. These descriptive reversals belong beside the broader-scale similarities. Conditional numerical and source-coverage envelopes are not statistical confidence intervals.
+
+The shield is not a single geological or water-source unit. Cold counties continue into eastern New Mexico and northern Kansas. Loving, Reeves, Ward and Pecos in western Texas are also cold-class counties. Carrizo-Wilcox outcrop setting and alkaline downdip groundwater are different observations; the deep Edwards salinity interface is not a surface fault trace, and local Ogallala-Dockum mixing does not characterise all High Plains supply. Surface and imported-water systems also occur within the broad blue field. These distinctions prevent a simple classification of white surface-water communities versus blue reverse-osmosis communities. The regional source record retains the dated examples and denominators rather than assigning one city’s supply to its county.
+
+Its four sectors must remain separate. Directly north of the actual northern edge, High Plains extent continues across county colours; Kansas bedrock belts and patchy glacial cover provide local contrasts rather than one sealing blanket. The Missouri side introduces different bedrock and subsurface salinity settings. The eastern flank includes the Interior Highlands-Coastal Plain transition, the southern sector has its own white gaps and coastal-system continuations, and the western sector intersects High Plains and Rio Grande-related settings. These material and drainage changes provide hypotheses for local testing rather than a single geological interior.
+
+The sediment follow-up retained 183 seismic stations in the unchanged eastern shield frame, which includes portions of Texas, Oklahoma, Arkansas, Louisiana and Mississippi. Tomography-based sample medians were 1.94 km in cold-class counties (108 stations), 4.74 km in hot-class counties (10) and 2.35 km in white counties (65). These descriptive distributions overlapped substantially; blue Nacogdoches, Cass and Upshur counties also contained deep station estimates. Empirical conversion estimates differed markedly from the tomography-based values. Unequal station coverage and regional position prevent these group summaries from demonstrating a local class-boundary correspondence or a depth-related ASD effect (Marignier, 2024; Figure 4E; Supporting Figure S12).
+
+Figure 4E enlarges the station comparison introduced in Figure 1F. The dots mark sites with seismic estimates. The gaps between them show where this dataset does not resolve a local thickness value. Compare the deep estimates on both sides of the county-colour transitions.
+
+Figure 4E Sediment estimates across the eastern Shield margin
+Deep sediment estimates occur across county classes, with different regional sample medians and substantial overlap between their distributions.
+
+A shows the unchanged ASD county classes. B shows tomography-based sediment-thickness estimates at the 183 stations in the same established eastern Texas/Plains frame. These points represent estimated sediment thickness at stations, not county averages or an interpolated depth surface. Compare the deep stations across eastern Texas, Louisiana and the Mississippi embayment with both blue and non-blue counties in A. The previously calculated cold, hot and white station-sample medians are 1.94, 4.74 and 2.35 km, with substantial overlap; deep estimates also occur in blue Nacogdoches, Cass and Upshur counties. Unequal sampling and regional position limit that descriptive contrast. Raw delay times and the separate empirical conversion remain in the source table. The scale saturates above 8 km. No water-quality, exposure or causal effect follows from these estimates. Source: Marignier (2024), archive v2, CC BY 4.0; Marignier, Eakin and Miller (2025); frozen ASD county reconstruction. This original display reprojects the archived station coordinates without interpolation. The q-value legend shows disjoint adjusted-significance tiers: q ≤ .01, .01 < q ≤ .05 and .05 < q ≤ .10; these are not confidence probabilities.
+
+The local Llano patch
+
+At Llano, the white patch on the cluster map lies over part of the orange Proterozoic core on the mapped-unit age panel, with dark navy geological units around much of the core. The core has an irregular outline and extends into neighbouring cold counties; its edge does not reproduce the county-shaped white patch. This is a partial geographic correspondence. The geological colours classify maximum mapped-unit age, not fixed-depth layers, exposure or water chemistry. White denotes a non-significant cluster result. Llano and several neighbours occupy the same 2 to less than 3% prevalence-estimate bin, so the isolated white appearance is not a zero-prevalence hole or evidence of a protective effect. A local principal-aquifer indentation labelled Other rocks also overlaps Llano and Mason but is broader and more irregular than the county patch. Other rocks does not mean groundwater is absent (Figure 5; Supplementary Atlas, pp. 46, 47).
+
+Llano’s point estimate is 2.42%, with a supplied marginal 95% interval of 0.62–8.34%. The local age-core and principal-aquifer interruption comparisons concern this specific patch. They do not recover or relocate the separately nominated original northern Texas circle.
+
+The relevant materials are more specific than an age colour. The Llano setting includes Precambrian granitic rocks, Hickory sandstone and the fractured carbonate Ellenburger-San Saba aquifer, whose faulting and variable permeability can affect groundwater occurrence. The Hickory source record also recognises the surrounding Precambrian granite as a radionuclide source. These aquifers are not equivalent to municipal exposure: the City of Llano describes a Llano River surface-water supply. Local wells, city water and the wider county population therefore require separate source assignments. (Texas Water Development Board, n.d.-a, n.d.-b; City of Llano, n.d.)
+
+The orange Llano core and dark surrounding age groups in Figure 5 cannot establish exceptional sediment thickness or the depth of a usable well. The core includes exposed Proterozoic rocks, while the dark rim includes Cambrian–Ordovician units. Neither age colour measures the chemical quality or practical availability of water.
+
+Figure 5 brings the Llano county patch and geological-age core together. Compare the partial overlap before interpreting the separate water-source examples.
+
+Figure 5 Llano Uplift geological ages and the local county patch
+The white Llano patch overlaps part of the exposed Proterozoic core, which also extends into neighbouring blue counties.
+
+Orange identifies exposed Proterozoic rocks of the Llano Uplift; the dark navy rim includes Cambrian–Ordovician age groups. The white county patch overlaps only part of the orange core, which also extends into neighbouring blue counties. The partial overlap is the reason for this comparison. These are mapped geological ages, not sediment thickness, well depth or measured water quality. See Results, “The local Llano patch”, for the granitic, sandstone and carbonate settings and the distinction between local wells and the City of Llano’s river supply. White denotes nonsignificant clustering, not protection.
+
+The eastern belt and the Mississippi Alabama horn
+
+The Appalachian spine separates substantial interior-directed and Atlantic-facing drainage. Relief can structure contributing areas, channel directions and headwater positions, so this is a physically meaningful comparison. The divide, relief margin and county-colour edge are nevertheless different lines, and their proximity is not continuous. It is also not one white-to-red river system. An upstream headwater may avoid ordinary downstream run-on while still receiving atmospheric inputs, local discharges or water imported through a supply system. (National Park Service, n.d.)
+
+Figure 6B shows the major drainage regions. At the Indiana–Kentucky border the marked Ohio River reach flows southwest, although a nearby meander briefly turns southeast on its way downstream. The author described a southern pocket beneath the horn without marking its perimeter. Figure 6F examines the Gulf-facing opening around Conecuh and Escambia counties. The Hale–Tuscaloosa indentation lies farther north. Some watersheds there have distinct outlets. The Alabama and Tombigbee drain to Mobile Bay in the west, and the Pea and Choctawhatchee drain to Choctawhatchee Bay farther east. From the north, the Conecuh carries water from red Pike and Crenshaw through white Conecuh and Escambia counties towards the Pensacola Bay system. In the east, red Dale and white Walton share the Choctawhatchee route. The mapped Coastal lowlands aquifer spans white and red counties around the opening. These comparisons retain local divides and downstream connections without assigning a water supply to households.
+
+Across the Alabama–Florida opening in Gulf drainage subregion 0314, rivers link several coloured upstream counties to white coastal counties. Water arriving downstream may still differ in composition as tributaries mix, sediment binds some constituents and others break down. Local wells and treatment can also change what reaches the tap. The river routes establish connections, while the chemistry of the water people drank during the relevant years remains unknown (USGS, n.d.-b; USGS, n.d.-c).
+
+Figure 6B Appalachian margin and southeastern rivers
+The Ohio flows southwest at the Indiana–Kentucky reach marked in B. Other bends turn briefly in different directions.
+
+Panel B shades the major drainage regions and shows the direction of surface water on selected mapped river reaches. The marked Indiana–Kentucky reach of the Ohio flows southwest. Nearby bends can turn southeast briefly, even though the river continues towards the Mississippi. Panel C outlines the Blue Ridge and Valley-and-Ridge provinces. The Castle Hayne carbonate footprint in D reaches the six coastal white counties and coloured neighbours but none of the eight inland white counties. Figure 6F enlarges southern Alabama to compare individual rivers and aquifers around the pocket.
+
+Figure 6F The southern Alabama pocket and its Gulf outlets
+The Conecuh–Escambia carries water from red headwaters through the white pocket. Other rivers reach different Gulf bays.
+
+The close-up follows the southern Alabama–Florida opening between the western horn and eastern red counties. Water from red headwaters in Pike and Crenshaw reaches white Conecuh and Escambia counties on the same river. Distinct western and eastern outlets coexist with such connections. Panel B marks the Mobile, Perdido, Pensacola and Choctawhatchee Bay routes. Panel C locates uppermost USGS principal aquifer systems, including the Coastal lowlands system across differently coloured counties. Neither map establishes historical source water or household exposure.
+
+For the Mississippi–Alabama western horn, both county and physical maps show a descent, rounded lower bend and eastward return. The resemblance is visible in the mapped fills as well as in the hand marks. The county bend is chiefly in Mississippi, whereas the Cretaceous belt turns farther north and east across Alabama. The separate aquifer hook combines upper-limb proximity with a displaced lower turn: the source-ink separation is below the coarse 50 km reporting increment at 34°N, approximately 50 km west at 33°N and approximately 200 km southwest at the southern turn, measured from aquifer to ASD ink. The shorter segment and the whole hook therefore support different descriptions (Figure 6C; Supplementary Atlas, p. 39).
+
+Figure 6C The western ram horn and the Cretaceous belt
+The county horn and Cretaceous belt both descend and turn east, with the geological bend lying farther north and east.
+
+The Mississippi-centred county horn and the Mississippi–Alabama Cretaceous belt both descend, round a lower bend and turn east. The geological bend lies farther north and east. Its inner contact borders older terrain, and its outer contact borders younger Coastal Plain units. Each departs from the county horn along part of its course.
+
+The other retained interpretation of the Louisiana-side curl is the large cold field west of Louisiana, including the Arkansas elbow and lower central-Texas branches described above. It is not merged with the Mississippi–Alabama horn. The broader southeastern ram upper margin has a similar stepped motif but lies south and west of its geological counterpart. The northern Florida county break is not reproduced by the nominated physiographic section boundary (Figures 4A, 6A; Supplementary Atlas, pp. 40, 41, 44).
+
+The full regional view makes visible the interior that appears to enter, or indent, the ram-like form. Blue-toned Palaeozoic age groups extend southward from Tennessee towards Alabama, with a curved mint-green Cretaceous belt and younger Coastal Plain terrain around them. On the county map, a non-significant corridor separates much of the Mississippi hot lobe from the Alabama-Georgia hot field. This is a visual comparison of an inward regional indentation. The mapped categories, widths, turns and county transition are not identical; the western-horn detail retains their geographic departures. A proposed beneficial geological influence remains a mechanism to investigate, not a result of the colour comparison (Figures 6A, 6C).
+
+The mapped belts also change direction along the eastern United States. Southern Appalachian bands have a pronounced southwest-northeast trend, with more nearly north-south stretches through Virginia and southern Pennsylvania. Parts of the hot-to-non-significant county margin also change direction, creating a modest regional directional resemblance. The county margin crosses several geological domains, so broad elongation does not identify one shared contact. These are map-view orientations, not evidence of northward movement, geological dip, groundwater-flow direction or a fixed depth (Figure 6A).
+
+Figure 6A shows geological ages beneath the eastern county pattern. Figure 1E locates seismic stations and shows their estimates of sediment thickness across the same broad region.
+
+Figure 6A Eastern county patterns beside mapped geological ages
+County and geological belts show similar changes in direction, while the county pattern crosses several mapped age groups.
+
+Panels A and B compare the same county and maximum-age map extent. Matching inspection boxes identify the same local windows in both panels; they are locators, not geological contacts. Compare the changing belt orientation from Virginia and southern Pennsylvania to the southern Appalachians, then the turquoise bulge at the North Carolina–South Carolina border. Turquoise identifies the Cretaceous maximum-age class, not carbonate groundwater or sediment depth. See Results, “The eastern belt and the Mississippi Alabama horn”, and “The Carolina elbow and two distinct openings”; Figure 7A enlarges the Carolina comparison and Figure 7D addresses separate subsurface quantities.
+
+Figure 1E Sediment estimates across the Appalachians and ram head
+Sediment-thickness estimates sample the Appalachian and Ram-head regions at individual stations, with large gaps between sampled locations.
+
+A places the eastern hot-cluster pattern, Carolina openings and western ram horn in their established southeastern viewing frame. B shows all 441 archived seismic stations within that same frame using the tomography-based sediment-thickness conversion. This comparison brings a depth-related variable alongside the actual county map rather than interpreting the colours of a geological-age map as depth. The station network samples the ram-head region and land on both sides of the Appalachian margin, but leaves large gaps and does not trace a continuous thickness boundary. No new cluster, regression, regional group comparison or boundary-fit test was performed. The scale saturates above 8 km; an estimated zero does not independently prove absence of sediment. Existing mixed regional results remain unchanged. Sources: Marignier (2024), archive v2, CC BY 4.0; Marignier, Eakin and Miller (2025); frozen ASD county reconstruction. This original cartographic subset uses archived coordinates and values without interpolation. The q-value legend shows disjoint adjusted-significance tiers: q ≤ .01, .01 < q ≤ .05 and .05 < q ≤ .10; these are not confidence probabilities.
+
+The turquoise bulge near the North Carolina–South Carolina boundary on the age map is a Cretaceous maximum-age class. It is separate from the younger Castle Hayne carbonate unit and from the Cape Fear Arch. The available subsurface comparison in Figure 7D, rather than the age colour, addresses depth and confining cover. Depth to a mapped unit top is not a well-screen depth or proof that households draw water from it.
+
+In Mississippi and Alabama, local northern similarities involve named geological and physiographic contacts. The eight-interface, four-contact white-opening comparison already contains 32 measurements: northern proximities coexist with weaker Hale flanks and a southern Hale–Marengo mismatch. White Tuscaloosa's point estimate exceeds several adjoining hot counties. Pontotoc Ridge is locally relevant to drainage, but it is not the western dark-red core, and substantial ridge area is white. The main white indentation remains open rather than forming a closed island. The Cretaceous age-map analogue, the actual horn's younger units and the upper-head physiographic candidate are separate observations.
+
+In the eight-state eastern comparison, 409 county borders separated different cluster-map shades and 711 distinct reference borders separated counties of the same shade. The pooled mean distances from those borders to the mapped drainage boundaries were 7.242 and 7.323 km, respectively, at the eight-digit hydrologic-unit scale (HUC8). At the finer HUC10 scale, the means were 2.558 and 2.561 km. The two sets of borders were nearly equally close on average at both scales. Individual sectors showed different patterns.
+
+The northern opening includes Pottsville sandstone, shale, conglomerate and coal-bearing strata rather than a uniformly limestone interior. Southwestward, Tuscaloosa Group sands and gravels, Eutaw sands, chalk-bearing Selma strata and younger alluvium appear. Across the eight tested interfaces, northern median distances to the Palaeozoic-Cretaceous contact range from approximately 0.3 to 2.7 km, but the southern Hale-Marengo continuation is approximately 19.5 km from the nearest tested alternative. The map’s geological turn, the physiographic Valley and Ridge-Blue Ridge/Piedmont candidate and the younger actual western-horn terrain remain separate objects. The Mississippi-Alabama curl lies east of the Embayment axis; it is not a lower-Mississippi channel outline.
+
+The Black Belt Prairie forms a chalk-associated crescent through northeastern Mississippi and central Alabama. In Figure 6G the author sees a similar crescent in the western ram horn, displaced west and south from the prairie. The ten dark-red core counties contain no mapped prairie, and the prairie extends across white and several red classes. Some rivers carry water in the direction of the apparent shift. The Alabama River runs west through the belt from Montgomery to Selma, then southwest towards its junction with the Tombigbee (Planert et al., 1993). Elsewhere, the upper Tombigbee flows southeast from Mississippi into Alabama towards Demopolis (Alabama Department of Environmental Management, 2023). Well levels in the Eutaw aquifer also indicate southwestward groundwater flow in Hale and Marengo counties, but northward flow in northern Lowndes County (Geological Survey of Alabama, 2018). These local directions leave open whether any water from the prairie reached a supply serving the western core.
+
+In the USDA’s Mississippi Blackland Prairie land-resource area, about 14% of land is cropped, 26% is pasture and 58% is woodland. These percentages apply to the USDA region, whose boundary differs from the prairie shown in Figure 6G (U.S. Department of Agriculture, Natural Resources Conservation Service, 2023). Tibbee Creek averaged 0.89 mg/L total nitrogen and 0.16 mg/L total phosphorus in state sampling during 1996–2001. The catchment received both runoff and permitted discharges (Mississippi Department of Environmental Quality, 2007). From the gauge near Tibbee, the creek runs about 28 km downstream to the Tennessee–Tombigbee Waterway, generally southeast (Morris et al., 2003). Flora, in the dark-red western core, lies about 192 km southwest of that gauge in a straight line. Its 2024 public supply used Sparta Sand wells (Town of Flora, 2025). The stream measurements therefore leave open which sources supplied the nutrients and whether water from any prairie source reached western-core households during the study period.
+
+Figure 6D compares the horn with broad landform provinces. In Figure 6G, follow the curve of the prairie and then locate the dark-red crescent to its west and south. Figure 6E shows the rivers on either side of the horn.
+
+Figure 6D The ram head beside mapped physiographic provinces
+Parts of the ram head and western horn resemble the shapes of broad landform regions, while the full county outline differs.
+
+The Coastal Plain (6) spans red and white counties along the western horn in Mississippi and Alabama. Farther east, compare the upper ram head with the Valley and Ridge (3), Blue Ridge (4) and Piedmont (5). Parts of these curves resemble one another, but the province boundaries cross the county-colour pattern. Figure 6G compares the western horn with the Black Belt Prairie.
+
+Figure 6G The Black Belt Prairie and the western ram horn
+The author sees the western horn west and south of the prairie crescent. Its ten dark-red core counties contain no mapped prairie.
+
+The Black Belt Prairie forms a chalk-associated crescent through northeastern Mississippi and central Alabama. Its curve resembles the western ram horn but lies mainly east of the western dark-red core; the ten-county western core in the retained comparison has no mapped prairie area. Prairie area occurs across white and several red cluster classes. The percentages describe mapped prairie area, not residents, exposure or water supply. Surface or groundwater can move beyond an outcrop, but this offset is not itself a traced transport path: no local source, receiving intake or well-capture route has been established between the prairie and the western core. The Mississippi and Alabama polygons end at the Tennessee state line, the limit of the source maps.
+
+Rivers that diverge and rivers that reconnect
+
+Three drainage relationships recur. First, neighbouring catchments can receive different upstream inputs across a divide. Second, distinct tributaries can remain separate locally but converge farther downstream. Third, one connected river can traverse several county-colour classes. The northern Mississippi–Alabama stream comparison reaches different major receivers, whereas other selected pairs join downstream. In the Adirondacks, outward drainage and local relief transitions coexist with verified white-to-hot Hudson and West Canada Creek routes. The north-flowing St. Johns provides a different upstream-position example: southern headwaters lie upstream of northern reaches under ordinary net flow, with tidal, wind and tributary qualifications. This is not evidence of a mountain ridge across Florida. (St. Johns River Water Management District, n.d.)
+
+In Figure 6E, follow the two arrows on the Pearl River at the left of panel B. Water flows southwest on the northern marked reach and south on the southern one. The Pearl and Tombigbee flank parts of the western county lobe. The Tombigbee meets the Alabama downstream, where they form the Mobile River.
+
+Figure 6E Rivers on the sides of the western ram horn
+Follow the Pearl south and southwest beside the western horn. The Tombigbee follows a different route to the Mobile River.
+
+The Pearl follows the western flank in panel B. Short arrow shafts follow its actual bends and their tips show downstream flow. The two marked reaches send water south and southwest along the river. Shaded units are WBD surface-drainage subregions. The Tombigbee meets the Alabama farther south in the Mobile system. These local parallels do not trace the complete county horn.
+
+The Lake Erie–Ohio/Pennsylvania case likewise cannot be reduced to a binary drainage barrier. Trumbull includes Great Lakes and Ohio drainage, while Indiana County also includes Susquehanna/Mid-Atlantic drainage. Shared HUC8 membership somewhere in adjacent counties neither classifies their entire shared line nor excludes a nearby local divide. Charleston is a single white county in its declared coastal context, with tidal, channel and administrative portions; it is not evidence for an uninterrupted white coastal strip.
+
+These relationships distinguish locally separate upstream contributions from complete isolation. The Great and Little Pee Dee are distinct tributary systems that join; the Appalachian divide partitions major interior and Atlantic drainage, whereas the north-flowing St. Johns illustrates upstream position within a connected lowland basin. No common direction rule maps all white counties upstream and coloured counties downstream.
+
+Figure 4D widens the view to the Appalachian divide and combined Mississippi–Atchafalaya drainage. The broad basin outline is a regional comparison, not a boundary around every county class.
+
+Figure 4D Appalachian drainage direction and the Mississippi–Atchafalaya basin
+Appalachian rivers drain toward either the Atlantic or the Mississippi system, whose lower basin partly resembles the indentation beside the ram head.
+
+Compare the Appalachian divide: the New–Kanawha/Ohio and Tennessee systems carry interior drainage towards the Mississippi, while Atlantic-side rivers drain east or southeast. In the south, compare the foot-like lower Mississippi basin outline with the western and southern indentation beside the ram head. Farther north, the Tennessee basin reaches around the upper side of the southeastern red field before turning towards the Ohio. These are particular stretches of a broad resemblance; the combined Mississippi–Atchafalaya outline does not trace the whole red field. The Alabama–Georgia rivers south of the head belong to several Gulf- and Atlantic-draining systems and must be followed separately. The outlined drainage grouping combines HUC2 regions 05, 06, 07, 08, 10 and 11; it is not an aquifer.
+
+The Carolina elbow and two distinct openings
+
+The Carolina age-map elbow shows a broad coastal indentation and directional resemblance to the Cretaceous outcrop-age bulge. Its arms are displaced, and the geological annotation crosses younger coastal deposits and water on the eastern return. The separately nominated Piedmont Upland lies inland and lacks that rounded coastal return. The earlier historical-map hooks remain unresolved; the later age-map comparison is not their substitute (Figure 7A; Supplementary Atlas, p. 16).
+
+Two groups of counties with non-significant clustering appear in the Carolinas. Bladen and Columbus separate six coastal counties from eight inland counties. All fourteen are in drainage Region 03. The 02/03 boundary lies farther north. In the six coastal counties, estimates ranged from 2.10% to 2.64%. Their unweighted median was 2.37%, compared with 2.88% among the ten adjoining coloured counties. Five coastal counties shared 14 borders with those ten neighbours. New Hanover had no coloured neighbour along a shared border. At every border the white county had the lower estimate. The roughly 0.51 percentage-point median difference is small beside the median widths of the supplied county intervals (6.78 and 8.65 percentage points, respectively). The two marginal intervals overlapped at all 14 borders. These pairs share counties, and the opening was selected on the cluster map derived from the same estimates. The intervals describe individual county estimates and do not provide a confidence interval for a paired difference.
+
+The coastal group comprises Brunswick, New Hanover, Pender, Onslow, Craven and Carteret. The inland group comprises Moore, Richmond, Hoke, Scotland, Cumberland and Robeson in North Carolina and Marlboro and Dillon in South Carolina. The two groups occupy different physical settings. The green area in panel D of Figure 6B is the carbonate-rock principal-aquifer category; its local Carolina polygons are the Castle Hayne aquifer. The retained 2003 footprint intersects each of the six coastal white counties and none of the eight inland focus counties. The mapped overlap is confined to the coastal group. Panel D of Figure 7B shows the full extents of regional hydrogeologic units, including the deeper Castle Hayne/Middle Floridan unit. Its extent and the uppermost principal-aquifer footprint answer different depth questions.
+
+The unweighted medians inland were 2.61% in the eight white counties and 2.83% among their ten coloured neighbours. Across 13 shared borders, the white county had the higher estimate in four pairs and the lower estimate in nine. The corresponding unweighted means were 2.99% and 2.88%. Richmond’s estimate of 5.76% (marginal 95% interval 1.73–16.16%) contributes to the higher mean in the white group. All fourteen coastal and inland focus counties had positive Gi* z-scores and two-sided unadjusted p values above .05 under the fixed-radius calculation.
+
+The fixed-radius neighbourhoods contained 29–39 counties in the coastal six, including the focal county, and 48–68 in the inland eight. The national median was 53. Coastal counts were 29 each in Brunswick and Carteret, 30 in New Hanover, 34 each in Onslow and Pender, and 39 in Craven. With 30 external neighbours, Craven moved to the weakest hot tier (q = .079), five coastal focus counties remained non-significant and six of their ten originally coloured neighbours also became non-significant. Inland, Dillon moved to the weakest hot tier (q = .058) and seven focus counties remained non-significant. The point estimates and their ordering are the same under either neighbourhood rule.
+
+Along the wider Atlantic and Gulf coasts, the coastline county had the lower estimate at 141 of 277 shared borders and the higher estimate at 136. It had the lower estimate in 88 of 175 Atlantic pairs and 53 of 102 Gulf pairs. Eleven of the 14 North Carolina borders in the selected comparison met the Census coastline-to-inland definition. The other three joined two coastline counties. After excluding the six focal counties, 130 of 266 pairs had the lower estimate on the coastline side. The nearly even split gives the nominated opening a wider reference. It supplies no chance probability for a shape selected on the outcome map.
+
+Compare the displaced Cretaceous-age bulge in Figure 7A with the two outcome patterns in Figure 7C. All retained coastal pairs have lower white-county estimates. The inland pairs show mixed ordering.
+
+Figure 7A The Carolina elbow beside Cretaceous-age outcrops
+The Cretaceous-age bulge partly resembles the Carolina elbow, while its arms and coastal return extend across several county cluster classes.
+
+The turquoise feature is the Cretaceous maximum-age class. Its bulge enters the general Carolina elbow setting, but its arms and coastal return depart from the county pattern; it does not isolate the white counties. It is distinct from the younger Castle Hayne aquifer and does not measure calcium-rich water or sediment thickness. See Results, “The Carolina elbow and two distinct openings”, for the separate coastal and inland county contrasts, groundwater evidence and remaining exposure limits. Figures 7B and 7E show drainage; Figure 7D shows available aquifer-top depth and confining cover. The age-map resemblance alone cannot explain the local break in red clustering.
+
+Figure 7C The Carolina white opening contains two different prevalence patterns
+Coastal white counties have lower estimates than their adjoining neighbours with significant clustering in every retained pair, while inland white counties show a mixed ordering.
+
+Five of the six coastal white counties share an edge with a coloured neighbour. In all 14 such pairs, the coastal white county has the lower point estimate. The pairs share counties. Among the eight inland white counties, the ordering varies. Richmond is white with a 5.76% estimate. Panel A shows the neighbourhood statistic and panel B the county estimate. The supplied marginal intervals are wide, and paired differences were not tested.
+
+No common elevated barrier encloses these counties. Their water-inclusive county-footprint median elevations range from 1–12 m on the coast and 33–128 m inland, with overlapping heights in coloured neighbours. Those summaries are not land-only or residential elevations and cannot locate a small interfluve. Sandhills infiltration and sustained baseflow are plausible local processes, but occur beyond the white group as well. The separate full regional Castle Hayne/Middle Floridan extent spans white and coloured coastal counties, including Beaufort, Jones and Pamlico, while only partly covering Pender and Brunswick. The uppermost 2003 Castle Hayne footprint also intersects coloured Beaufort and Jones, but does not include Pamlico in the retained geometry (Weaver & Pope, 2001; USGS, 2003; Campbell & Coes, 2010).
+
+Near the North Carolina–South Carolina coast, the sedimentary section thins over the Cape Fear Arch (Barnhardt, 2009). Interpreted uplift and lineaments near Faison also lie close to the Cape Fear–Neuse drainage divide (Marple & Hurd, 2021). Total sediment thickness measures the distance from the surface to the mapped base of the sedimentary section. A well can reach freshwater limestone within that section at a shallower depth. The drilling depth depends on where a water-bearing limestone bed is present and how deeply it is buried at that site.
+
+The New and White Oak river systems allow a local comparison of drainage separation on the coast. The Neuse, Cape Fear and Pee Dee systems cross several county colours, and the Great and Little Pee Dee join. In the Neuse and Cape Fear systems, water from coloured upstream areas drains towards white coastal counties. Cape Fear Public Utility Authority reported that approximately four-fifths of its distributed water came from the Cape Fear River in 2018. The authority also operated a groundwater system (Cape Fear Public Utility Authority, 2018). In Craven County, the City of New Bern brought a Castle Hayne wellfield online in July 2010 (North Carolina Department of Environmental Quality, 2019). These records identify sources for particular utilities and dates. They do not give the mixture supplied to each household during the developmental periods of interest.
+
+Locate the coastal (CO) and inland (IN) county groups in Figure 7B and compare the overlapping aquifer extents in panel D. Then follow the named rivers across the shaded drainage subregions in Figure 7E. Look for routes that cross a county-colour boundary and for divides between adjacent routes.
+
+Figure 7B Carolina rivers and coastal openings
+The Neuse and Cape Fear rivers carry drainage from upstream counties with significant clustering into the coastal white counties.
+
+The coastal and inland white openings retain the surrounding red counties. River courses lie over the same HUC4 drainage colours keyed on the companion plate, with longer open shaft-and-head arrows supported by native FLOWDIR. Neuse and Cape Fear routes connect coloured upstream counties with white coastal counties. The artificial NC/SC display mask has been removed from the retained elevation raster; any remaining genuine no-data are distinguished from zero elevation. D shows four overlapping subsurface unit extents at different depths, not actual well supply or water chemistry. CO1–CO6: Brunswick, Carteret, Craven, New Hanover, Onslow, Pender. IN1–IN8: Cumberland, Hoke, Moore, Richmond, Robeson, Scotland, Dillon SC, Marlboro SC. AR2: CO and IN codes have the complete county key. The green PP1773 full-unit extent reaches CO1–CO6 but not IN1–IN8; this differs from the uppermost footprint in Figure 6B. See Results, The Carolina elbow and two distinct openings, and Figure 7D for depth and cover.
+
+Figure 7E Carolina river courses and drainage subregions
+The Great and Little Pee Dee rivers join downstream, showing how locally separate drainage areas can feed a shared river system.
+
+The separate drainage view identifies HUC4 memberships without placing thick watershed boundaries over the river-and-drainage panel. It retains opposing Appalachian/Atlantic directions and the counterexamples of rivers crossing coloured-to-white counties. Boundaries do not measure runoff amount or establish groundwater isolation.
+
+The sediment-layer comparison retained both correspondences and departures. Across the six coastal white counties, area-weighted median modelled depth to the Castle Hayne unit top ranged from 12.6 m in Craven to 67.7 m in Carteret, overlapping coloured neighbours. New Hanover and Jones had similar medians, while Carteret was deeper than Pamlico. Valid unit coverage varied from about 24% to 96% of the original coastal county footprints. The overlying L4 confining unit was locally thin in Brunswick and New Hanover but thicker in Onslow and Carteret; Pender’s L4 median represented only 2.2% of its footprint. A combined L2 + L4 + L6 measure had common coverage in only five of the 30 counties and could not provide a uniform coastal-six comparison. Among 113 valid framework-borehole basement-depth observations in 26 counties, unequal samples and the absence of a Carteret observation prevented a complete arch-crest versus northern-flank assessment. These findings constrain a uniform shallow-carbonate or thin-cover explanation; they do not establish which sources residents used (Figure 7D; Supporting Figure S11; supplementary county tables).
+
+Figure 7D outlines the six coastal and eight inland counties with non-significant clustering in panels A–C. Panel A labels Brunswick County, where wells draw from the Castle Hayne aquifer, and Pender County, where the model covers little of the overlying confining layer. Panel B shows depth to the top of the Castle Hayne/Middle Floridan aquifer. In B and C, grey land indicates that the model supplies no estimate for that layer. Pale blue denotes water. Panel D shows all 90 archived seismic stations in the map window. Rings mark the 13 stations in the original 30-county comparison.
+
+Figure 7D Sediment and subsurface layers in the Carolinas
+Median aquifer-top depth varies across the six coastal focus counties. The model gives confining-layer thickness for only 2.2% of Pender County.
+
+Panel A labels Pender and Brunswick counties in coastal North Carolina. Cold and hot shades denote low and high neighbourhood clustering at the adjusted q thresholds shown. White denotes nonsignificant clustering. Dark outlines in A–C identify the 14 focus counties. B gives depth to the Castle Hayne/Middle Floridan aquifer top (L5) in metres. C gives thickness of the overlying confining unit (L4) in metres. Grey land has no valid model estimate for that layer. Pale blue denotes water. D shows all 90 tomography-based station estimates of total sediment thickness in the frame, in kilometres. Rings identify the 13 stations in the 30-county comparison. Sources include USGS Professional Paper 1773 model grids and the Marignier (2024) station archive, version 2, CC BY 4.0.
+
+In southeastern Brunswick County, the Castle Hayne limestone has discontinuous clay cover and pinches out farther west. Harden et al. (2003) reported a median dissolved calcium concentration of about 90 mg/L in local Castle Hayne groundwater samples. In 2012, samples from 97 wells across New Hanover, eastern Brunswick and southern Pender showed calcium-bicarbonate water in both the Castle Hayne and Peedee aquifers, with local saline mixing (McSwain et al., 2014). These three coastal white counties were sampled without adjoining coloured comparators. Geology and delivered water can differ even at a named supply. Brunswick County’s 2022 water quality report describes wells drawing from the Castle Hayne and lime softening to remove some calcium before distribution at its 211 plant (Brunswick County Public Utilities, 2023). That later record does not establish what families drank during the study’s developmental window.
+
+The Adirondack indentation south of Montréal
+
+South of Montréal, the Adirondack mapped mass projects into the broader northeastern geological pattern, while the county map has a conspicuous non-significant indentation within the surrounding hot-cluster field. The SGMC age view makes the orange Proterozoic mass and its rounded southern and eastern corner explicit. The same broad corner can be recognised on the county map, but the pale county region extends farther west and some hot-tier counties overlap the mapped mass. The original small geological screenshot remains unregistered; this SGMC view is a named modern counterpart. The correspondence does not establish that the mapped mass produces the indentation (Figure 8A; Supplementary Atlas, pp. 36, 38).
+
+The named modern comparison separates the crystalline Adirondack core, surrounding sedimentary terrain and surficial deposits. Hamilton is white while Oneida and Herkimer are hot; western Vermont is mixed. Local outward drainage and the southern/eastern corner remain useful physical observations, alongside verified white-to-hot Hudson and West Canada Creek routes. The original peach-coloured source is still unresolved. The two Tupper Lake samples in a small analytical-method study reported calcium of 50 and 73 mg/L and magnesium of 0.21 and 0.51 mg/L. The retained calculation, 2.497 times calcium plus 4.118 times magnesium, gives approximately 126 and 184 mg/L hardness as CaCO3, calculated from reported concentrations rather than newly measured. The study included five tap and three well sites; it was not a population exposure survey. Tupper Lake is in Franklin County, not a proxy for Hamilton or Warren (Varden & Bou-Abdallah, 2017). Mohawk groundwater observations also included typically very hard water (Nystrom & Scott, 2013). Neither low magnesium alone nor a core/collar cartoon supports a uniformly ultra-soft core, hard protective ring or clean basin.
+
+Follow the opposing local river directions to their shared downstream routes in Figure 8B. Then compare the rounded geological corner with the county indentation in Figure 8A.
+
+Figure 8B Adirondack rivers drain in several directions
+Rivers drain outward from the Adirondacks, while the Hudson River and West Canada Creek connect white counties with counties showing high clustering.
+
+The shaded river panel makes outward and opposing local directions visible beside stronger elevation bands. D replaces the tight single-aquifer view with a HUC6 basin map. The formerly separate Figure 8C message is integrated here: different mountain catchments can share receiving waters, and the Hudson and West Canada Creek include retained white-to-hot crossings. Canadian ASD values and most Québec river reaches remain outside source coverage. Montréal lies just north of the map. The aquifer countercomparison is retained in supporting material.
+
+Figure 8A Adirondack ages beside the county indentation
+The Adirondack geological mass shares the county indentation’s rounded corner, while the white opening extends farther west and the margins differ.
+
+Orange identifies Proterozoic mapped units; surrounding blues represent several Palaeozoic ages. The geological mass and county indentation share a broad rounded corner, but the county opening extends farther west and their margins differ. Dashed ink in A is a retained historical nominated shape, not a measured county or geological boundary. These age classes do not establish a uniform soft-water core or hard-water ring. The measured Tupper Lake and Mohawk observations have different sites and sampling purposes; see Results, “The Adirondack indentation south of Montréal.” Figure 8B separately shows river directions. The original small peach-map source remains unresolved; B is its named modern SGMC counterpart.
+
+The orange Adirondack core is a Proterozoic mapped-age group and the surrounding blues represent multiple Palaeozoic ages. The map does not measure water chemistry. The Tupper Lake and Mohawk observations have different sites and purposes, so they cannot be combined into a measured household contrast between an orange core and a blue ring.
+
+Illinois confining layers and connected water sources
+
+The additional Illinois nomination concerns the lighter Maquoketa seal-thickness bands and the darker eastern swath on the GCCC/BEG map (Supporting Figure S13). The source describes an overlying confining layer, not shallow versus deep sandstone, a surface lithology map or a water-quality classification. The lighter swath underlies much of the north-central hot field, and part of the thicker eastern band occupies the eastern indentation. However, lighter colours extend into non-significant northern and western counties; thicker colours also coincide with hot counties, and the southern geological pattern continues beyond the hot-field termination. It is a separate physical variable from the earlier Pennsylvanian bedrock comparison, and the earlier Mattoon overlap measurements cannot be transferred to it. This thickness comparison is an exploratory visual comparison; no beneficial or adverse effect is assigned to a thickness class.
+
+The earlier Mattoon comparison remains in the Supplementary Atlas and archived evidence. Its actual western perimeter crosses hot and non-significant counties, and white counties continue beyond the annotated enclosure. All 102 Illinois counties and all 21 official Mattoon records were retained. Hot-cluster Effingham has an estimate of 2.54%, compared with 2.61% in non-significant Richland; both mapped county polygons lie essentially entirely within Mattoon, as does hot-cluster Clay. Table 2 preserves the original intervals and location checks. These examples constrain interpretation of the earlier bedrock nomination without deciding the separate seal-thickness question. Neither county-area fractions nor cluster categories are population exposure assignments.
+
+Table 2 Illinois examples within the Mattoon bedrock footprint
+
+County | Cluster class | Estimate % | Supplied 95% interval % | Mapped area in Mattoon %
+Shelby | Hot | 2.57 | 0.66–8.82 | 98
+Cumberland | Non-significant | 2.41 | 0.89–6.27 | 91
+Effingham | Hot | 2.54 | 0.67–8.37 | 100
+Jasper | Non-significant | 2.33 | 0.61–8.24 | 96
+Clay | Hot | 2.65 | 0.70–9.25 | 100
+Richland | Non-significant | 2.61 | 0.68–8.69 | 100
+
+Mapped county-area fractions are rounded descriptive location checks, not population or exposure fractions. All six county estimates fall in the 2–<3% display bin. Original marginal intervals do not constitute a test of county differences. Source: Nishat and McLain (2025); Kolata (2005); preserved Illinois location check.
+
+Illinois illustrates why adjacent physical layers must be distinguished. Mattoon/Bond formation boundaries, Maquoketa confining thickness and St. Peter burial depth concern different properties. Their partial similarities do not assign well screens, hydraulic capture or delivered chemistry. HUC 05 and HUC 07 are surface-drainage regions, not two aquifers. A historical groundwater divide near Paxton supplies a specific example of a divide within the Mahomet aquifer, with pumping-related changes and reversal near Champaign cautioning against permanence. Its fit to county colours and relevance to households remain untested (Burch, 2008).
+
+In Illinois, the western red band lies beside the eastern indentation. Formation boundaries, Maquoketa Shale thickness and depth to the St. Peter Sandstone each show a different pattern. The watershed comparisons found connected surface-water systems spanning coloured and white counties. Some internal borders separate two shades of red. The comparison with shale thickness is visual and supplies no estimate of overlap, distance to the county boundary or household exposure.
+
+Figure 9B places the Illinois county pattern beside river courses and drainage areas. Check where different colour classes occupy the same connected system.
+
+Figure 9B Illinois rivers and drainage areas
+Shading separates surface drainage areas. The Illinois and Wabash follow different local routes and ultimately drain to the Mississippi.
+
+The frozen county pattern is beside named rivers and shaded WBD surface drainage areas. Arrows follow the mapped channels downstream. The Rock and Wabash occupy different subregions from the Illinois. Several routes ultimately reach the Mississippi. The terrain and aquifer comparisons remain distinct.
+
+The original Illinois annotation badges identify 1, Champaign; 2, Henry, including Kewanee; 3, Cook; and 4, Effingham. Champaign’s estimate is 9.47% with a supplied 95% interval of 4.19–18.84%, yet it is white in the cluster map; Cook at 2.92% and Effingham at 2.54% are hot. These are descriptive contrasts, not tests of significant county differences. The Champaign locator lies in lighter colours near the medium-olive tongue rather than the darkest 101–190 m seal-thickness classes; the county spans source colours. It is not the deepest sandstone zone. A point badge is not a county-average thickness. The separate seal-thickness comparison remains in the supporting record (Nishat & McLain, 2025).
+
+Supporting Figure S13 retains the separate Maquoketa comparison. The thickness of one confining shale and the total fill of a sedimentary basin are different variables. Permeability, continuity, fractures, hydraulic gradients, pumping and the water source used determine their effects; neither supports a rule that “thicker sediment” is uniformly beneficial or adverse. The lighter and thicker seal classes each intersect more than one county cluster class.
+
+The Illinois river comparison identifies several different waterways behind the proposed western arc (Figure 9C). Under the normal managed drainage arrangement, Chicago waterways discharge through the Chicago Sanitary and Ship Canal to the Des Plaines River at Lockport. Below the Joliet area, the Des Plaines meets the Kankakee to form the Illinois River, which turns west and then south and southwest toward the Mississippi near Grafton (MWRD, n.d.; National Weather Service Chicago, n.d.; Illinois State Water Survey, n.d.). The Rock River instead approaches from Wisconsin, passes Rockford and Dixon and enters the Mississippi near Rock Island, farther north (Hilsabeck, 2023). The author's exact intended arc is not assumed to be one particular river. In the unchanged county map, the Illinois corridor passes through or beside the coloured Will–La Salle–Peoria sector and follows portions of the coloured sector's western margin farther south. White Bureau, Fulton and Calhoun also adjoin parts of this connected system. This preserves a specific river-corridor hypothesis and its visible limits; it does not establish a boundary-fit score, contamination pattern or household drinking-water exposure.
+
+The purple region in Figure 9C is the Lower Illinois surface drainage subregion (0713). On the marked reach, the Illinois River flows west-southwest. The river has nearby bends that briefly carry water northwest. The Wabash along eastern Illinois drains to the Ohio, while the Illinois meets the Mississippi directly. Their upstream drainage regions differ, and the rivers ultimately feed the same Mississippi system. The Kankakee joins the Des Plaines to form the Illinois. These named routes clarify the comparison. The exact river in the original unmarked observation remains uncertain.
+
+Figure 9C Chicago routes and the drainage divide
+Purple marks Lower Illinois drainage (0713). The marked Illinois River reach flows west-southwest. The Wabash drains to the Ohio.
+
+Purple 0713 marks the Lower Illinois surface drainage subregion. On the marked reach, water flows west-southwest along the Illinois River. Nearby meanders can briefly take another heading. Chicago’s managed route reaches the Des Plaines and Illinois. The Kankakee joins the Des Plaines. The Wabash farther east joins the Ohio. Surface-drainage membership and aquifer extent answer different questions.
+
+Western relief transitions and local basins
+
+The Colorado dragon is distinct from the Nevada–Arizona swath. San Luis Valley deposits and the northern Rio Grande aquifer lobe overlap the Alamosa hot region and share a north–south component. Their narrower footprint does not reproduce the large eastern county arms towards Huerfano, Pueblo and Crowley. The original yellow geological patch and proposed Lake Alamosa shoreline remain unresolved. These separate basin and aquifer comparisons do not identify that historical patch or recover a lake shoreline. The dashed line in Figure 10C shows the approximate axis of the San Luis Basin in Colorado. It passes through the Alamosa part of the hot cluster and lies west of its eastern arms. This trace ends at the state line, where the source map ends. Follow the same line on the county, aquifer and station panels (Barkmann et al., 2020). In the national drainage view, this nomination lies in the vicinity of Rio Grande (HUC2 13), Upper Colorado (14) and Arkansas–White–Red (11) drainage. The broad map motivates inspection of their nearby divides; it does not establish an exact three-way junction at the county feature or a continuous match to its boundary (Figure 1A).
+
+Figure 10C The Colorado dragon and the San Luis Basin
+The San Luis Basin axis crosses the Alamosa portion of the dragon. The eastern arms extend beyond the basin setting. The maximum published depths describe specific parts of the basin.
+
+A maps the unchanged county classes and their 49 actual shade contacts. B shows principal aquifer footprints, including the narrower Rio Grande aquifer system near Alamosa. C shows the archived numeric elevation field. D shows all 65 seismic stations within exactly the same fixed frame, with tomography-based sediment thickness in kilometres. The dashed Neogene San Luis Basin axis in A, B and D is digitised from Colorado Geological Survey Groundwater Atlas figure 12a-02-01 (structural features after Hemborg, 1996). The trace stops at the source map’s Colorado boundary. Near Alamosa the axis intersects the western part of the dragon, with arms continuing east towards Huerfano, Pueblo and Crowley. Gaca and Karig (1965) inferred up to 9.1 km of sedimentary and igneous fill along the eastern valley margin. Davis (1979) estimated up to 2.9 km of Cenozoic sediment southwest of Crestone. These estimates came from different locations and models and concern different materials. Their magnitudes cannot be assigned to the entire mapped county pattern.
+
+In Arizona and southern Nevada, Proterozoic exposures share the broad northwest-to-southeast Yavapai–Gila middle corridor. The Clark–Mohave head spans mixed ages, exposures are interrupted, and geology continues beyond the Graham hot tip. The physiographic transition shares a diagonal trend but does not enclose the whole form. The separately nominated aquifer envelope has an inward bend farther east and a tail reaching into New Mexico (Supplementary Atlas, pp. 50, 51, 52).
+
+In Figure 10A, the grey diagonal is the principal-aquifer compilation’s “Other rocks” category. It is not one formation or a sediment-depth class, and may contain local or buried aquifers. Its orientation through central Arizona is compared with the red swath separately from the mountain-foot relation visible in the terrain panel. Both local parallels and rectangular county departures remain visible.
+
+The Colorado dragon comparison in Colorado and New Mexico preserves mountain/divide corridors around Chaffee and eastern San Luis and southern Colfax–Taos/Mora–Taos, together with a Conejos–Costilla river relation. Other full county contacts cross valleys, take straight administrative courses or turn away from the nominated feature. A separate earlier review of the Colorado Front Range omitted several map comparisons because the source features could not be identified. These omissions do not count as physical mismatches.
+
+In Nevada–Arizona, mountain-foot and relief-transition position is a more specific hypothesis than absolute elevation. Local Coconino–Gila resemblance and some Coconino–Yavapai proximity coexist with rectangular departures, canyon/channel contacts and overlapping elevation ranges. Successive moisture barriers have physical support around Las Vegas: the National Weather Service identifies the Sierra Nevada and Spring Mountains as barriers to Pacific moisture. Moreo and colleagues describe a model-supported cool-season Spring Mountains–Sheep Range rain shadow, while reporting non-significant within-range west/east contrasts. Summer monsoon moisture and mountain-triggered convection differ from winter pathways. The hypothesis is therefore seasonal and local, not a verified count of two barriers along the whole coloured swath (National Weather Service Las Vegas, n.d.; Moreo et al., 2014; National Weather Service Flagstaff, n.d.).
+
+Figure 10A places county classes beside the principal aquifers. Compare the central Arizona red swath with the grey Other rocks band and the mountain-foot transition below. Figure 10D enlarges the Clark–Mohave part of the swath. The Lower Colorado–Lake Mead divide crosses dark-red and white counties, and the Virgin joins the Colorado system in Lake Mead.
+
+Figure 10A Southern Nevada and Arizona mountain-foot context
+Relief and the aquifer map show partial parallels with the red swath.
+
+Compare the dark-red counties in A with the grey Other rocks band in D and the mountain-foot transition in C. They follow parts of the same diagonal. Panel B shows where the Virgin and Colorado rivers enter the Lake Mead drainage.
+
+Figure 10D Lake Mead drainage across the Nevada–Arizona red swath
+Lake Mead drainage includes both dark-red and white counties.
+
+The Lower Colorado–Lake Mead subregion (1501) extends across dark-red Clark and Mohave counties and white Lincoln and Washington counties. The Virgin feeds the Lake Mead reach of the Colorado. A shared receiver and a drainage divide describe different relationships to the red zone.
+
+Gravity measurements provide local evidence for thick deposits in the San Luis Basin. Gaca and Karig (1965) inferred up to about 9.1 km of combined sedimentary and igneous fill in a fault-bounded trough along the eastern edge of the valley, a result later discussed by Wilkins (1986). Davis (1979) modelled Cenozoic sediments separately and estimated a typical thickness of about 1 km, reaching about 2.9 km southwest of Crestone. These estimates depend on the materials included and the assumed densities. Figure 10C shows where the structural basin and the regional aquifer lie relative to the Alamosa part of the dragon. Sparse seismic stations sample individual sites, and none of these comparisons assigns one thickness to the large eastern arms. Las Vegas is a separate sediment-filled basin (Robson & Banta, 1995; Plume, 1989).
+
+Terrain-informed PRISM fields are useful climatic context but are not an independent confirmation of elevation. The saved seasonal maps do not provide a fitted county-class climate contrast, measured recharge pathway or household exposure. In California, selected mountain-flank, valley and headwater-division relations likewise coexist with shared aquifer categories, same-shade Sierra contacts and lowland crosscuts. Four contacts shared with the proposed short-hook context do not recover that original hook.
+
+The California positives include portions of the western Shasta-Trinity and Tehama-Trinity flanks, the Merced-Santa Clara and Santa Clara-Stanislaus valley-side contacts, and the Inyo-Tulare and Madera-Mono mountain transitions. The Fresno-Madera channel relation is a different type of contact. Selected reverse-osmosis sites occur in hot as well as cold or white contexts, without a complete inventory or measured treatment-use tendency. Van Meter et al. (2010) analysed birth addresses from 2,453,717 California births in 1996–2000, including 9,900 children recorded as having autism by the state Department of Developmental Services through February 2006. Its clusters describe a different cohort and period from the 2016–2018 county survey estimates used here.
+
+Figure 10B places the county swath beside the statewide river map. Follow the Sacramento (1802) and San Joaquin (1804) drainages to their shared Delta. Figure 10E outlines those two divides directly over county classes. Dark-blue Colusa and San Joaquin counties lie in the respective subregions, while the Sacramento drainage also extends into white Modoc County.
+
+Figure 10B California rivers, valley and mountain flanks
+The two Central Valley drainages converge downstream and extend across different county classes.
+
+Follow the Sacramento (1802) and San Joaquin (1804) drainages in B. Their rivers meet in the Delta. Other blue and red counties extend beyond these areas. East of the Sierra Nevada, the Owens and Truckee follow separate routes.
+
+Figure 10E Sacramento and San Joaquin drainage across county clusters
+The valley basins overlap the cold swath, but the outlines separate locally.
+
+Panel A outlines the Sacramento (1802) and San Joaquin (1804) subregions directly on the county map. Dark-blue Colusa and San Joaquin counties fall within these respective drainages. The Sacramento subregion also extends into white Modoc County. Panel B distinguishes them from neighbouring Tulare–Buena Vista Lakes (1803) and the San Francisco Bay subregion (1805).
+
+In central Arizona, white Maricopa County indents the larger coloured swath in Figure 10A. The coloured swath continues around the indentation. Other western comparisons remain open because the original yellow Colorado map unit, proposed Lake Alamosa shoreline, individual young-groundwater sampling sites and short southern California hook could not be located precisely (Table 1 and Supplementary Atlas).
+
+Minnesota and the Driftless transition
+
+The inland Minnesota nomination isolates an eastern margin of the cold field west of Lake Superior. The two original marks share an upper kink, a long southward sweep and a lower southeastward turn. In the aligned frame, the geological mark lies farther west through western Minnesota and ends near Brown County; the ASD illustrative mark continues towards La Crosse, Wisconsin. The modern pre-Quaternary map distinguishes Cretaceous sedimentary units from older and more heterogeneous units to the east. It provides physical context but does not turn the historical pen stroke into one verified contact. The northern sweep and divergent lower continuation remain visible. An exact or sustained near-coincident geological-to-county boundary is not established (Figure 11B; Supplementary Atlas, pp. 20, 21, 22).
+
+Figure 11B The inland Minnesota curve west of Lake Superior
+The geological and county curves share a kink, descent and southeastward turn, with the geological mark farther west and ending earlier.
+
+Both original marks have an upper kink, descending limb and southeastward turn. The geological mark lies west of the ASD mark, ending in Minnesota while the ASD mark continues into Wisconsin. Current CNGM pre-Quaternary units provide separate context, including Cretaceous sedimentary rocks and older units to the east. They do not identify a unique contact in the historical raster. The comparison preserves the broad shape resemblance and geographic departures; an exact shared cold-to-non-significant boundary has not been established. USGS CNGM prequaternary v2; national units and contributing-source citations retained. Unfilled Canadian areas have no county ASD data in this source and are not the white nonsignificant class. Dashed curves retain the original, approximately registered hand marks. They are historical comparison guides, not measured geological or county boundaries.
+
+The Minnesota/Driftless comparison preserves local Red–Rainy and relief relationships alongside offsets and connected rivers. Its 70 complete contacts include 38 shade changes and 32 same-shade borders. All eleven shade changes in the nested lower-turn subset lie within the broad Cambrian–Ordovician aquifer category. The historic whole Minnesota curve and the exact southwestern Wisconsin diagonal are not recovered simply by completing this new bounded case. The displayed rivers do not all drain in one direction away from Fargo. The Red River flows north, the Rainy system leads towards the Lake of the Woods–Winnipeg drainage, the upper Mississippi belongs to the south-draining Mississippi system even where its headwater course near Bemidji turns northeast, and the St. Louis River reaches Lake Superior. These distinct receivers motivate local comparisons across divides, but do not establish hydraulic isolation of the county-colour fields or identify the water supplied to households (Figures 11A, 11C).
+
+In panel B of Figure 11A, the tan area near the centre is surface drainage to the Mississippi Headwaters (0701). The author recognises parts of its curved edge in the indentation on the eastern side of the blue swath. Figure 11C overlays the divide on the actual counties and identifies the neighbouring drainage areas. Blue Crow Wing and white Aitkin both lie partly within 0701, illustrating where the two outlines differ. The dated ice extent in panel D of Figure 11A is a separate historical comparison.
+
+Figure 11A Minnesota drainage and former glaciation
+The tan shape marks Mississippi Headwaters surface drainage.
+
+The author sees the bends of the central tan Mississippi Headwaters drainage area (0701) echoed in the blue–white indentation. Follow its edge in B, then compare the outline on the county map in Figure 11C. D records one stage of Laurentide ice cover.
+
+Figure 11C Mississippi Headwaters and the indentation in the blue swath
+The headwaters outline bends near the indentation and also crosses county colour changes.
+
+The central tan area in Figure 11A, B is the Mississippi Headwaters surface-drainage subregion (0701). Panel A places its outline over the blue–white county indentation. The two share parts of their curvature. Blue Crow Wing and white Aitkin both lie at least partly inside 0701. Panel B labels the surrounding drainage areas and locates their named rivers.
+
+The western Minnesota sediment cover, buried glacial systems and bedrock aquifers are different representations. St. Louis County includes both coastal and inland supply situations; Duluth’s supply cannot be assigned to the whole county. Among new Minnesota wells sampled in 2008–2017, central and west-central counties had the highest proportions with detectable arsenic (Minnesota Department of Health, 2026). A separate assessment found groundwater manganese concentrations above 1,000 μg/L in parts of southwestern Minnesota (Lundy & Soule, 2012). These well measurements illustrate the variation in source water within the broader regional map.
+
+The northern dog head and the adjacent white indentation
+
+The dog-head observation is specific to the aquifer infographic and one nominated geological map, rather than a claim that the shape recurs across all maps. In the aquifer comparison, the upper edge follows a gently curved run into a steeper descending side, with a short inward change below the turn. The same sequence is recognisable in the county-map nomination. The textures differ: the glacial aquifer boundary is finely scalloped, whereas county categories form administrative steps. Figure 12B shows the textures of the two mapped edges. The thicker hand-drawn marks in Supporting Figure S14 smooth both textures and have different crest positions. The aquifer forehead begins in the Montana and western North Dakota sector; the county-map forehead is farther east towards the eastern Dakotas and western Minnesota. The separately located crests of the original upper-arc marks are approximately 500 km apart, with the ASD-map mark to the east. This is a diagnostic of registered hand-drawn marks, not a distance between an extracted glacial contact and the frozen numerical county boundary (Figure 12B; Supporting Figure S14).
+
+The diagonally hatched unit is the glacial aquifer system. The dark green High Plains aquifer and bright stream-valley strips below it are different mapped systems; the strips are not flow arrows. The full lower dog-head return crosses their surroundings and cannot be read as one glacial boundary. The historical geological map selected by the author for this comparison also shows an analogous shoulder, descending side and lower return, but its historical contact identity remains unresolved. Its original strokes lie west of the county-map shoulder and Iowa–Missouri lower turn. The separate whole-blue-belt nomination is retained as a different comparison (Figures 12C, 12E).
+
+The separate northern age-belt nomination places the broad Cretaceous-age belt beside the cold-cluster swath through the Dakotas, Minnesota and Iowa. Both outlined forms have a narrowing upper or eastern margin and a broader lower lobe, but the source geological enclosure lies farther west. It descends through South Dakota and Nebraska towards Kansas, whereas the county cold belt extends through Minnesota and Iowa towards northwestern Missouri. Both the cold field and the marked geological area cross non-Cretaceous terrain. This is a specific visual lead, without assigning the whole cold belt to one age class or a beneficial effect (Figure 12E).
+
+Figure 12B shows a similar bend sequence with the glacial-aquifer forehead farther west. Figure 12E compares a separate Cretaceous-age belt whose extension also lies farther west. Neither supplies one common boundary.
+
+Figure 12B The dog-head opening beside the glacial aquifer system
+The glacial-aquifer outline and county opening share a broad bend sequence, with the aquifer forehead farther west and different lower continuations.
+
+Compare the upper bend, southward side and lower return of the white county opening with the hatched glacial aquifer region. The broad forms resemble one another while their positions and lower continuations differ. The aquifer forehead lies farther west; the original marked crests are about 500 km apart, a mark-location diagnostic rather than a measured physical-boundary distance. The dark-green High Plains aquifer and bright stream-valley strips are separate systems, and the strips are not flow arrows. See Results, “The northern dog head and the adjacent white indentation”, and Supporting Figure S14 for the original marks. No common shift or water-transport route is inferred from resemblance.
+
+Figure 12E The northern cold belt and its Cretaceous-age context
+The Cretaceous belt and northern cold-cluster field share a sequence of turns, with the geological extension lying farther west.
+
+The Cretaceous-age candidate provides a source-specific comparison with the northern cold belt. Its broad lower form lies farther west, while the county belt continues through Minnesota and Iowa towards northwestern Missouri. Compare the similar turning sequence and the displaced extensions rather than assuming one coincident outline. See Results, “The northern dog head and the adjacent white indentation”, for the author’s southeastward-offset observation and its source-specific limits. The lower-left Colorado dragon is a separate target with its own San Luis Basin discussion. Cretaceous age is not a sediment-thickness or water-quality measurement.
+
+The northern dog-head comparison retains a recognisable shoulder–side–nose–return sequence on particular geological and glacial depictions, together with substantial displacement and different lower continuations. The regional inventory contains 702 selected counties, 791 context counties and 2,069 native contacts, including 536 shade changes. Its white indentation remains open westward. Neither that inventory nor its nested 316-blue-county and inherited northern-262 contexts uniquely resolves the original closed perimeter or the exact duck-leg membership.
+
+Figure 12A separates two observations. In North Dakota the rounded change in relief within the forehead box (F) in panel C resembles the upper forehead in panel A. No single elevation contour has been identified as its edge. In panel D, the solid box locates the rounded eastern Nebraska projection of the High Plains aquifer, which includes the Ogallala Formation. The corresponding white county opening extends farther east into Iowa and its lower return turns southeast towards Missouri. The aquifer projection resembles part of the snout. Its footprint does not identify the water source serving those counties.
+
+Figure 12C compares different materials. The author reads the orange Palaeocene sedimentary-rock belt as the top of the head and the lime-green Late Cretaceous belt as the front of the face. The bright-yellow QTs unit represents undifferentiated Quaternary and Tertiary clastic sediment. The ochre Qe unit represents wind-deposited Quaternary sediment (Colgan et al., 2025). In the enlarged panels the author sees the yellow bend as closely resembling a blue–white county turn farther southwest towards southern Nebraska and Kansas. The broader Iowa–Missouri return lies east and southeast of the Nebraska forms. The local snout pairing and the broader return are different landmarks. Their apparent offsets are visual readings, without a fitted translation or measured matching points.
+
+In Figure 12A, use the forehead box (F) in panel C to compare the North Dakota forehead with relief, then use the solid box in panel D to compare the Nebraska snout with the High Plains aquifer. In Figure 12C, follow the orange, lime and bright-yellow units in sequence before comparing the enlarged county and geology panels.
+
+Figure 12A Northern Great Plains and Upper Midwest
+The North Dakota forehead and the eastern Nebraska snout resemble different physical features. Neither feature traces the whole county outline.
+
+The F box compares the upper county bend with rounded relief in North Dakota. The solid box compares the white county indentation with the rounded yellow High Plains aquifer projection in eastern Nebraska. Panel B shades major two-digit drainage regions and places short arrowheads at mapped river reaches. The geology, relief and aquifer comparisons have distinct positions.
+
+Figure 12C The dog-head outline and the Nebraska surface-geology bends
+The author places the local county snout southwest of the yellow geological bend. The broader county return through Iowa and Missouri is a separate comparison.
+
+The regional pair identifies the orange Paleocene sedimentary rocks (paTs), lime-green Late Cretaceous sedimentary rocks (Ksl) and bright-yellow undifferentiated Quaternary–Tertiary clastic sediment (QTs). The enlarged pair renders actual counties and USGS geological polygons in exactly the same window. Ochre denotes eolian sediment (Qe). The author reads a local blue–white turn southwest of the yellow bend near the Nebraska–Kansas margin. A separate county return extends farther east and southeast through Iowa and Missouri. Precise matched points and a single translation remain unmeasured.
+
+Local aquifer observations remain visible. White Thomas and Madison counties in Nebraska lie within mapped High Plains extent, but that category also occurs in 39 blue and one pale-red county in the full context. Upper carbonate occurs in 21 blue counties and no white/warm counties in that frame, a local association rather than a whole-belt enclosure. Most shade-changing contacts encounter only one principal-aquifer category. Broad west–east relief and distinct local receivers coexist with elevation reversals and Missouri–Oahe or James membership on both sides of colours. The neighbouring duck-leg feature may concern High Plains, another aquifer or a glacial deposit; its original footprint and relevance remain unresolved.
+
+The Minnesota–Iowa blue belt is not one isolated watershed. Western and eastern portions connect to Missouri- and upper-Mississippi-draining systems, while the far northern context also includes north-flowing Red–Rainy drainage. Nearby white and coloured areas can share those larger receivers. Local tributary divides remain relevant, but neither the broad blue triangle nor its informal name specifies a closed hydrologic unit. Figures 11A and 12A and their watershed companions show the geographical membership without assigning a new triangle roster.
+
+In Figure 12I the dark lines follow the shared county edges between cold and non-significant classes. Trace them across the shaded major drainage regions. Parts bend within the Missouri region, while the northern and eastern county edges cross into the Souris–Red–Rainy and Upper Mississippi regions. The Missouri and upper Mississippi meet downstream. The northern drainage towards Hudson Bay has a different outlet.
+
+Figure 12I Major drainage regions across the dog-head outline
+The county edge crosses major drainage regions. Separate local tributaries of the Missouri and upper Mississippi ultimately join the Mississippi system.
+
+One large view places actual cold-to-nonsignificant county edges on ten shaded major surface-drainage regions. The map uses the first two digits of the retained HUC4 boundaries to remove internal subregion lines. The rivers and local downstream arrowheads retain source positions. Northern drainage enters the Souris–Red–Rainy system, whereas the Missouri and upper Mississippi join downstream. No single major divide surrounds the indentation.
+
+The author remains uncertain whether the aquifer beside the informal duck leg is Ogallala, an adjacent aquifer or a mapped glacial deposit, and whether the apparent proximity is relevant. Principal-aquifer extent, glacial deposits, glacial aquifers and buried supplies must remain separate. The earlier original-source resemblance is preserved as a visual lead, without turning the newer broad regional inventory into a uniquely recovered whole perimeter.
+
+The retained Missouri River context intersects part of the original ASD forehead mark and passes through the central South Dakota white indentation. It does not trace the whole forehead. Geological history, river-aquifer exchange, relief and water transfers are possible pathways to investigate separately; the river is not an established exposure boundary.
+
+The additional river nomination compares an upper Missouri bow with the forehead and a second, downstream turn with the snout (Figures 12F, 12G). The dominant trunk in the supplied river image is the Missouri. Its broad route bends through North Dakota and South Dakota, continues beside Nebraska and Iowa, then turns east across Missouri near Kansas City (Spooner, 2001). The first and second hump labels remain provisional interpretations of the unmarked source image. The unchanged county frame places much of the eastern forehead beyond the Missouri corridor; the lower county return extends through the Iowa–Missouri and Kansas vicinity. Local correspondence therefore coexists with substantial departures, rather than a river tracing the complete outline. Where a county-colour edge follows a river-defined administrative boundary, part of its alignment is inherited from the reporting geography, not an independent exposure finding.
+
+In Figure 12G the author sees the county dog-head swath mostly east and slightly north of the corresponding river and relief bends. Near southern Omaha, one mapped Missouri River bend carries water east and slightly north. Across the much longer reach from Omaha to Kansas City, the Missouri flows south-southeast before turning east below Kansas City (U.S. Army Corps of Engineers, 2018). The short bend agrees with the apparent shift, while the longer course differs. The maps do not show a continuous route carrying water east and slightly north to the county swath. Compare the forehead and snout separately, using the arrows to follow the channel.
+
+Figure 12F Rivers, relief and the dog-head shape
+The Missouri and North Platte rivers offer local bend comparisons, with the North Platte arc north of much of the Kansas Shield margin.
+
+Same-frame comparison of frozen county ASD cluster classes with the Missouri River and selected mapped downstream directions. Author-selected crops of public-domain USGS CONUS hydrography and elevation graphics are preserved below as unregistered nomination sources. The North Platte arc is a candidate for the newly described neck-like bend, but its Wyoming–Nebraska position is north of much of the Kansas blue-shield margin; similar form does not establish boundary coincidence. Upper and lower route turns are shown by geographic name; exact correspondence to the author’s unmarked first and second humps remains provisional. White means nonsignificant Gi* clustering. Saturated blue river widths use exact-COMID NHDPlus v2 QE_MA mean annual discharge classes, not measured channel width; lighter context streams use a constant display width. Fixed-size open-V arrows show local downstream direction from native NHD FLOWDIR.
+
+Figure 12G Dog-head route and relief details
+The author sees the dog-head bends east and slightly north of the river and relief bends. The Missouri turns east locally and flows south along Iowa.
+
+The northern North Dakota–South Dakota forehead and southern Iowa–Missouri–Kansas snout contexts each have a matched pair: unchanged county classes with the Missouri route, and calibrated 500 m elevation with the route. Broad changes of direction coexist with offsets and crosscuts. The southern comparison is distinct from the small South Dakota Big Bend. These physical maps do not demonstrate historical contaminant delivery or ASD causation. Saturated blue river widths use exact-COMID NHDPlus v2 QE_MA mean annual discharge classes, not measured channel width; lighter context streams use a constant display width. Fixed-size open-V arrows show local downstream direction from native NHD FLOWDIR.
+
+A displaced aquifer outline does not by itself exclude transport from an upstream area. Water and mobile constituents can travel hundreds of kilometres through connected tributaries and the Missouri mainstem, whose overall course is eastward and southward and is regulated by six major reservoirs (U.S. Army Corps of Engineers, n.d.). In the uppermost Williston-basin aquifers, groundwater movement broadly from west and southwest towards eastern stream discharge, with local shallow flow from higher to lower terrain, supplies a plausible connection to examine (Long et al., 2014). Deeper regional artesian systems can instead carry water towards northeastern discharge areas (Downey, 1986). Groundwater direction must be checked against hydraulic heads; conductivity and effective porosity are also needed to estimate travel rates (Focazio et al., 2002). Surface relief alone does not establish the route, distance or travel time.
+
+The crests of the original forehead marks in Supporting Figure S14 lie roughly 500 km apart. Figure 12B shows the two underlying curves without the marks. Figure 12G raises a different question about the eastward and slightly northward offset seen beside the Missouri River and its valley. The earlier southeastward reading concerns other geological comparisons. For example, the county opening in Figure 12A extends east into Iowa, then southeast towards Missouri. A river follows its channel, picking up tributary water and passing through reservoirs that can retain sediment (Alexander et al., 2013). To test whether transport contributed to a particular offset, the proposed source must connect to a historical intake or well supplying the displaced area, with evidence for the constituent in the delivered water (Eberts et al., 2013).
+
+Further visual nominations concern the lower neck and repeated waves along the northern shield margin. The North Platte–South Platte–Platte network supplies a named comparator for the prominent western arc in the USGS image (Water Resources Division, U.S. Geological Survey, 1983; Kinzel & Runge, 2010). Much of that arc occupies Wyoming and Nebraska, north of the Kansas margin of the southern cold cluster. The Republican–Smoky Hill–Kansas network is a separate, more southerly comparator (Leeson, 1958); neither route is shifted to improve resemblance. The pointed river junction and rounder county-colour snout are retained as differences. Rounded relief beneath the proposed snout and a relief decrease near the start of the bill of the “slouchy duck” (Figure 3A) are additional nominations. The intended confluence and exact county segments remain unmarked, and no matching elevation contour or threshold has been established. These observations document possible correspondence and departures without assigning the dog-head interior an adverse water-quality status.
+
+The Laurentide boundary supplies an additional geological shape comparison for the same northern dog-head nomination (Figure 12H). Its broad northern arc, southward descent and lower eastward bend resemble the nominated sequence. In geographic position, however, the approximately registered maximum former limit crosses the North Dakota blue interior, approaches part of the southern North Dakota indentation, lies west of much of the South Dakota-Nebraska blue-white transition, then crosses blue northeastern Kansas and continues east through white Missouri. The three Belitz panels repeat this one boundary and are not three independent confirmations. The observation is a regional morphological resemblance with substantial departures from the complete county-colour outline.
+
+Figure 12H illustrates two snapshots from the dated ice-margin sequence. Panel C shows the Des Moines Lobe at 15 ka ¹⁴C BP and panel D the James Lobe at 13.5 ka ¹⁴C BP. Across the 13.5–13 ka ¹⁴C BP snapshots (approximately 16.1–15.5 calibrated ka BP), the narrowing James Lobe’s eastern flank approaches part of the western blue-county edge in South Dakota more closely than the broader maximum former limit. Its other flank lies in the white opening, and its southern end is north of the Iowa–Missouri snout. Across the 15.5–14.5 ka ¹⁴C BP snapshots (approximately 18.7–17.4 calibrated ka BP), the Des Moines Lobe gives a rounded projection in Iowa. It resembles the lower bend but lies inside the blue belt and north of the proposed snout.
+
+Compare the maximum former limit with the two separately dated retreat margins. Their local resemblances cannot be joined into one observed ice front.
+
+Figure 12H Laurentide glacier limits and the dog head
+Different Laurentide ice stages partly resemble the Iowa projection and South Dakota lobe, while their outlines depart from the county pattern elsewhere.
+
+A shows the unchanged county clustering classes. B overlays the approximate registered southernmost Laurentide limit from Belitz et al. (2019; first online 2018), which is not one dated ice front. C and D overlay generalised continental-scale, time-averaged mapped retreat positions at 15 and 13.5 ka radiocarbon (about 18.0 and 16.1 calibrated ka). Panel C shows the 15 ka snapshot within the 15.5–14.5 ka comparison for the Iowa lobe. Panel D shows the 13.5 ka snapshot within the 13.5–13 ka comparison for the narrowing South Dakota lobe. Each local resemblance includes geographic departures. The selected examples follow examination of all 18 available positions, retained in Supporting Figures S8–S10; no line has been shifted or combined across dates to fit the county outline.
+
+The later pink margin in the supplied webmap corresponds to 10 ka ¹⁴C BP, approximately 11.5 calibrated ka BP, and lies too far north and east to improve the dog-head comparison. No single screened stage clearly improves the entire forehead-face-snout outline. The James and Des Moines comparisons are nevertheless retained as local morphological leads. Their different dates are explicit: they cannot be combined into one observed ice front. A geological legacy involving deposits or landforms from multiple stages remains a separate possibility to examine with actual deposit mapping.
+
+Discussion
+
+The contribution of these comparisons is a geographically explicit account of the shapes that motivated the investigation. The curved forehead, recurring shield shoulder and eastern descent, and rounded southeastern return can be described without treating their resemblance as proof of common origin. Alignment also reveals departures that are obscured when differently projected images are compared informally. A whole-outline disposition cannot settle whether one short segment is close; conversely, proximity at one latitude cannot establish continuity along the entire boundary. The approximately 20 km separation at 36°N therefore remains a bounded observation, alongside the absent named contact at the two southern transects. Distances between annotation marks answer a different question from distances between actual mapped boundaries.
+
+The completed comparisons support a regional rather than universal interpretation. Elevation and divides structure possible contributing areas; river direction distinguishes upstream from downstream position; geological materials can influence water chemistry. Yet the same broad aquifer, formation or river network often spans more than one county class. The North Carolina coastal contrast is a reason for further investigation, whereas its inland counterpart cautions against treating every white opening as lower prevalence. The explanation remains unknown and may differ across regions.
+
+Glacial deposition and drainage reorganisation also make the ice-limit, relief and river comparisons physically related rather than independent replications (Soller & Garrity, 2018). The retained partial ice-margin resemblances identify particular places and stages for geological follow-up; the margin alone does not identify the surviving sediment, its hydraulic properties or present water chemistry.
+
+Glacial deposits and depression-rich drainage landscapes may reduce the delivery of certain surface-derived contaminants to some water sources through confinement, local retention and chemical transformation. Where communities use those sources, this could produce geographically patterned differences in exposure.
+
+This is a conditional transport hypothesis. Groundwater vulnerability depends on confining materials, residence times and reactions, while nutrient processing by Prairie Pothole wetlands varies across settings (Focazio et al., 2002; Eberts et al., 2013; Ross & McKenna, 2023). It does not assign clean water to all formerly glaciated terrain: permeable deposits can transmit recent inputs, and local sediment and redox conditions can mobilise naturally occurring constituents (Erickson et al., 2019). Depression-rich drainage therefore requires a constituent-specific, source-specific assessment, rather than a universal filtering interpretation of blue county colours.
+
+From physical setting to consumed water
+
+Geology could influence water chemistry through interactions among water, minerals and sediments, with mixing and exchange between groundwater and surface water modifying that influence (Winter et al., 1998). Such a mechanism would not generally predict exposure boundaries that coincide with county borders or visible outcrops. Extensive source formations could contribute to irregular water-chemistry gradients or exposure footprints rather than a plume radiating from one point. Transport need not be isotropic or decrease monotonically with distance. Groundwater movement requires aquifer-specific hydraulic evidence, including head gradients, connected permeable units, confining layers and pumping; surface slope or the dip of a bed alone cannot supply that evidence. The documented variability of the Ozark system illustrates the importance of structure, lithology, local discharge and pumping rather than a single regional displacement vector (Hays et al., 2016).
+
+If source waters differ in composition or contaminant loading, terrain, divides and tributary structure could help produce spatially bounded exposure contrasts. A locally distinct catchment may receive different upstream inputs from adjacent rivers even within a larger drainage system. This is a conditional explanation for an unusual lobe or indentation, not a finding that blue areas contain cleaner water or red areas contain contamination. Drainage, dilution, retention and treatment can affect constituents differently; outward flow alone does not demonstrate beneficial flushing (Winter et al., 1998; Eberts et al., 2013). The Carolina checks remain constraints: the inland white opening is not consistently lower in point estimates, and the Neuse and Cape Fear connect coloured upstream counties to white coastal counties. Local source separation may be investigated where it exists, but cannot explain the entire gap. The present study documents morphology and candidate pathways; identifying constituents and reconstructing developmental exposures are subsequent tasks.
+
+Groundwater ages describe the sampled water, not the age of the aquifer. Ancient rocks can contain recently recharged water. Modelled groundwater-age summaries may also combine water of different ages (Jurgens et al., 2022). Formation history, water-age mixtures, pumping/recharge history and the relevant exposure period are separate variables. An old mean does not certify purity; a modern component does not identify contamination. Pumping alone does not concentrate dissolved constituents without an additional mechanism such as saline inflow, mixing, evaporation, return flow or reaction.
+
+A testable water-mediated account must distinguish four links: geological materials to measured water chemistry; that water to abstraction through groundwater or surface drainage; abstraction to delivered water through transfers, blending and treatment; and delivered water to relevant residence and exposure histories. For example, Tulsa conveys raw water through Spavinaw flowlines approximately 84–87 km (52–54 miles) long before treatment (City of Tulsa, n.d.). This establishes a real separation between source and recipients, but does not connect a nominated geological contour to the ASD pattern. Public-water service areas can help identify recipients, yet EPA boundaries include modelled areas and do not encompass all private-well or unmapped-system circumstances (U.S. Environmental Protection Agency, 2026). Historical verification is essential: present-day supplies cannot be assigned retrospectively to the earlier developmental periods of children aged 5–17 in the 2016–2018 outcome data.
+
+Table 3 identifies documented source and supply facts and the evidence still needed to connect them to households. Its six Mississippi systems were selected by proximity to the centres of three map windows in the western ram-horn study. They serve Ecru and Pontotoc, Houston and New Houlka, and Satartia and Bentonia. All six municipal reference points lie in coloured counties. The available records therefore cannot compare red with white counties or establish historical household exposure.
+
+Table 3  Physical setting and missing source to consumption links
+Example and geological source setting | Chemistry and movement or treatment | Recipients and time | Supported fact and missing link
+Tulsa and Spavinaw surface water | Raw water travels approximately 84–87 km (52–54 miles) before treatment | Named city supply; contemporary source description | Source and recipients are geographically separated. Historical service, mixture, tap chemistry and residences remain necessary.
+Mahomet aquifer and Illinois confining units | Aquifer chemical regions and bedrock leakage; thickness, depth and capture are different properties | Service can extend beyond aquifer footprint; historic Paxton divide changed with pumping | Map polygons identify context, not well screens or delivered exposure. Date source, blend and treatment history.
+New Hanover and CFPUA | 2018 report: approximately four-fifths of distributed water from Cape Fear River, plus separate groundwater system | Utility recipients are not all county residents or a developmental cohort | Shared upstream river input is documented. Historical service mixtures, finished/tap samples and consumption are unresolved.
+Six Mississippi public water systems in the western ram-horn comparison | Uneven dated source/chemistry availability; major mineral-panel gaps | All municipal reference points are in red shades; points do not classify service areas | Records support feasibility limits. Balanced white-red exposure contrast and historical mineral chemistry are missing.
+
+Geology can influence the chemistry of water at a well or intake. Blending and treatment can then change what reaches the tap, and households can choose what they drink. This creates two possible pathways if any of the mapped coincidences have a water-related explanation. In one, people drink their usual supply and ingest a constituent of concern. In the other, taste, odour or perceived safety prompts them to buy different water or treat their supply at home. Both can occur within one service area. In a US survey, adults who perceived their tap water as unsafe reported drinking less tap water and more bottled water (Park et al., 2023). The survey did not identify which choices families in the mapped counties made.
+
+A utility may change the water delivered to an entire service area, even when its customers make no change of their own. Reverse osmosis and distillation can reduce both unwanted constituents and dissolved minerals. What reaches the glass depends on the source, the process and its operation, including any blending or remineralisation and, for household units, which tap is served and how the unit is maintained (Centers for Disease Control and Prevention, 2026). Corrosion control and mineral addition serve different purposes. Raw groundwater, water leaving a membrane and finished tap water can therefore have different compositions.
+
+The author considers calcium- and bicarbonate-rich water from a limestone aquifer potentially preferable to low-total-dissolved-solids (low-TDS) reverse-osmosis water when both supplies are otherwise suitable, particularly where dietary calcium intake is limited. Some Carolina wells reach such limestone. The preference raises two questions. One concerns the calcium that reaches the glass after treatment. The other, raised by the author’s Sodium Struggle Hypothesis (Bell, 2026), concerns extracellular dilution when the body retains more water than it can excrete relative to available solute. Calcium, sodium and total dissolved solids measure different things. A review found no reason to expect long-term harm from very-low-mineral water in ordinary quantities with a balanced diet (German Federal Institute for Risk Assessment, 2020).
+
+Bell’s Sodium Struggle Hypothesis proposes that a disturbance of water and sodium balance during sensitive developmental periods could affect how neurons and glia restore ion gradients and cell volume (Bell, 2026, sections 2 and 14.1). In this proposed pathway, drinking low-TDS water could contribute to extracellular dilution if the volume retained is excessive relative to total solute intake and renal water clearance. Mineral removal alone does not establish that condition, and calcium-bearing water has no demonstrated protective effect in this study. Testing the proposal would require the composition and volume of water actually consumed, dietary solute and measures of water and electrolyte balance during pregnancy or early life. The parent hypothesis is available at https://doi.org/10.5281/zenodo.18140467.
+
+A national study using the same county ASD estimates provides a comparison. Wu et al. (2024) examined the water component of the US Environmental Protection Agency’s Environmental Quality Index for 2006–2010. For a one-standard-deviation increase in that index, the adjusted ratio was 1.02 (95% confidence interval 0.99–1.04). This county-scale analysis found no clear national association. It did not measure household source switching or the mineral and contaminant content of the water each family consumed.
+
+The contrasting offsets illustrate why local water direction matters. From the physical feature to the county swath, the author sees the dog-head bends shift mostly east and a little north (Figure 12G), and the western ram horn shift west and south from the prairie crescent (Figure 6G). Water can acquire dissolved material where it contacts a formation. Movement of that material is called solute transport. Advection is the part carried by flowing water along a connected channel or aquifer. Mixing and chemical reactions can change what reaches a well or intake. Its influence could therefore appear away from the formation, in different directions in different basins. The mapped rivers agree with parts of these offsets, but neither comparison traces a source to a water supply serving the displaced swath. A groundwater explanation also requires water levels at the depth of the supplying wells. The four historical comparisons reviewed here identify no complete source-to-delivery pathway or measured exposure that explains county ASD clustering.
+
+Confining-layer thickness warrants targeted examination beyond Illinois, together with permeability, continuity, fractures, well construction and hydraulic heads. A thicker intact barrier can restrict exchange while also limiting flushing; the direction of any chemical change depends on the aquifer and flow system. Source selection is another possible pathway. EPA’s Mahomet assessment found that poor water quality and low yields limit nearby bedrock alternatives, while service areas extend beyond the aquifer footprint (U.S. Environmental Protection Agency, 2015). Mahomet groundwater itself contains distinct chemical regions and evidence of bedrock leakage (Panno et al., 1994). These observations support testing actual water sources rather than treating a dark map band as a health benefit. Future comparisons should select aquifer-specific confining units independently of their apparent agreement with the ASD pattern.
+
+Available chemistry and supply examples also cross the county-colour categories. USGS sampling in the Mohawk River Basin found predominantly very hard groundwater, while regional glacial-aquifer assessments document locally elevated arsenic and manganese under particular sediment and redox conditions (Nystrom & Scott, 2013; Erickson et al., 2019). Texas assessments document arsenic and fluoride concerns in parts of the Ogallala, without making every well or finished supply equivalent (Texas Water Development Board, 2016). Southmost Regional Water Authority describes blending pretreated groundwater with reverse-osmosis permeate and adding caustic soda and calcium chloride before distribution; El Paso Water identifies both production and blend wells supplying its desalination facility (Southmost Regional Water Authority, n.d.; El Paso Water, n.d.). These contemporary descriptions establish heterogeneous sources and treatment trains. They do not reconstruct historical household intake or explain a county’s ASD class. Well samples, resource volumes, system counts and populations also have different denominators and cannot be substituted for one another.
+
+Limitations and alternative explanations
+
+Three features limit interpretation of the apparent matches. The author selected shapes after seeing the county map, and related geological maps often depict the same formation or ice margin. Multiple points along one boundary therefore give little independent evidence of correspondence beyond chance. Second, both the prevalence model and the neighbourhood statistic share information across counties. County area, aggregation and the choice of neighbours influence which edges appear. Third, the outcome records a history of diagnosis. Migration, access to assessment, demographic differences and administrative practice can all vary geographically. A white county signals non-significant neighbourhood clustering under the specified rule. Its colour gives no measure of water quality or protection.
+
+A coastline can truncate a fixed-radius neighbourhood. For a given difference between the local and global mean, fewer equally weighted counties yield a smaller absolute Gi* z-score. County size and the distribution of centroids also affect neighbour counts. Using 30 external neighbours holds their number constant but changes which counties contribute, the distance covered and the resulting national q values. Nationally, 547 of 3,142 counties changed between high, low or non-significant clustering under this alternative. It shows sensitivity to neighbourhood design. It cannot isolate the effect of the coastline or explain the measured county point estimates.
+
+State policy may influence recorded ASD prevalence through professional scope-of-practice rules, access to qualified assessors, payer acceptance of evaluations, insurance mandates and public-programme eligibility. These mechanisms are distinct from the clinical diagnostic criteria; programme eligibility can also impose evaluation and documentation requirements. State-regulated commercial coverage, self-funded employer plans and Medicaid should be considered separately (Washington State Legislature, 2016; U.S. Department of Labor, 2014; Centers for Medicare & Medicaid Services, 2014). Commercial-claims evidence links autism mandates to increased monthly treated prevalence, but that endpoint does not directly quantify changes in the parent-reported history of diagnosis underlying these county estimates (Mandell et al., 2016). Relevant rules must be reconstructed for diagnostic opportunities before and during the 2016–2018 survey period. Within-state variation and cross-state continuity do not remove this concern.
+
+The survey years are not the complete exposure window. Children aged 5–17 during 2016–2018 were born over a broad interval, with relevant prenatal periods earlier and childhood periods continuing later. A child born before a source or treatment change may encounter the new water subsequently. Pregnancy residence, later residence, diagnosis opportunities and survey residence therefore require separate reconstruction. For example, a child’s later county of residence cannot establish whether that household used New Bern’s Castle Hayne wellfield after it opened in July 2010. Adjustment in the county-estimation model is not causal confounding control for a subsequently proposed geological exposure.
+
+Priorities for an independent test
+
+A subsequent study should freeze a limited set of independently supported source and exposure models, compare direct overlap with physically constrained displacement, and retain contradictory routes and absent contacts. Local curvature, orientation and signed boundary distances should accompany broader overlap measures. Outcome analysis should use the underlying estimates and uncertainty, examine aggregation and neighbourhood sensitivity, and account for relevant demographic and ascertainment factors. Spatial null models must preserve pertinent clustering and address feature and layer selection. Evaluation in held-out regions, periods or new data would provide stronger evidence than further fitting of these same nominated examples. The present observations remain exploratory and establish neither correspondence beyond chance nor a geology–water–ASD relationship.
+
+For a water-exposure study, the first question is whether a difference in continuous county estimates recurs in independent outcome data. The next is who received water from the nominated source during the relevant period. That requires dated service areas, intakes or well screens, mixtures, treatment and residence histories. For several shape targets the original source map or nominated segment could not be located precisely. Table 1 and the Supplementary Atlas distinguish those unresolved observations from geographical comparisons that could be made.
+
+Conclusion
+
+When the maps are kept in their geographic positions, several local bends resemble one another, while complete outlines diverge or cross the same aquifers and drainage units. The selected coastal Carolina borders consistently have lower estimates on the white side. The inland comparisons are mixed, and the coastal cluster boundary changes when every county receives the same number of neighbours. These findings identify where to investigate historical suppliers, water chemistry and diagnostic access. An independent design with measured exposures and a comparison against chance would be needed to assess whether any resemblance has epidemiological significance.
+
+Data, code, ethics and AI assistance
+
+The county estimates and their marginal intervals are available in the Nishat and McLain (2025) workbook (doi:10.6084/m9.figshare.30266215.v1). Marignier’s (2024) station-level sediment estimates are available at doi:10.5281/zenodo.14429658. The accompanying review evidence archive supplies the county centroids, original neighbourhood lists and classes, the Census coastline roster, shared-border results and scripts for both sensitivity checks. The Supplementary Atlas and Map Key identify the physical layers and historical comparison plates. The evidence register documents the 14 targets, original 43-record appraisal and later 44-row synthesis. Supporting Figures S8–S10 show all 18 dated ice-margin positions, with age and registration qualifications.
+
+Supporting Figures S11 and S12 and the accompanying county and station tables document the sediment comparisons, coverage masks and processing scripts. The station maps leave unsampled areas open. The continuous sediment-thickness grid and raw Carolina chemistry appendices were unavailable for the county comparisons.
+
+The author selected the visual comparisons and takes responsibility for the manuscript and its interpretation. OpenAI ChatGPT and Codex assisted with source organisation, code, map comparisons, calculation checks and drafting. The author provided editorial suggestions from Google Gemini and Anthropic Claude for evaluation against the sources and project data. Earlier results were available during review. The study used public county-level estimates and environmental data. No participants were recruited and no individual health records were accessed.
+
+Funding and competing interests
+
+The author funded this research personally and received no external funding.
+
+The author developed the Sodium Struggle Hypothesis cited in the Discussion and considers drinking-water choices a possible contributor to autism aetiology. Her spouse is a hydrogeologist. He had no role in developing the ideas, conducting the study or preparing the manuscript.
+
+References
+
+Alabama Department of Environmental Management. (2023). Tombigbee River Basin. Alabama Nonpoint Source Program. https://adem.alabama.gov/sites/default/files/2025-10/TombigbeeRiverBasin.pdf
+
+Alexander, J. S., Jacobson, R. B., & Rus, D. L. (2013). Sediment transport and deposition in the lower Missouri River during the 2011 flood. U.S. Geological Survey Professional Paper 1798-F. https://doi.org/10.3133/pp1798F
+
+Arnold, T. L., Warner, K. L., Groschen, G. E., Caldwell, J. P., & Kalkhoff, S. J. (2008). Hydrochemical regions of the glacial aquifer system, northern United States, and their environmental and water-quality characteristics. U.S. Geological Survey Scientific Investigations Report 2008-5015. https://doi.org/10.3133/sir20085015
+
+Barbanti Zancheta, S., de Souza, S. A., Jr., & Weber Bisol, L. (2023). Reevaluating the association between autism and lithium exposure during pregnancy. JAMA Pediatrics, 177(11), 1240. https://doi.org/10.1001/jamapediatrics.2023.3948
+
+Barkmann, P. E., Broes, L. D., Palkovic, M. J., Hopkins, J. C., Swift Bird, K., Sebol, L. A., & Fitzgerald, F. S. (2020). Colorado Groundwater Atlas (ON-010), Figure 12a-02-01, San Luis Valley. Colorado Geological Survey. https://coloradogeologicalsurvey.org/water/colorado-groundwater-atlas/
+
+Barnhardt, W. A. (Ed.). (2009). Coastal change along the shore of northeastern South Carolina: The South Carolina Coastal Erosion Study. U.S. Geological Survey Open-File Report 2008–1206, section 3.3. https://doi.org/10.3133/ofr20081206
+
+Barrette, N. C., Johnstone, S. A., Campos, J.-M., Colgan, J. P., & Roe, W. P. (2025). Cooperative National Geologic Map: Quaternary geology (Version 2.0, 2026) [Data release]. U.S. Geological Survey. https://doi.org/10.5066/P16SJAC6
+
+Belitz, K., Watson, E., Johnson, T. D., & Sharpe, J. B. (2019). Secondary hydrogeologic regions of the conterminous United States. Groundwater, 57(3), 367-377. First published online July 3, 2018. https://doi.org/10.1111/gwat.12806
+
+Bell, K. R. (2026, November 2). The Sodium Struggle Hypothesis: Autism as a Manifestation of Compensatory Physiology in Coupled Osmotic–Volume Defence. K. R. Bell Research, PubPub, release 1. https://krbellresearch.pubpub.org/pub/cs4ov6sr/release/1 Zenodo collection DOI: https://doi.org/10.5281/zenodo.18140467
+
+Benjamini, Y., & Hochberg, Y. (1995). Controlling the false discovery rate: A practical and powerful approach to multiple testing. Journal of the Royal Statistical Society: Series B (Methodological), 57(1), 289–300. https://doi.org/10.1111/j.2517-6161.1995.tb02031.x
+
+Boyd, O. S. (2023). Atlantic and Gulf Coastal Plains Sediment Thickness (v220517) [Data release]. U.S. Geological Survey. https://doi.org/10.5066/P9EBOWU8
+
+Bradshaw, J., Eberth, J. M., Zgodic, A., Federico, A., Flory, K., & McLain, A. C. (2024). County-level prevalence estimates of autism spectrum disorder in children in the United States. Journal of Autism and Developmental Disorders, 54(7), 2710–2718. https://doi.org/10.1007/s10803-023-05920-z
+
+Brunswick County Public Utilities. (2023). Brunswick County 2022 water quality report. https://www.brunswickcountync.gov/Archive/ViewFile/Item/467
+
+Burch, S. L. (2008). Development of an Observation Well Network in the Mahomet Aquifer of East-Central Illinois. Illinois State Water Survey Data/Case Study 2008-01. https://experts.illinois.edu/en/publications/development-of-an-observation-well-network-in-the-mahomet-aquifer/
+
+Campbell, B. G., & Coes, A. L. (Eds.). (2010). Groundwater availability in the Atlantic Coastal Plain of North and South Carolina. U.S. Geological Survey Professional Paper 1773. https://doi.org/10.3133/pp1773
+
+Cape Fear Public Utility Authority. (2018). Water quality report. https://www.cfpua.org/2018WaterQuality
+
+Centers for Disease Control and Prevention. (2026, November 10). About home water treatment systems. https://www.cdc.gov/drinking-water/about/about-home-water-treatment-systems.html
+
+Centers for Medicare & Medicaid Services. (2014, July 7). Clarification of Medicaid coverage of services to children with autism [CMCS Informational Bulletin]. https://www.medicaid.gov/federal-policy-guidance/downloads/CIB-07-07-14.pdf
+
+City of Llano. (n.d.). Water and wastewater department. https://www.cityofllano.com/153/Water-Wastewater-Department
+
+City of Tulsa. (n.d.). Water supply. Retrieved November 16, 2026, from https://www.cityoftulsa.org/watersupply
+
+Colgan, J. P., Johnstone, S. A., Campos, J.-M., Platt, B. W., Hirtz, J. A. M., Barrette, N. C., & Roe, W. P. (2025). Cooperative National Geologic Map: Earth’s surface geology (Version 2.0, 2026) [Data release]. U.S. Geological Survey. https://doi.org/10.5066/P146VGVM
+
+Collinson, C., Sargent, M. L., & Jennings, J. R. (1988). Illinois Basin region. In L. L. Sloss (Ed.), Sedimentary cover, North American craton: U.S. (Vol. D-2, pp. 383–426), Figure 22. Geological Society of America. https://doi.org/10.1130/DNAG-GNA-D2.383
+
+Dalton, A. S., Margold, M., Stokes, C. R., Tarasov, L., Dyke, A. S., Adams, R. S., Allard, S., Arends, H. E., Atkinson, N., Attig, J. W., Barnett, P. J., Barnett, R. L., Batterson, M., Bernatchez, P., Borns, H. W., Jr., Breckenridge, A., Briner, J. P., Brouard, E., Campbell, J. E., … Wright, H. E., Jr. (2020). An updated radiocarbon-based ice margin chronology for the last deglaciation of the North American Ice Sheet Complex. Quaternary Science Reviews, 234, 106223. https://doi.org/10.1016/j.quascirev.2020.106223
+
+Davis, G. H. (1979). A gravity study of the San Luis Basin, Colorado [Master’s thesis, University of Texas at El Paso]. https://dev.cloudfile.egi.utah.edu/files/GL00797/GL00797.pdf
+
+Downey, J. S. (1986). Geohydrology of bedrock aquifers in the northern Great Plains in parts of Montana, North Dakota, South Dakota, and Wyoming. U.S. Geological Survey Professional Paper 1402-E. https://doi.org/10.3133/pp1402E
+
+Eberts, S. M., Thomas, M. A., & Jagucki, M. L. (2013). The quality of our Nation’s waters: Factors affecting public-supply-well vulnerability to contamination: Understanding observed water quality and anticipating future water quality. U.S. Geological Survey Circular 1385. https://doi.org/10.3133/cir1385
+
+El Paso Water. (n.d.). Desalination. https://www.epwater.org/our-water/water-resources/desalination
+
+Erickson, M. L., Yager, R. M., Kauffman, L. J., & Wilson, J. T. (2019). Drinking water quality in the glacial aquifer system, northern USA. Science of the Total Environment, 694, Article 133735. https://doi.org/10.1016/j.scitotenv.2019.133735
+
+Fenneman, N. M., & Johnson, D. W. (1946). Physical divisions of the United States [Map, scale 1:7,000,000]. U.S. Geological Survey. Digital derivative used: U.S. Geological Survey, Physiographic divisions of the conterminous U.S. https://doi.org/10.5066/P9B1S3K8
+
+Focazio, M. J., Reilly, T. E., Rupert, M. G., & Helsel, D. R. (2002). Assessing ground-water vulnerability to contamination: Providing scientifically defensible information for decision makers. U.S. Geological Survey Circular 1224. https://doi.org/10.3133/cir1224
+
+Gaca, J. R., & Karig, D. E. (1965). Gravity survey in the San Luis Valley area, Colorado (Open-File Report 66-46). U.S. Geological Survey. https://doi.org/10.3133/ofr6646
+
+Garrity, C. P., & Soller, D. R. (2009). Database of the Geologic Map of North America; adapted from the map by J. C. Reed, Jr. and others (2005) (Data Series 424). U.S. Geological Survey. https://doi.org/10.3133/ds424
+
+Geological Survey of Alabama. (2018). Assessment of groundwater resources in Alabama, 2010–16 (Bulletin 186, pp. 56–57, plate 84). https://ogb.alabama.gov/img/Groundwater/docs/assessment/Bulletin186.pdf
+
+Geological Survey of Alabama. (n.d.). Physiographic districts (layer 256) [Geospatial data]. https://map.gsa.state.al.us/arcgis/rest/services/CAGDV/Physical/MapServer/256
+
+German Federal Institute for Risk Assessment. (2020). Health risk assessment of mineral water with very low mineral content (BfR Opinion 041/2020). https://doi.org/10.17590/20231005-173823-0
+
+Getis, A., & Ord, J. K. (1992). The analysis of spatial association by use of distance statistics. Geographical Analysis, 24(3), 189–206. https://doi.org/10.1111/j.1538-4632.1992.tb00261.x
+
+Harden, S. L., Fine, J. M., & Spruill, T. B. (2003). Hydrogeology and ground-water quality of Brunswick County, North Carolina. U.S. Geological Survey Water-Resources Investigations Report 03–4051. https://doi.org/10.3133/wri034051
+
+Hays, P. D., Knierim, K. J., Breaker, B. K., Westerman, D. A., & Clark, B. R. (2016). Hydrogeology and hydrologic conditions of the Ozark Plateaus aquifer system (Scientific Investigations Report 2016–5137). U.S. Geological Survey. https://doi.org/10.3133/sir20165137
+
+Hendricks, J. R. (n.d.). Geologic map of Alabama [Maximum-age map, Earth@Home]. Paleontological Research Institution. https://earthathome.org/hoe/us-earth-science-quick-facts/al/ (Related national age-map source: https://earthathome.org/wp-content/uploads/2022/03/United-States-Geologic-Map-2000px-1200x800.png)
+
+Hilsabeck, R. (2023, February 1). Rock River sport fish surveys. Outdoor Illinois Journal, Illinois Department of Natural Resources. https://outdoor.wildlifeillinois.org/articles/rock-river-sport-fish-surveys
+
+Hoffman, K., Kalkbrenner, A. E., Vieira, V. M., & Daniels, J. L. (2012). The spatial distribution of known predictors of autism spectrum disorders impacts geographic variability in prevalence in central North Carolina. Environmental Health, 11, Article 80. https://doi.org/10.1186/1476-069X-11-80
+
+Horton, J. D., San Juan, C. A., & Stoeser, D. B. (2017). The State Geologic Map Compilation (SGMC) geodatabase of the conterminous United States (Version 1.1, August 2017; Data Series 1052). U.S. Geological Survey. https://doi.org/10.3133/ds1052. Associated data release: https://doi.org/10.5066/F7WH2N65
+
+Hovorka, S. D., Romero, M. L., Warne, A. G., Ambrose, W. A., Tremblay, T. A., Treviño, R. H., & Sasson, D. (2012). CO₂ Brine Database: St. Peter Sandstone, Illinois Basin, top seal thickness [2012 GIS atlas and accompanying map]. Gulf Coast Carbon Center, Bureau of Economic Geology, University of Texas at Austin. https://gccc.beg.utexas.edu/node/513
+
+Illinois State Water Survey. (n.d.). River—Illinois. Illinois River Decision Support System. https://ilrdss.isws.illinois.edu/links/rivers.asp?ri=12
+
+Jonesi, A. (2025, March 20). CONUS hydrography map [Map using NHDPlusHR National Release 2]. U.S. Geological Survey. https://www.usgs.gov/media/images/conus-hydrography-map
+
+Jurgens, B. C., Faulkner, K. E., McMahon, P. B., Hunt, A. G., Casile, G. C., Young, M. B., & Belitz, K. (2022). Over a third of groundwater in USA public-supply aquifers is Anthropocene-age and susceptible to surface contamination. Communications Earth & Environment, 3, 153. https://doi.org/10.1038/s43247-022-00473-y
+
+Kinzel, P. J., & Runge, J. T. (2010). Summary of bed-sediment measurements along the Platte River, Nebraska, 1931–2009. U.S. Geological Survey Fact Sheet 2010-3087. https://doi.org/10.3133/fs20103087
+
+Kolata, D. R. (Compiler). (2005). Bedrock geology of Illinois (Illinois Map 14; scale 1:500,000). Illinois State Geological Survey. https://chf.isgs.illinois.edu/maps/statewide/imap14-front.pdf
+
+Leeson, E. R. (1958). History of natural flows—Kansas River. U.S. Geological Survey Open-File Report 58-62. https://doi.org/10.3133/ofr5862
+
+Liew, Z., Meng, Q., Yan, Q., Schullehner, J., Hansen, B., Kristiansen, S. M., Voutchkova, D. D., Olsen, J., Ersbøll, A. K., Ketzel, M., Raaschou-Nielsen, O., & Ritz, B. R. (2023). Association between estimated geocoded residential maternal exposure to lithium in drinking water and risk for autism spectrum disorder in offspring in Denmark. JAMA Pediatrics, 177(6), 617–624. https://doi.org/10.1001/jamapediatrics.2023.0346
+
+Liew, Z., Raaschou-Nielsen, O., & Ritz, B. (2023). Reevaluating the association between autism and lithium exposure during pregnancy—Reply. JAMA Pediatrics, 177(11), 1241–1242. https://doi.org/10.1001/jamapediatrics.2023.3954
+
+Long, A. J., Aurand, K. R., Bednar, J. M., Davis, K. W., McKaskey, J. D. R. G., & Thamke, J. N. (2014). Conceptual model of the uppermost principal aquifer systems in the Williston and Powder River structural basins, United States and Canada. U.S. Geological Survey Scientific Investigations Report 2014-5055. https://doi.org/10.3133/sir20145055
+
+Lundy, J., & Soule, R. (2012, September 5). Initial assessment of manganese in Minnesota groundwater [Memorandum]. Minnesota Department of Health, Source Water Protection Unit. https://www.health.mn.gov/communities/environment/water/docs/swp/mnreport.pdf
+
+Mandell, D. S., Barry, C. L., Marcus, S. C., Xie, M., Shea, K., Mullan, K., & Epstein, A. J. (2016). Effects of autism spectrum disorder insurance mandates on the treated prevalence of autism spectrum disorder. JAMA Pediatrics, 170(9), 887-893. https://doi.org/10.1001/jamapediatrics.2016.1049
+
+Marignier, A. (2024). Sediment thickness of the USA from seismic receiver functions (Version 2) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.14429658
+
+Marignier, A., Eakin, C. M., & Miller, M. S. (2025). Sediment thickness of the contiguous United States from teleseismic receiver functions. Seismological Research Letters, 96(6), 3656–3664. https://doi.org/10.1785/0220250077
+
+Marple, R. T., & Hurd, J. D., Jr. (2021). Investigation of the Cape Fear arch and East Coast fault system in the Coastal Plain of North Carolina and northeastern South Carolina, USA, using LiDAR data. Atlantic Geology, 57, 311-341. https://doi.org/10.4138/atlgeol.2021.015
+
+McSwain, K. B., Gurley, L. N., & Antolino, D. J. (2014). Hydrogeology, hydraulic characteristics, and water-quality conditions in the surficial, Castle Hayne and Peedee aquifers of the greater New Hanover County area, North Carolina, 2012–13. U.S. Geological Survey Scientific Investigations Report 2014-5169. https://doi.org/10.3133/sir20145169
+
+Metropolitan Water Reclamation District of Greater Chicago (MWRD). (n.d.). Chicago Area Waterway System (CAWS). https://www.mwrd.org/what-we-do/reducing-flooding/chicago-area-waterway-system-caws
+
+Minnesota Department of Health. (2026, October 19). Arsenic in well water. https://www.web.health.state.mn.us/communities/environment/water/wells/waterquality/arsenic.html
+
+Mississippi Department of Environmental Quality. (2007). Total maximum daily load for nutrients for Tibbee and Chuquatonchee Creeks, Tombigbee River Basin, Clay and Monroe Counties, Mississippi (Report 807062601, June 2007). https://www.mdeq.ms.gov/wp-content/uploads/TMDLs/Tombigbee/Tibbee_and_Chuquatonchee_FINAL_Nutrients_TMDL_32426.pdf
+
+Mississippi Department of Environmental Quality. (2013). Physiographic regions of Mississippi [Geospatial data]. Mississippi Automated Resource Information System. https://maris.mississippi.edu/HTML/DATA/data_Geoscience/PhysiographicRegions.html
+
+Moreo, M. T., Senay, G. B., Flint, A. L., Damar, N. A., Laczniak, R. J., & Hurja, J. (2014). Hydroclimate of the Spring Mountains and Sheep Range, Clark County, Nevada. U.S. Geological Survey Scientific Investigations Report 2014-5142. https://doi.org/10.3133/sir20145142
+
+Morris, F., Turnipseed, D., & Storm, J. (2003). Water resources data, Mississippi, water year 2002 (Water Data Report MS-02-1, station 02441000). U.S. Geological Survey. https://doi.org/10.3133/wdrMS021
+
+National Park Service. (n.d.). Blue Ridge Parkway water quality. https://www.nps.gov/blri/learn/nature/waterquality.htm
+
+National Weather Service Chicago. (n.d.). Major river basins. https://www.weather.gov/lot/hydrology_basins
+
+National Weather Service Flagstaff. (n.d.). Northern Arizona Monsoon Season. https://www.weather.gov/fgz/MonsoonInfo
+
+National Weather Service Las Vegas. (n.d.). Climate of Las Vegas. https://www.weather.gov/vef/ClimateofLasVegas
+
+Natural Earth. (n.d.). Lakes and reservoirs (Version 5.0.0; scale 1:10,000,000) [Geospatial data]. Retrieved November 16, 2026, from https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/
+
+Nishat, M. N. S., & McLain, A. (2025). County-level prevalence of autism spectrum disorder (Version 1) [Data set]. Figshare. https://doi.org/10.6084/m9.figshare.30266215.v1
+
+North Carolina Department of Environmental Quality. (2019, July 30). Status of alternative water supply development in the Central Coastal Plain Capacity Use Area. Division of Water Resources. https://www.ncwater.org/Permits_and_Registration/Capacity_Use/Central_Coastal_Plain/stataltsupply_07-30-2019.pdf
+
+Northwest Florida Water Management District. (n.d.). Surface Water Improvement and Management program and basin plans. https://nwfwater.com/Water-Resources/Surface-Water-Improvement-and-Management/
+
+Nystrom, E. A., & Scott, T. (2013). Groundwater quality in the Mohawk River Basin, New York, 2011 (Open-File Report 2013-1021). U.S. Geological Survey. https://doi.org/10.3133/ofr20131021
+
+Ord, J. K., & Getis, A. (1995). Local spatial autocorrelation statistics: Distributional issues and an application. Geographical Analysis, 27(4), 286–306. https://doi.org/10.1111/j.1538-4632.1995.tb00912.x
+
+Panno, S. V., Hackley, K. C., Cartwright, K., & Liu, C.-L. (1994). Hydrochemistry of the Mahomet Bedrock Valley Aquifer, east-central Illinois: Indicators of recharge and ground-water flow. Ground Water, 32(4), 591–604. https://doi.org/10.1111/j.1745-6584.1994.tb00895.x
+
+Park, S., Onufrak, S. J., Cradock, A. L., Patel, A., Hecht, C., & Blanck, H. M. (2023). Perceptions of water safety and tap water taste and their associations with beverage intake among U.S. adults. American Journal of Health Promotion, 37(5), 625–637. https://doi.org/10.1177/08901171221150093
+
+Planert, M., Williams, J. S., & DeJarnette, S. S. (1993). Geohydrology of the Southeastern Coastal Plain aquifer system in Alabama (Professional Paper 1410-H, p. H7). U.S. Geological Survey. https://doi.org/10.3133/pp1410H
+
+Platt, B. W., Colgan, J. P., Hirtz, J. A. M., Johnstone, S. A., Campos, J.-M., & Roe, W. P. (2025). Cooperative National Geologic Map: Pre-Quaternary geology (Version 2.0, 2026) [Data release]. U.S. Geological Survey. https://doi.org/10.5066/P147SGSS
+
+Plume, R. W. (1989). Ground-water conditions in Las Vegas Valley, Clark County, Nevada; part 1, Hydrogeologic framework. U.S. Geological Survey Water-Supply Paper 2320-A. https://doi.org/10.3133/wsp2320A
+
+PRISM Group, Oregon State University. (2022). 1991–2020 monthly precipitation normals (Norm91m, version M4, 4 km grid) [Data set]. https://prism.oregonstate.edu/normals/
+
+Robson, S. G., & Banta, E. R. (1995). Ground Water Atlas of the United States: Segment 2, Arizona, Colorado, New Mexico, Utah. U.S. Geological Survey Hydrologic Investigations Atlas 730-C. https://doi.org/10.3133/ha730C. Rio Grande aquifer-system section: https://pubs.usgs.gov/ha/ha730/ch_c/C-text4.html
+
+Ross, C. D., & McKenna, O. P. (2023). The potential of Prairie Pothole wetlands as an agricultural conservation practice: A synthesis of empirical data. Wetlands, 43, Article 5. https://doi.org/10.1007/s13157-022-01638-3
+
+Soller, D. R., & Garrity, C. P. (2018). Quaternary sediment thickness and bedrock topography of the glaciated United States east of the Rocky Mountains. U.S. Geological Survey Scientific Investigations Map 3392. https://doi.org/10.3133/sim3392
+
+Southmost Regional Water Authority. (n.d.). Our treatment process. https://srwadesal.com/water-treatment-plant/our-treatment-process/
+
+Spooner, J. (2001). The evolution of the lower Missouri River: A discussion of the geology and a proposal for research at Lisbon Bottom. U.S. Geological Survey Open-File Report 2001-176. https://doi.org/10.3133/ofr01176
+
+St. Johns River Water Management District. (n.d.). The St. Johns River. https://www.sjrwmd.com/waterways/st-johns-river/
+
+Stoker, J. (2025, February 15). CONUS elevation map [Map using 3DEP data]. U.S. Geological Survey. https://www.usgs.gov/media/images/conus-elevation-map
+
+Strawbridge, R., & Young, A. H. (2023). Reevaluating the association between autism and lithium exposure during pregnancy. JAMA Pediatrics, 177(11), 1240–1241. https://doi.org/10.1001/jamapediatrics.2023.3951
+
+Texas Water Development Board. (2016). Texas aquifers study. https://www.twdb.texas.gov/groundwater/docs/studies/TexasAquifersStudy_2016.pdf
+
+Texas Water Development Board. (n.d.-a). Hickory aquifer. https://www.twdb.texas.gov/groundwater/aquifer/minors/hickory.asp
+
+Texas Water Development Board. (n.d.-b). Ellenburger-San Saba aquifer. https://www.twdb.texas.gov/groundwater/aquifer/minors/ellenburger-san-saba.asp
+
+Town of Flora. (2025, May). 2024 annual drinking water quality report (Public Water System 0450008). https://msrwa.org/2024CCR/Flora.pdf
+
+U.S. Army Corps of Engineers. (2018). Missouri River Mainstem Reservoir System master water control manual (sections 4-05.8 to 4-05.10). Northwestern Division. https://www.nwd-mr.usace.army.mil/rcc/reports/mmanual/MissouriMainstemMasterManual2018text.pdf
+
+U.S. Army Corps of Engineers. (n.d.). Missouri River Basin. Missouri River Water Management Division. https://www.nwd-mr.usace.army.mil/index.html
+
+U.S. Census Bureau. (2010). Cartographic boundary files: Counties, scale 1:500,000 [Geospatial data]. https://www.census.gov/geographies/mapping-files/2010/geo/carto-boundary-file.html
+
+U.S. Census Bureau, Population Division. (2018, August). U.S. coastline counties: 2016 [Data set]. https://www2.census.gov/library/stories/2018/08/coastline-counties-list.xlsx
+
+U.S. Department of Agriculture, Natural Resources Conservation Service. (2023). State specific training module for Mississippi. Section “Major Land Resource Areas in Mississippi”, Blackland Prairie. https://www.nrcs.usda.gov/sites/default/files/2023-12/Mississippi_StateSpecificTrainingModule_2023.pdf
+
+U.S. Department of Labor. (2014, November 6). Technical Release No. 2014-01: Guidance on state regulation of stop-loss insurance. https://www.dol.gov/agencies/ebsa/employers-and-advisers/guidance/technical-releases/14-01
+
+U.S. Environmental Protection Agency. (2015). Support document for designation of the Mahomet Aquifer System as a sole source aquifer [March 2014 document with March 2015 errata]. https://www.epa.gov/sites/default/files/2016-02/documents/mahomet-supportdoc-201503.pdf
+
+U.S. Environmental Protection Agency. (2026). Public water system service areas (Version 3 information and limitations). Retrieved November 16, 2026, from https://www.epa.gov/ground-water-and-drinking-water/public-water-system-service-areas
+
+U.S. Environmental Protection Agency. (n.d.). Mississippi/Atchafalaya River Basin (MARB). https://www.epa.gov/ms-htf/mississippiatchafalaya-river-basin-marb
+
+U.S. Geological Survey. (2003). Principal aquifers of the 48 conterminous United States, Hawaii, Puerto Rico, and the U.S. Virgin Islands [Data release]. https://doi.org/10.5066/P9Y2HOUJ
+
+U.S. Geological Survey. (2014). Surface altitude of hydrogeologic layers of the Atlantic Coastal Plain of North and South Carolina [Data set]. https://doi.org/10.5066/P9NP4D4K. Companion borehole data: https://doi.org/10.5066/P99LU568; published unit extents retained in the supplementary evidence package.
+
+U.S. Geological Survey. (2021, April 2). Overview of water quality in principal aquifers, 2013–2021 [Infographic]. https://www.usgs.gov/media/images/overview-water-quality-principal-aquifers-2013-2021
+
+U.S. Geological Survey. (n.d.-a). Watershed Boundary Dataset and federal delineation standards. https://www.usgs.gov/national-hydrography/watershed-boundary-dataset
+
+U.S. Geological Survey. (n.d.-b). New knowledge on fate and transport of emerging contaminants. https://www.usgs.gov/programs/environmental-health-program/science/new-knowledge-fate-and-transport-emerging
+
+U.S. Geological Survey. (n.d.-c). Complex mixture of contaminants persists in streams for miles. https://www.usgs.gov/programs/environmental-health-program/science/complex-mixture-contaminants-persists-streams-miles
+
+U.S. Geological Survey. (n.d.-d). 3D Elevation Program (3DEP) elevation image service [Geospatial data]. https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer
+
+U.S. Geological Survey. (n.d.-e). National Hydrography Dataset (NHD) map service [Geospatial data]. https://hydro.nationalmap.gov/arcgis/rest/services/nhd/MapServer
+
+Van Meter, K. C., Christiansen, L. E., Delwiche, L. D., Azari, R., Carpenter, T. E., & Hertz-Picciotto, I. (2010). Geographic distribution of autism in California: A retrospective birth cohort analysis. Autism Research, 3(1), 19–29. https://doi.org/10.1002/aur.110
+
+Varden, L., & Bou-Abdallah, F. (2017). Detection and separation of inorganic cations in natural, potable, and wastewater samples using capillary zone electrophoresis with indirect UV detection. American Journal of Analytical Chemistry, 8, 81-94. https://doi.org/10.4236/ajac.2017.81007
+
+Washington State Legislature. (2016). Chapter 182-531A WAC: Applied behavior analysis [2016 archive; sections 0400, 0500 and 0800]. https://lawfilesext.leg.wa.gov/law/WACArchive/2016/WAC%20182%20-531A%20CHAPTER.pdf
+
+Water Resources Division, U.S. Geological Survey. (1983). Hydrologic and geomorphic studies of the Platte River basin. U.S. Geological Survey Professional Paper 1277. https://doi.org/10.3133/pp1277
+
+Weaver, J. C., & Pope, B. F. (2001). Low-flow characteristics and discharge profiles for selected streams in the Cape Fear River Basin, North Carolina, through 1998. U.S. Geological Survey Water-Resources Investigations Report 2001-4094. https://doi.org/10.3133/wri20014094
+
+Wilkins, D. W. (1986). Geohydrology of the southwest alluvial basins regional aquifer-systems analysis, parts of Colorado, New Mexico, and Texas. U.S. Geological Survey Water-Resources Investigations Report 84-4224. https://doi.org/10.3133/wri844224
+
+Winter, T. C., Harvey, J. W., Franke, O. L., & Alley, W. M. (1998). Ground water and surface water: A single resource (Circular 1139). U.S. Geological Survey. https://doi.org/10.3133/cir1139
+
+Wu, J., McLain, A. C., Rosile, P., & Hood, D. B. (2024). Association between autism spectrum disorder and environmental quality in the United States. ISPRS International Journal of Geo-Information, 13(9), 308. https://doi.org/10.3390/ijgi13090308
