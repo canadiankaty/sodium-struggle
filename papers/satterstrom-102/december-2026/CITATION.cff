@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you cite this preprint, please use the following metadata."
+title: "Supplementary materials for Compensatory physiology and osmotic–volume defence in autism genetics: Vulnerability and recovery across Satterstrom’s 102 genes"
+authors:
+  - family-names: Bell
+    given-names: Kathleen Roberta
+    orcid: "https://orcid.org/0000-0003-0452-8139"
+    affiliation: Independent researcher
+version: "December 2026 revision (frozen analytical version v46.20)"
+doi: "10.5281/zenodo.25367191"
+url: "https://doi.org/10.5281/zenodo.25367191"
+license: CC-BY-4.0
+type: dataset
+abstract: "This author-directed, hypothesis-generating review retains the original fixed set of 102 autism-risk genes identified by Satterstrom and colleagues (Cell, 2020). Forty-two met one of ten heterogeneous qualifying endpoint families under the frozen rules. The December edition adds a descriptive comparison of demand, controller and tolerance or recovery roles, and an indexed evidence register of 100 observations from 93 studies covering all 42 qualifying genes and 12 selected Partial genes. An assigned tolerance or recovery role is not a measured recovery deficit. These within-set descriptive comparisons do not establish enrichment, a shared sodium or volume disturbance in autistic people, or a causal developmental mechanism. Extracellular glucose can affect water movement; regulated mobilisation of glucose for osmotic protection and its proposed interaction with inflammatory feedback remain hypotheses. The 60 non-qualifying genes are not independent controls."
+keywords:
+  - autism genetics
+  - Satterstrom
+  - compensatory physiology
+  - osmotic–volume defence
+  - recovery
+preferred-citation:
+  type: unpublished
+  title: "Compensatory physiology and osmotic–volume defence in autism genetics: Vulnerability and recovery across Satterstrom’s 102 genes"
+  authors:
+    - family-names: Bell
+      given-names: Kathleen Roberta
+      orcid: "https://orcid.org/0000-0003-0452-8139"
+  year: 2026
+  doi: "10.5281/zenodo.25367191"
+  url: "https://doi.org/10.5281/zenodo.25367191"
+  notes: "Published preprint, revised 17 December 2026; not peer reviewed."

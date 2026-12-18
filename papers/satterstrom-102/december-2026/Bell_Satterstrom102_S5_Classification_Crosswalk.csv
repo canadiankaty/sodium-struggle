@@ -1,0 +1,103 @@
+﻿Gene (v46.20),S1 and S2 Final 102 Map row,Primary domain number,Primary domain grouping (Figure 1),Status,Strict count,Table 3B qualifying endpoint family,Satterstrom et al. 2020 Figure 4E function (42 qualifying genes only),Strong demand role,Strong controller role,Strong recovery role
+ADNP,5,30,"Supporting, contextual or unresolved",Partial,0,No qualifying endpoint,Outside comparison,No,No,Yes
+ANK2,6,1,Physiological,Yes,1,Structural and membrane integrity,Neuronal communication,Yes,Yes,Yes
+ANKRD11,7,32,"Supporting, contextual or unresolved",Partial,0,No qualifying endpoint,Outside comparison,No,No,No
+AP2S1,8,10,Physiological,Yes,1,"Renal, mineral and neuropeptide set-point",Neuronal communication,No,Yes,No
+ARID1B,9,18,Physiological,Yes,1,Secretory and metabolic response,Gene expression regulation,No,Yes,Yes
+ASH1L,10,26,"Supporting, contextual or unresolved",Partial,0,No qualifying endpoint,Outside comparison,Yes,No,Yes
+ASXL3,11,33,"Supporting, contextual or unresolved",Unresolved,0,No qualifying endpoint,Outside comparison,No,No,No
+BCL11A,12,18,Physiological,Yes,1,Secretory and metabolic response,Gene expression regulation,No,Yes,Yes
+CACNA1E,13,4,Physiological,Yes,1,Direct ion transport and excitability,Neuronal communication,Yes,No,Yes
+CACNA2D3,14,31,"Supporting, contextual or unresolved",Partial,0,No qualifying endpoint,Outside comparison,No,Yes,Yes
+CELF4,15,4,Physiological,Yes,1,Direct ion transport and excitability,Gene expression regulation,Yes,No,Yes
+CHD2,16,26,"Supporting, contextual or unresolved",Partial,0,No qualifying endpoint,Outside comparison,No,No,Yes
+CHD8,17,1,Physiological,Yes,1,Structural and membrane integrity,Gene expression regulation,Yes,No,Yes
+CORO1A,18,25,"Supporting, contextual or unresolved",Partial,0,No qualifying endpoint,Outside comparison,Yes,No,No
+CREBBP,19,13,Physiological,Partial,0,No qualifying endpoint,Outside comparison,No,Yes,No
+CTNNB1,20,21,Physiological,Yes,1,Local vascular and perfusion architecture,Gene expression regulation,No,No,Yes
+DEAF1,21,17,Physiological,Partial,0,No qualifying endpoint,Outside comparison,No,Yes,No
+DIP2A,22,30,"Supporting, contextual or unresolved",Partial,0,No qualifying endpoint,Outside comparison,No,No,Yes
+DNMT3A,23,28,Exploratory,Partial,0,No qualifying endpoint,Outside comparison,Yes,No,Yes
+DPYSL2,24,4,Physiological,Yes,1,Direct ion transport and excitability,Cytoskeleton,Yes,No,Yes
+DSCAM,25,22,Physiological,Yes,1,"Brainstem, autonomic and respiratory control",Neuronal communication,No,Yes,No
+DYNC1H1,26,5,Physiological,Partial,0,No qualifying endpoint,Outside comparison,No,No,Yes
+DYRK1A,27,18,Physiological,Yes,1,Secretory and metabolic response,Cytoskeleton,No,No,Yes
+EIF3G,28,30,"Supporting, contextual or unresolved",Partial,0,No qualifying endpoint,Outside comparison,No,Yes,Yes
+ELAVL3,29,30,"Supporting, contextual or unresolved",Partial,0,No qualifying endpoint,Outside comparison,Yes,No,Yes
+FOXP1,30,14,Physiological,Yes,1,"Renal, mineral and neuropeptide set-point",Gene expression regulation,Yes,Yes,Yes
+FOXP2,31,7,Physiological,Partial,0,No qualifying endpoint,Outside comparison,No,No,Yes
+GABRB2,32,3,Physiological,Yes,1,Chloride persistence and inhibitory signal handling,Neuronal communication,No,No,Yes
+GABRB3,33,3,Physiological,Yes,1,Chloride persistence and inhibitory signal handling,Neuronal communication,No,No,Yes
+GFAP,34,6,Physiological,Yes,1,"Neural ECS, astrocyte and CSF interfaces",Cytoskeleton,No,No,Yes
+GIGYF1,35,18,Physiological,Yes,1,Secretory and metabolic response,Other,Yes,No,Yes
+GNAI1,36,33,"Supporting, contextual or unresolved",Partial,0,No qualifying endpoint,Outside comparison,No,Yes,No
+GRIA2,37,4,Physiological,Yes,1,Direct ion transport and excitability,Neuronal communication,Yes,No,Yes
+GRIN2B,38,4,Physiological,Yes,1,Direct ion transport and excitability,Neuronal communication,Yes,No,Yes
+HDLBP,39,30,"Supporting, contextual or unresolved",Partial,0,No qualifying endpoint,Outside comparison,No,No,Yes
+HECTD4,40,4,Physiological,Yes,1,Direct ion transport and excitability,Other,Yes,No,No
+IRF2BPL,41,5,Physiological,Yes,1,Energetic and mitochondrial recovery,Gene expression regulation,Yes,Yes,Yes
+KCNMA1,42,4,Physiological,Yes,1,Direct ion transport and excitability,Neuronal communication,No,Yes,Yes
+KCNQ3,43,4,Physiological,Yes,1,Direct ion transport and excitability,Neuronal communication,Yes,No,Yes
+KDM5B,44,18,Physiological,Partial,0,No qualifying endpoint,Outside comparison,No,No,Yes
+KDM6B,45,22,Physiological,Partial,0,No qualifying endpoint,Outside comparison,No,No,Yes
+KIAA0232,46,27,"Supporting, contextual or unresolved",Partial,0,No qualifying endpoint,Outside comparison,No,No,Yes
+KMT2C,47,33,"Supporting, contextual or unresolved",Partial,0,No qualifying endpoint,Outside comparison,No,No,No
+KMT2E,48,30,"Supporting, contextual or unresolved",Partial,0,No qualifying endpoint,Outside comparison,No,No,Yes
+LDB1,49,27,"Supporting, contextual or unresolved",Partial,0,No qualifying endpoint,Outside comparison,No,No,Yes
+LRRC4C,50,33,"Supporting, contextual or unresolved",No,0,No qualifying endpoint,Outside comparison,No,No,Yes
+MAP1A,51,1,Physiological,Partial,0,No qualifying endpoint,Outside comparison,No,No,Yes
+MBD5,52,5,Physiological,Yes,1,Energetic and mitochondrial recovery,Gene expression regulation,Yes,No,Yes
+MED13L,53,31,"Supporting, contextual or unresolved",Partial,0,No qualifying endpoint,Outside comparison,No,No,Yes
+MKX,54,23,Physiological,Partial,0,No qualifying endpoint,Outside comparison,No,No,Yes
+MYT1L,55,4,Physiological,Yes,1,Direct ion transport and excitability,Gene expression regulation,Yes,No,No
+NACC1,56,22,Physiological,Partial,0,No qualifying endpoint,Outside comparison,No,No,Yes
+NCOA1,57,13,Physiological,Partial,0,No qualifying endpoint,Outside comparison,No,Yes,Yes
+NR3C2,58,9,Physiological,Yes,1,"Renal, mineral and neuropeptide set-point",Gene expression regulation,No,Yes,Yes
+NRXN1,59,4,Physiological,Partial,0,No qualifying endpoint,Outside comparison,No,No,Yes
+NSD1,60,32,"Supporting, contextual or unresolved",Partial,0,No qualifying endpoint,Outside comparison,Yes,No,No
+NUP155,61,20,Physiological,Yes,1,Cardiac/volume effector reserve,Other,No,No,Yes
+PAX5,62,6,Physiological,Yes,1,"Neural ECS, astrocyte and CSF interfaces",Gene expression regulation,No,Yes,Yes
+PHF12,63,30,"Supporting, contextual or unresolved",Partial,0,No qualifying endpoint,Outside comparison,No,No,Yes
+PHF2,64,28,Exploratory,Partial,0,No qualifying endpoint,Outside comparison,No,No,Yes
+PHF21A,65,31,"Supporting, contextual or unresolved",Partial,0,No qualifying endpoint,Outside comparison,No,Yes,No
+POGZ,66,16,Physiological,Partial,0,No qualifying endpoint,Outside comparison,No,Yes,Yes
+PPP1R9B,67,22,Physiological,Yes,1,"Brainstem, autonomic and respiratory control",Neuronal communication,No,Yes,No
+PPP2R5D,68,30,"Supporting, contextual or unresolved",Partial,0,No qualifying endpoint,Outside comparison,No,Yes,Yes
+PPP5C,69,13,Physiological,Partial,0,No qualifying endpoint,Outside comparison,No,Yes,Yes
+PRR12,70,32,"Supporting, contextual or unresolved",Partial,0,No qualifying endpoint,Outside comparison,No,No,Yes
+PTEN,71,6,Physiological,Yes,1,"Neural ECS, astrocyte and CSF interfaces",Neuronal communication,Yes,No,Yes
+PTK7,72,6,Physiological,Yes,1,"Neural ECS, astrocyte and CSF interfaces",Cytoskeleton,No,No,Yes
+RAI1,73,16,Physiological,Partial,0,No qualifying endpoint,Outside comparison,Yes,Yes,Yes
+RFX3,74,6,Physiological,Yes,1,"Neural ECS, astrocyte and CSF interfaces",Gene expression regulation,No,Yes,Yes
+RORB,75,31,"Supporting, contextual or unresolved",Partial,0,No qualifying endpoint,Outside comparison,No,Yes,No
+SATB1,76,26,"Supporting, contextual or unresolved",Cross-ref,0,No qualifying endpoint,Outside comparison,No,No,Yes
+SCN1A,77,4,Physiological,Yes,1,Direct ion transport and excitability,Neuronal communication,Yes,Yes,Yes
+SCN2A,78,4,Physiological,Yes,1,Direct ion transport and excitability,Neuronal communication,Yes,No,Yes
+SETD5,79,5,Physiological,Partial,0,No qualifying endpoint,Outside comparison,No,No,Yes
+SHANK2,80,25,"Supporting, contextual or unresolved",Partial,0,No qualifying endpoint,Outside comparison,No,No,Yes
+SHANK3,81,1,Physiological,Yes,1,Structural and membrane integrity,Neuronal communication,No,Yes,Yes
+SIN3A,82,18,Physiological,Partial,0,No qualifying endpoint,Outside comparison,No,No,No
+SKI,83,20,Physiological,Partial,0,No qualifying endpoint,Outside comparison,Yes,No,No
+SLC6A1,84,3,Physiological,Yes,1,Chloride persistence and inhibitory signal handling,Neuronal communication,No,No,No
+SMARCC2,85,32,"Supporting, contextual or unresolved",No,0,No qualifying endpoint,Outside comparison,No,No,No
+SPAST,86,30,"Supporting, contextual or unresolved",Partial,0,No qualifying endpoint,Outside comparison,No,No,Yes
+SRPRA,87,25,"Supporting, contextual or unresolved",Partial,0,No qualifying endpoint,Outside comparison,No,No,Yes
+STXBP1,88,15,Physiological,Yes,1,Secretory and metabolic response,Neuronal communication,No,Yes,Yes
+SUV420H1 / KMT5B,89,30,"Supporting, contextual or unresolved",Partial,0,No qualifying endpoint,Outside comparison,No,No,Yes
+SYNGAP1,90,4,Physiological,Yes,1,Direct ion transport and excitability,Neuronal communication,Yes,Yes,Yes
+TAOK1,91,31,"Supporting, contextual or unresolved",Partial,0,No qualifying endpoint,Outside comparison,No,No,No
+TBL1XR1,92,32,"Supporting, contextual or unresolved",Partial,0,No qualifying endpoint,Outside comparison,No,Yes,Yes
+TBR1,93,31,"Supporting, contextual or unresolved",Partial,0,No qualifying endpoint,Outside comparison,No,Yes,Yes
+TCF20,94,32,"Supporting, contextual or unresolved",Partial,0,No qualifying endpoint,Outside comparison,No,No,Yes
+TCF4,95,22,Physiological,Yes,1,"Brainstem, autonomic and respiratory control",Gene expression regulation,No,Yes,No
+TCF7L2,96,18,Physiological,Yes,1,Secretory and metabolic response,Gene expression regulation,No,Yes,Yes
+TEK,97,21,Physiological,Yes,1,Local vascular and perfusion architecture,Other,Yes,No,No
+TLK2,98,19,Physiological,Partial,0,No qualifying endpoint,Outside comparison,Yes,No,Yes
+TM9SF4,99,25,"Supporting, contextual or unresolved",Partial,0,No qualifying endpoint,Outside comparison,No,No,Yes
+TRAF7,100,21,Physiological,Yes,1,Local vascular and perfusion architecture,Gene expression regulation,Yes,Yes,No
+TRIM23,101,4,Physiological,Partial,0,No qualifying endpoint,Outside comparison,No,No,Yes
+TRIP12,102,30,"Supporting, contextual or unresolved",Partial,0,No qualifying endpoint,Outside comparison,No,No,Yes
+UBR1,103,27,"Supporting, contextual or unresolved",Partial,0,No qualifying endpoint,Outside comparison,No,Yes,Yes
+VEZF1,104,21,Physiological,Yes,1,Local vascular and perfusion architecture,Gene expression regulation,Yes,No,No
+WAC,105,30,"Supporting, contextual or unresolved",Partial,0,No qualifying endpoint,Outside comparison,No,No,Yes
+ZMYND8,106,32,"Supporting, contextual or unresolved",Partial,0,No qualifying endpoint,Outside comparison,No,No,Yes

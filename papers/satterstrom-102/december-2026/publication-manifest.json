@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "review_status": "Author-approved for GitHub publication on 2026-12-18",
+  "title": "Compensatory physiology and osmotic–volume defence in autism genetics: Vulnerability and recovery across Satterstrom’s 102 genes",
+  "creator": {
+    "name": "Kathleen Roberta Bell",
+    "orcid": "0000-0003-0452-8139",
+    "affiliation": "Independent researcher"
+  },
+  "doi": "10.5281/zenodo.25367191",
+  "doi_url": "https://doi.org/10.5281/zenodo.25367191",
+  "resource_type": "Preprint",
+  "peer_reviewed": false,
+  "manuscript_revision": "2026-12-17",
+  "publication_status": "published preprint (author-confirmed as of 2026-12-18)",
+  "publication_status_as_of": "2026-12-18",
+  "external_record_verified": false,
+  "publication_date_note": "Exact Zenodo posting timestamp and deposited bytes not independently verified.",
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "scope": "Author’s original material; third-party rights retained"
+  },
+  "earlier_edition_doi": "10.13140/RG.2.2.28407.79522",
+  "parent_hypothesis_doi": "10.5281/zenodo.23875053",
+  "parent_hypothesis_all_versions_doi": "10.5281/zenodo.18140467",
+  "classification": {
+    "freeze_id": "NF-2026-08-11-v46.20",
+    "analytical_version": "v46.20",
+    "denominator": 102,
+    "strict_count": 42,
+    "nonqualifying_count": 60,
+    "status_counts": {
+      "Partial": 56,
+      "Yes": 42,
+      "Unresolved": 1,
+      "No": 2,
+      "Cross-ref": 1
+    },
+    "workbook_sheets": {
+      "original_author_only": 206,
+      "S1": 10,
+      "S2": 207
+    },
+    "changed_classification_rows": 0
+  },
+  "evidence_register": {
+    "observations": 100,
+    "study_dois": 93,
+    "genes": 54,
+    "qualifying_genes": 42,
+    "selected_partial_genes": 12,
+    "source_material_checked": {
+      "Full text": 84,
+      "Abstract": 14,
+      "Abstract + figures": 2
+    },
+    "counts_are_observations_not_studies": true
+  },
+  "github_baseline": {
+    "directory": "https://github.com/canadiankaty/sodium-struggle/tree/main/papers/satterstrom-102",
+    "root_readme_git_blob": "bf355e58276c624dffd71034129968568047c551",
+    "root_index_git_blob": "879c66ec346cf841b30c822b8675f384f83110a6",
+    "august_files": {
+      "Bell_Satterstrom102_v46.20.pdf": "d4ecb238e8bc16f92cf0ad0ae5862c8c25b08d88",
+      "Bell_Satterstrom102_v46.20.docx": "35cc133996383771bb7842a7507546e2c77d3977",
+      "Bell_Satterstrom102_v46.20_Publication_Tables_READER.xlsx": "5811144d12ea9b955c5e5b2f6acf1e08dc144598",
+      "Bell_Satterstrom102_v46.20_Frozen_Full_Audit_Master_PUBLIC.xlsx": "5a1706c358b26624284b19e8a05b975348e80dcb",
+      "Bell_Satterstrom102_v46.20_Public_Supplement_QA_and_Checksums.txt": "2528ae34823b2a469ef50b5abd1e6a2c4ab9d208"
+    }
+  },
+  "file_hash_scope": "December directory payload files only; manifest and SHA256SUMS.txt excluded to avoid circular hashes; manifest itself covered by SHA256SUMS.txt.",
+  "files": [
+    {
+      "path": "Bell_Satterstrom102_Compensatory_Physiology_Preprint.docx",
+      "bytes": 876075,
+      "sha256": "8bf1a8ea91f55cd712e5864a22c04cbcf114e5e79d052dff88e73d327825b1dd",
+      "source": "Bell_Satterstrom102_Compensatory_Physiology_Preprint.docx",
+      "role": "December manuscript (unmodified)"
+    },
+    {
+      "path": "Bell_Satterstrom102_Compensatory_Physiology_Preprint.pdf",
+      "bytes": 1427525,
+      "sha256": "e2ac3ca9e2dca4fdbb9ee28b7d973120800d4e3ad45965d398e874543ef07375",
+      "source": "Bell_Satterstrom102_Compensatory_Physiology_Preprint.pdf",
+      "role": "December manuscript (unmodified)"
+    },
+    {
+      "path": "Bell_Satterstrom102_S1_Publication_Tables.xlsx",
+      "bytes": 320073,
+      "sha256": "fb77ae6770c5894ac9be962d58f4388a4fa50224684217e5fb79cfeeaa240a4c",
+      "source": "Bell_Satterstrom102_Zenodo_Files/Bell_Satterstrom102_S1_Publication_Tables.xlsx",
+      "role": "reader workbook (unaltered August derivative)"
+    },
+    {
+      "path": "Bell_Satterstrom102_S2_Full_Audit.xlsx",
+      "bytes": 1644054,
+      "sha256": "4e92c438a78dfc0177adb5e6a798d75fcb8b2679d68232fcf9d75bc5b7dc5a50",
+      "source": "Bell_Satterstrom102_Zenodo_Files/Bell_Satterstrom102_S2_Full_Audit.xlsx",
+      "role": "full public audit workbook (unaltered August derivative)"
+    },
+    {
+      "path": "Bell_Satterstrom102_S3_Quality_Assurance.txt",
+      "bytes": 8820,
+      "sha256": "21f369d55294fa2d72b6bca34a34ff37b2065ef339b48962cb6c5e7da84dd61e",
+      "source": "Bell_Satterstrom102_Zenodo_Files/Bell_Satterstrom102_S3_Quality_Assurance.txt",
+      "role": "historical QA and freeze record (unaltered)"
+    },
+    {
+      "path": "Bell_Satterstrom102_S4_Glucose_Evidence.pdf",
+      "bytes": 77685,
+      "sha256": "b7b55747ac9fbc525d8f0a1bae2a1678d8c8190ef3ccc7a1f6cb89277077cad7",
+      "source": "Bell_Satterstrom102_Zenodo_Files/Bell_Satterstrom102_S4_Glucose_Evidence.pdf",
+      "role": "glucose and inflammatory evidence; exploratory interpretations separated"
+    },
+    {
+      "path": "Bell_Satterstrom102_S5_Classification_Crosswalk.csv",
+      "bytes": 11044,
+      "sha256": "fb0c1210dae4bedcb7b392a710ce81af2c4ec9e0255b90531c98a210d6f0f316",
+      "source": "Bell_Satterstrom102_Zenodo_Files/Bell_Satterstrom102_S5_Classification_Crosswalk.csv",
+      "role": "frozen classification and descriptive role assignments"
+    },
+    {
+      "path": "Bell_Satterstrom102_S6_Study_Evidence.csv",
+      "bytes": 62611,
+      "sha256": "3300f4d634229e9c085a76a81bda5970d6045459c4c205fd38d6146fcf7b54cd",
+      "source": "Bell_Satterstrom102_Zenodo_Files/Bell_Satterstrom102_S6_Study_Evidence.csv",
+      "role": "machine-readable S6 register"
+    },
+    {
+      "path": "Bell_Satterstrom102_S6_Study_Evidence.html",
+      "bytes": 121809,
+      "sha256": "043575180a921e5a6f7230c3027eb28d84b56027be89f144740a8bf54626d9b4",
+      "source": "DOI-bearing HTML from Bell_Satterstrom102_Zenodo_Files.zip; licence/author/citation markup only",
+      "role": "searchable static evidence register (web-only metadata additions)"
+    },
+    {
+      "path": "Bell_Satterstrom102_S6_Study_Evidence.pdf",
+      "bytes": 216916,
+      "sha256": "ca63b511a2fa64c2c4afc3326e539c759c2a77ff1502cb860e708038f3b403b2",
+      "source": "Bell_Satterstrom102_Zenodo_Files/Bell_Satterstrom102_S6_Study_Evidence.pdf",
+      "role": "DOI-bearing indexed study evidence register"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 2179,
+      "sha256": "af12deb2bedce58cd878f1248a7ac225b3e9d1645b82f7123c71d351ccf5effb",
+      "source": "New local author-review publication packaging",
+      "role": "publication navigation or citation metadata"
+    },
+    {
+      "path": "CITATION.txt",
+      "bytes": 306,
+      "sha256": "48dbde173d9cfa4e4671b218152bf5a4e528fdef0889417bffae7ae368f0e760",
+      "source": "New local author-review publication packaging",
+      "role": "publication navigation or citation metadata"
+    },
+    {
+      "path": "LICENSE.md",
+      "bytes": 610,
+      "sha256": "4452c50310470575007196fd3831a89000a40e636bd2eea9c5353f1d33cb63aa",
+      "source": "New local author-review publication packaging",
+      "role": "publication navigation or citation metadata"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4817,
+      "sha256": "37a3853aa3ed1bd79c5d45d7a1149d5e7ce3920086cdcee90633765106c7627e",
+      "source": "New local author-review publication packaging",
+      "role": "publication navigation or citation metadata"
+    },
+    {
+      "path": "Reproduce_Satterstrom102.py",
+      "bytes": 5112,
+      "sha256": "abce0207e5913433a1ad3e7d06cb5b1ab9ed1d6edd2ab9f963c2e68b463521b7",
+      "source": "Bell_Satterstrom102_Zenodo_Files/Reproduce_Satterstrom102.py",
+      "role": "original descriptive-analysis reproduction script"
+    },
+    {
+      "path": "citation.json",
+      "bytes": 691,
+      "sha256": "537c1c9a3bf7b4d594f0712dd70a5233915eba23586b157288e4b726a0c68b13",
+      "source": "New local author-review publication packaging",
+      "role": "publication navigation or citation metadata"
+    },
+    {
+      "path": "index.html",
+      "bytes": 8911,
+      "sha256": "cc5404681e59f91a4d279a5645eda8de3470659a8c1f2d0a30bb33582fb589d1",
+      "source": "New local author-review publication packaging",
+      "role": "publication navigation or citation metadata"
+    }
+  ]
+}

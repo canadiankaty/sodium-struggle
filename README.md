@@ -25,6 +25,22 @@ The website and Markdown file contain the full parent manuscript, its references
 
 ## Satterstrom 102-gene paper
 
+**Compensatory physiology and osmotic–volume defence in autism genetics: Vulnerability and recovery across Satterstrom’s 102 genes**  
+Kathleen Roberta Bell · Revised 17 December 2026 · Published preprint (not peer reviewed)  
+[Zenodo DOI 10.5281/zenodo.25367191](https://doi.org/10.5281/zenodo.25367191) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [ORCID](https://orcid.org/0000-0003-0452-8139)
+
+This author-directed, hypothesis-generating review retains the original fixed set of 102 autism-risk genes identified by Satterstrom and colleagues (Cell, 2020). Forty-two met one of ten heterogeneous qualifying endpoint families under the frozen rules. The December edition adds a descriptive comparison of demand, controller and tolerance or recovery roles, and an indexed evidence register of 100 observations from 93 studies covering all 42 qualifying genes and 12 selected Partial genes.
+
+An assigned tolerance or recovery role is not a measured recovery deficit. These within-set descriptive comparisons do not establish enrichment, a shared sodium or volume disturbance in autistic people, or a causal developmental mechanism. Extracellular glucose can affect water movement; regulated mobilisation of glucose for osmotic protection and its proposed interaction with inflammatory feedback remain hypotheses. The 60 non-qualifying genes are not independent controls.
+
+- [December publication page](https://canadiankaty.github.io/sodium-struggle/papers/satterstrom-102/december-2026/)
+- [Manuscript PDF](papers/satterstrom-102/december-2026/Bell_Satterstrom102_Compensatory_Physiology_Preprint.pdf) and [Word](papers/satterstrom-102/december-2026/Bell_Satterstrom102_Compensatory_Physiology_Preprint.docx)
+- [Searchable S6 evidence register](https://canadiankaty.github.io/sodium-struggle/papers/satterstrom-102/december-2026/Bell_Satterstrom102_S6_Study_Evidence.html) · [PDF](papers/satterstrom-102/december-2026/Bell_Satterstrom102_S6_Study_Evidence.pdf) · [CSV](papers/satterstrom-102/december-2026/Bell_Satterstrom102_S6_Study_Evidence.csv)
+- [All supplements, citation and integrity files](papers/satterstrom-102/december-2026/README.md)
+- [Publication manifest](papers/satterstrom-102/december-2026/publication-manifest.json) · [SHA-256 checksums](papers/satterstrom-102/december-2026/SHA256SUMS.txt)
+
+### Earlier edition: August 2026 (v46.20)
+
 **Mapping 102 autism-risk genes in relation to the Sodium-Struggle Hypothesis: a gated phenotype-first systems-physiology classification**  
 Kathleen Roberta Bell · v46.20 · August 2026  
 [DOI 10.13140/RG.2.2.28407.79522](https://doi.org/10.13140/RG.2.2.28407.79522) · Correspondence to [kathleen.bell@alumni.carleton.ca](mailto:kathleen.bell@alumni.carleton.ca)
